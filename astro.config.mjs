@@ -1,6 +1,6 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'https://tema-mail.github.io',
+  site: 'https://deford-studio.github.io',
   base: '/masla-rashodniki',
 });

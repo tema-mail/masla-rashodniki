@@ -6,7 +6,7 @@
 - Astro, одна страница `src/pages/index.astro`, данные – `src/data/brands-2.ts` (типы, общие аналоги, марки Leopard–Zeekr) и `src/data/brands.ts` (AITO–Li Auto, общий список). Модель = строки «узел | чем заливать | объём», группа строки определяется по названию.
 - В таблице есть картинки-таблицы из мануалов: их в текстовой выгрузке нет, брать из xlsx-экспорта (xl/media).
 - Новые данные добавлять в `brands.ts`, не в разметку. Марки на странице сортируются по алфавиту.
-- Выкладка: push в main → GitHub Pages (`.github/workflows/deploy.yml`), https://tema-mail.github.io/masla-rashodniki/
+- Выкладка (28.12.2026): `bash scripts/vylozhit.sh` – сборка, папка `masla-rashodniki` в ~/Sites/klientam, push → https://deford-studio.github.io/masla-rashodniki/. Push в main этого репо сайт НЕ обновляет: старый адрес tema-mail только пересылает на новый (`pereezd/`).
 - Страница закрыта от поисковиков meta noindex (robots.txt в подпапке Pages не работает).
 - Node: `~/.local/node/bin`, сборка `npx astro build`.
 - Тире только короткое «–».
