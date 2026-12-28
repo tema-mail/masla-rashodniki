@@ -26,7 +26,7 @@ const searchText = (brand: string, m: Model) =>
     m.sub,
     m.code,
     m.note,
-    needsCheck(m) && 'надо проверить',
+    needsCheck(m) && 'проверить',
     ...m.rows.flatMap((r) => [r.name, r.spec, r.oil, r.part, r.vol, r.note, ...(r.alt ?? [])]),
   ]
     .filter(Boolean)
@@ -48,7 +48,7 @@ const nb = (v: string) => v.replace(/ (±) /g, '\u00a0$1\u00a0').replace(/(\d) (
         <p class="lead">
           Редукторы, ДВС, охлаждающие и тормозные жидкости, фреон, фильтры. {sorted.length} марок, {modelCount} моделей.
         </p>
-        <p class="legend"><span class="chk">Надо проверить</span> – собрано из открытых источников, а не из нашей таблицы. Перед заливкой сверить с машиной.</p>
+        <p class="legend"><span class="chk">Проверить</span> – синяя рамка: данные из интернета, а не из нашей таблицы. Перед заливкой сверить с машиной.</p>
       </div>
     </header>
 
@@ -58,7 +58,7 @@ const nb = (v: string) => v.replace(/ (±) /g, '\u00a0$1\u00a0').replace(/(\d) (
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
           <input id="q" type="search" placeholder="Модель, допуск, масло, артикул…" autocomplete="off" />
         </label>
-        <label class="only"><input id="onlyCheck" type="checkbox" /> Только «надо проверить» ({checkCount})</label>
+        <label class="only"><input id="onlyCheck" type="checkbox" /> Только «проверить» ({checkCount})</label>
         <nav class="chips" aria-label="Марки">
           <button class="chip is-on" data-brand="">Все</button>
           {sorted.map((b) => <button class="chip" data-brand={b.id}>{b.name}</button>)}
@@ -76,10 +76,14 @@ const nb = (v: string) => v.replace(/ (±) /g, '\u00a0$1\u00a0').replace(/(\d) (
             <div class="grid">
               {b.models.map((m) => (
                 <article class="card" data-search={searchText(b.name, m)} data-check={needsCheck(m) ? '1' : undefined}>
+                  {needsCheck(m) && (
+                    <p class="chk-top">
+                      <span class="chk">{m.check ? 'Проверить' : `Проверить строки: ${m.rows.filter((r) => r.check).length}`}</span>
+                    </p>
+                  )}
                   <header class="card-head">
                     <h3>{m.name}</h3>
                     {m.sub && <span class="sub">{m.sub}</span>}
-                    {m.check && <span class="chk">Надо проверить</span>}
                   </header>
                   {m.nsk && <p class="code">На drom в Новосибирске: {m.nsk} объявл. (все поколения модели)</p>}
 
@@ -342,16 +346,19 @@ const nb = (v: string) => v.replace(/ (±) /g, '\u00a0$1\u00a0').replace(/(\d) (
       .legend { margin: 8px 0 0; color: var(--muted); font-size: 14px; }
       .chk {
         display: inline-block;
-        font-size: 12px;
+        font-size: 11px;
         font-weight: 700;
-        color: var(--warn-ink);
-        background: var(--warn);
+        letter-spacing: .04em;
+        text-transform: uppercase;
+        color: var(--net-ink);
+        background: var(--net);
         padding: 2px 8px;
         border-radius: 6px;
         white-space: nowrap;
       }
-      .chk.sm { display: table; margin-top: 3px; font-size: 11px; padding: 1px 6px; }
-      .card[data-check] { border-color: var(--warn-line); }
+      .chk.sm { display: table; margin-top: 3px; font-size: 10px; padding: 1px 6px; }
+      .chk-top { margin: 0 0 8px; line-height: 1; }
+      .card[data-check] { border: 2px solid var(--net-line); }
       .src { font-size: 12px; color: var(--muted); }
       .src:hover { color: var(--ink); }
       .only { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; font-size: 14px; cursor: pointer; }
