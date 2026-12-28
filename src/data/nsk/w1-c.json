@@ -545,5 +545,71 @@
     "src": "https://podbor.ravenol.ru/1-cars/97-chery/202313-icar-v27/208771-15-hybrid-4wd-156-ls-115-kvt"
    }
   ]
+ },
+ {
+  "brand": "Москвич",
+  "model": "3е",
+  "sub": "Электро (2022–)",
+  "code": "Электродвигатель TZ200XSIEM1",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "SAE 75W-90 API GL-4 / Mobil EV Drive 201",
+    "spec": "API GL-4",
+    "vol": "1,5 л",
+    "note": "Марка и допуск – из официального руководства по гарантии и ТО; объёма там нет. Первая замена на 10 000 км или через год. Объём 1,5 л – только каталог RAVENOL (https://podbor.ravenol.ru/1-cars/379-moskvich/200274-3/202076-3e-2wd-tz200xsiem1), проверить по контрольному отверстию.",
+    "src": "https://storage.yandexcloud.net/s3-moskvich-new/files/1f10/69/3c487dfc21421bb9af879beec644e989378bd786.pdf",
+    "alt": [
+     "Mobil EV Drive 201"
+    ]
+   },
+   {
+    "name": "Охлаждающая жидкость",
+    "oil": "Органический антифриз OAT на этиленгликоле",
+    "spec": "G12 / G12+",
+    "note": "Марка и допуск – из официального руководства по гарантии и ТО; объёма там нет.",
+    "src": "https://storage.yandexcloud.net/s3-moskvich-new/files/1f10/69/3c487dfc21421bb9af879beec644e989378bd786.pdf"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "spec": "DOT4",
+    "note": "Марка и допуск – из официального руководства по гарантии и ТО; объёма там нет.",
+    "src": "https://storage.yandexcloud.net/s3-moskvich-new/files/1f10/69/3c487dfc21421bb9af879beec644e989378bd786.pdf"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R134a",
+    "note": "Марка и допуск – из официального руководства по гарантии и ТО; объёма там нет.",
+    "src": "https://storage.yandexcloud.net/s3-moskvich-new/files/1f10/69/3c487dfc21421bb9af879beec644e989378bd786.pdf"
+   },
+   {
+    "name": "Масло компрессора кондиционера",
+    "oil": "HAF68",
+    "note": "Марка и допуск – из официального руководства по гарантии и ТО; объёма там нет.",
+    "src": "https://storage.yandexcloud.net/s3-moskvich-new/files/1f10/69/3c487dfc21421bb9af879beec644e989378bd786.pdf"
+   }
+  ]
+ },
+ {
+  "brand": "BMW",
+  "model": "i3 eDrive35L",
+  "sub": "Электро, седан G28, китайская сборка (2022–)",
+  "code": "HA0",
+  "rows": [
+   {
+    "name": "Задний редуктор",
+    "oil": "RAVENOL EV-Synto Extra Fluid 70W E-TF (подбор RAVENOL)",
+    "vol": "1,5 л",
+    "note": "Только каталог RAVENOL – проверить по данным BMW (ISTA/VIN).",
+    "src": "https://podbor.ravenol.ru/1-cars/65-bmw/200951-i3-g/78267-edrive35l-ha0"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT 4 (подбор RAVENOL)",
+    "note": "Только каталог RAVENOL – проверить по данным BMW (ISTA/VIN).",
+    "src": "https://podbor.ravenol.ru/1-cars/65-bmw/200951-i3-g/78267-edrive35l-ha0"
+   }
+  ]
  }
 ]

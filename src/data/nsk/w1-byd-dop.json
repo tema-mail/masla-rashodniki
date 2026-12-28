@@ -109,5 +109,32 @@
     "src": "https://toyota-club.net/files/techdata/alt/byd_yuan_plus.htm"
    }
   ]
+ },
+ {
+  "brand": "BYD",
+  "model": "Song Max DM-i",
+  "sub": "Гибрид PHEV, 2022–, китайская версия",
+  "code": "ДВС BYD472QA 1,5",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "SAE 0W-20",
+    "spec": "API SP / ACEA C5",
+    "vol": "3,0 л",
+    "src": "https://toyota-club.net/files/techdata/alt/byd_song_max.htm"
+   },
+   {
+    "name": "Гибридная коробка (DHT)",
+    "oil": "BYD EHSF-1",
+    "spec": "EHSF-1",
+    "vol": "замена 3,0 л; полный 3,6 л",
+    "src": "https://toyota-club.net/files/techdata/alt/byd_song_max.htm"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "HZY6",
+    "src": "https://toyota-club.net/files/techdata/alt/byd_song_max.htm"
+   }
+  ]
  }
 ]
