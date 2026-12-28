@@ -11,7 +11,7 @@ def fetch(u):
     try:
         q = urllib.parse.quote(u.split('#')[0], safe=':/?&=%+,;@~()!*\'$')
         if not q.startswith('http'): raise ValueError('не ссылка')
-        b = subprocess.run(['curl', '-sLf', '--compressed', '--max-time', '40', '--max-filesize', '80000000', '-A', 'Mozilla/5.0', '--', q], capture_output=True).stdout
+        b = subprocess.run(['curl', '-sLf', '--compressed', '--max-time', '40', '--max-filesize', '80000000', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131 Safari/537.36', '--', q], capture_output=True).stdout
         if not b: raise ValueError('curl: пусто')
         if b[:4] == b'%PDF':
             import pymupdf

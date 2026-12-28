@@ -50,6 +50,7 @@ for f in sorted(os.listdir(R)):
                 dropped.append(f"{m['brand']} {m['model']} | {sub}"); continue
             if sub: e['sub'] = sub
         if m.get('code'): e['code'] = fix(m['code'])
+        if m.get('note') and 'addTo' not in e: e['note'] = fix(m['note'])
         k = DROM.get((brand, m['model'])) or next((v for (b, mm), v in DROM.items() if b == brand and m['model'].startswith(mm)), None)
         if not k:  # общее правило: объявления «Марка Модель…» на drom (все варианты названия)
             n = lambda x: re.sub(r'[^a-z0-9]', '', x.lower())
