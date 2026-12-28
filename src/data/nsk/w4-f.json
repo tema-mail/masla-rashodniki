@@ -1,0 +1,981 @@
+[
+ {
+  "brand": "Leapmotor",
+  "model": "C10 REEV",
+  "sub": "Гибрид с удлинителем пробега (REEV), 2024–, руководство правый руль (Австралия), ред. 03.2025",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "5W-30",
+    "spec": "API SN",
+    "vol": "3,0 л",
+    "note": "С фильтром 3,0 л; после капремонта 3,5 л",
+    "src": "https://www.roig.com/uploads/rentacar/Guia_Leapmotor/EN.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость ДВС",
+    "oil": "OAT-антифриз",
+    "spec": "OAT -25 °C / -40 °C",
+    "vol": "8,4 ± 0,4 л",
+    "note": "Контур ДВС и отопителя/кондиционера",
+    "src": "https://www.roig.com/uploads/rentacar/Guia_Leapmotor/EN.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "vol": "7,9 ± 0,4 л",
+    "note": "Тяговый мотор и генератор",
+    "src": "https://www.roig.com/uploads/rentacar/Guia_Leapmotor/EN.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость батареи",
+    "vol": "3,0 ± 0,3 л",
+    "src": "https://www.roig.com/uploads/rentacar/Guia_Leapmotor/EN.pdf"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "spec": "DOT4",
+    "vol": "884 ± 70 мл",
+    "note": "Замена каждые 2 года или 40 000 км",
+    "src": "https://www.roig.com/uploads/rentacar/Guia_Leapmotor/EN.pdf"
+   },
+   {
+    "name": "Передний редуктор",
+    "oil": "Idemitsu Lube LP-EDF-01",
+    "vol": "2,0 ± 0,05 л",
+    "note": "В руководстве – «масло редуктора», без указания оси",
+    "src": "https://www.roig.com/uploads/rentacar/Guia_Leapmotor/EN.pdf"
+   }
+  ]
+ },
+ {
+  "brand": "BYD",
+  "model": "Seal U DM-i",
+  "sub": "Гибрид (PHEV), 2024–, руководство правый руль, ред. 27.02.2026",
+  "code": "ДВС BYD472QA / BYD476ZQC",
+  "rows": [
+   {
+    "name": "Масло ДВС (2WD)",
+    "oil": "0W-20",
+    "spec": "ACEA C5 и выше",
+    "vol": "3,3 л",
+    "note": "2WD (BYD472QA): с фильтром 3,3 л, без фильтра 3,1 л",
+    "src": "https://www.byd.com/material/seal-u-dm-i/SEAL%20U%20DM-i%20Owner%27s%20Manual-Right-hand%20Drive-20260227-EN.pdf"
+   },
+   {
+    "name": "Масло ДВС (4WD)",
+    "oil": "0W-20",
+    "spec": "ACEA C5 и выше",
+    "vol": "3,9 л",
+    "note": "4WD (BYD476ZQC): с фильтром 3,9 л, без фильтра 3,7 л",
+    "src": "https://www.byd.com/material/seal-u-dm-i/SEAL%20U%20DM-i%20Owner%27s%20Manual-Right-hand%20Drive-20260227-EN.pdf"
+   },
+   {
+    "name": "Гибридная коробка (DHT) (2WD)",
+    "oil": "BYD EHSF-2LV",
+    "vol": "2,5 л",
+    "note": "2WD: замена без фильтра 2,5 л, с фильтром 3,0 л, после переборки 3,6 л",
+    "src": "https://www.byd.com/material/seal-u-dm-i/SEAL%20U%20DM-i%20Owner%27s%20Manual-Right-hand%20Drive-20260227-EN.pdf"
+   },
+   {
+    "name": "Гибридная коробка (DHT) (4WD)",
+    "oil": "BYD EHSF-2LV",
+    "vol": "3,0 л",
+    "note": "4WD: замена без фильтра 3,0 л, с фильтром 3,5 л, после переборки 4,1 л",
+    "src": "https://www.byd.com/material/seal-u-dm-i/SEAL%20U%20DM-i%20Owner%27s%20Manual-Right-hand%20Drive-20260227-EN.pdf"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "Castrol BOT 384",
+    "vol": "0,8 л",
+    "note": "Только 4WD",
+    "src": "https://www.byd.com/material/seal-u-dm-i/SEAL%20U%20DM-i%20Owner%27s%20Manual-Right-hand%20Drive-20260227-EN.pdf"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "spec": "DOT4 / HZY6",
+    "vol": "1100 ± 50 мл",
+    "src": "https://www.byd.com/material/seal-u-dm-i/SEAL%20U%20DM-i%20Owner%27s%20Manual-Right-hand%20Drive-20260227-EN.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость ДВС",
+    "oil": "Этиленгликолевый антифриз",
+    "vol": "7,5 ± 0,5 л",
+    "note": "Высокотемпературный контур, 2WD и 4WD",
+    "src": "https://www.byd.com/material/seal-u-dm-i/SEAL%20U%20DM-i%20Owner%27s%20Manual-Right-hand%20Drive-20260227-EN.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "Этиленгликолевый антифриз",
+    "vol": "6,0 + 0,5 л (2WD); 7,0 ± 0,5 л (4WD)",
+    "note": "Низкотемпературный контур",
+    "src": "https://www.byd.com/material/seal-u-dm-i/SEAL%20U%20DM-i%20Owner%27s%20Manual-Right-hand%20Drive-20260227-EN.pdf"
+   }
+  ]
+ },
+ {
+  "brand": "BYD",
+  "model": "Seal 6 DM-i Touring",
+  "sub": "Гибрид (PHEV), 2025–, универсал, руководство для Великобритании (правый руль); экспортное имя семейства Seal 06 DM-i",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "0W-20",
+    "spec": "ACEA C5",
+    "vol": "3,5 л",
+    "note": "С фильтром 3,5 л, без фильтра 3,3 л",
+    "src": "https://www.byd.com/material/__EU/byd-site/byd-uk/manuals/owner/10-BYD%20SEAL%206%20DM-i%20TOURING%20Owner%27s%20Manual-RHD.pdf"
+   },
+   {
+    "name": "Гибридная коробка (DHT)",
+    "oil": "BYD EHSF-2LV",
+    "vol": "3,0 л",
+    "src": "https://www.byd.com/material/__EU/byd-site/byd-uk/manuals/owner/10-BYD%20SEAL%206%20DM-i%20TOURING%20Owner%27s%20Manual-RHD.pdf"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "spec": "DOT4 / HZY6",
+    "vol": "1100 ± 50 мл или 1050 ± 50 мл",
+    "note": "Два значения для двух исполнений",
+    "src": "https://www.byd.com/material/__EU/byd-site/byd-uk/manuals/owner/10-BYD%20SEAL%206%20DM-i%20TOURING%20Owner%27s%20Manual-RHD.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "Этиленгликолевый антифриз",
+    "spec": "точка замерзания -40 °C",
+    "vol": "4,3 ± 0,5 л",
+    "src": "https://www.byd.com/material/__EU/byd-site/byd-uk/manuals/owner/10-BYD%20SEAL%206%20DM-i%20TOURING%20Owner%27s%20Manual-RHD.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость ДВС",
+    "oil": "Этиленгликолевый антифриз",
+    "spec": "точка замерзания -40 °C",
+    "vol": "6,9 ± 0,5 л",
+    "src": "https://www.byd.com/material/__EU/byd-site/byd-uk/manuals/owner/10-BYD%20SEAL%206%20DM-i%20TOURING%20Owner%27s%20Manual-RHD.pdf"
+   }
+  ]
+ },
+ {
+  "brand": "BYD",
+  "model": "Seal 6 DM-i (седан)",
+  "sub": "Гибрид (PHEV), 2025–, руководство для Европы (правый руль); экспортное имя семейства Seal 06 DM-i",
+  "code": "BYD7150ADHEV1 / ADHEV5",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "0W-20",
+    "spec": "ACEA C5",
+    "vol": "3,3 л",
+    "note": "С фильтром 3,3 л, без фильтра 3,1 л",
+    "src": "https://www.byd.com/material/byd-site/eu/support/service/manual/20251013/SEAL%206%20Owner%27s%20Manual-SEDAN-Right-hand%20Drive-EN.pdf"
+   },
+   {
+    "name": "Гибридная коробка (DHT)",
+    "oil": "BYD EHSF-2LV",
+    "vol": "3,0 л",
+    "note": "После переборки 3,6 л",
+    "src": "https://www.byd.com/material/byd-site/eu/support/service/manual/20251013/SEAL%206%20Owner%27s%20Manual-SEDAN-Right-hand%20Drive-EN.pdf"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "spec": "DOT4 / HZY6",
+    "vol": "1100 ± 50 мл или 1050 ± 50 мл",
+    "note": "Значение зависит от исполнения",
+    "src": "https://www.byd.com/material/byd-site/eu/support/service/manual/20251013/SEAL%206%20Owner%27s%20Manual-SEDAN-Right-hand%20Drive-EN.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "Этиленгликолевый антифриз",
+    "spec": "точка замерзания -40 °C",
+    "vol": "4,1 ± 0,3 л или 5,2 ± 0,3 л",
+    "note": "Значение зависит от исполнения",
+    "src": "https://www.byd.com/material/byd-site/eu/support/service/manual/20251013/SEAL%206%20Owner%27s%20Manual-SEDAN-Right-hand%20Drive-EN.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость ДВС",
+    "oil": "Этиленгликолевый антифриз",
+    "spec": "точка замерзания -40 °C",
+    "vol": "6,1 ± 0,3 л",
+    "note": "Вторая строка охлаждающей жидкости в таблице (в тексте тоже названа Motor coolant – по аналогии с универсалом это контур ДВС), проверить",
+    "src": "https://www.byd.com/material/byd-site/eu/support/service/manual/20251013/SEAL%206%20Owner%27s%20Manual-SEDAN-Right-hand%20Drive-EN.pdf"
+   }
+  ]
+ },
+ {
+  "brand": "BYD",
+  "model": "Sealion 6 DM-i",
+  "sub": "Гибрид (PHEV), 2024–, руководство для ЮАР",
+  "code": "ДВС BYD472QA / BYD476QC",
+  "rows": [
+   {
+    "name": "Масло ДВС (2WD)",
+    "oil": "0W-20",
+    "spec": "ACEA C5 и выше",
+    "vol": "3,3 л",
+    "note": "2WD: с фильтром 3,3 л, без фильтра 3,1 л",
+    "src": "https://www.byd.com/material/byd-site/mea-public/after-sales/manual/south-africa/byd-sealion-6/BYD%20Sealion6_Owner%E2%80%99s%20Manual.pdf"
+   },
+   {
+    "name": "Масло ДВС (4WD)",
+    "oil": "0W-20",
+    "spec": "ACEA C5 и выше",
+    "vol": "3,9 л",
+    "note": "4WD: с фильтром 3,9 л, без фильтра 3,7 л, первая заправка 4,0 л",
+    "src": "https://www.byd.com/material/byd-site/mea-public/after-sales/manual/south-africa/byd-sealion-6/BYD%20Sealion6_Owner%E2%80%99s%20Manual.pdf"
+   },
+   {
+    "name": "Гибридная коробка (DHT) (2WD)",
+    "oil": "BYD EHSF-2LV",
+    "vol": "2,5 л",
+    "note": "2WD: без фильтра 2,5 л, с фильтром 3,0 л, после переборки 3,6 л",
+    "src": "https://www.byd.com/material/byd-site/mea-public/after-sales/manual/south-africa/byd-sealion-6/BYD%20Sealion6_Owner%E2%80%99s%20Manual.pdf"
+   },
+   {
+    "name": "Гибридная коробка (DHT) (4WD)",
+    "oil": "BYD EHSF-2LV",
+    "vol": "3,0 л",
+    "note": "4WD: без фильтра 3,0 л, с фильтром 3,5 л, после переборки 4,1 л",
+    "src": "https://www.byd.com/material/byd-site/mea-public/after-sales/manual/south-africa/byd-sealion-6/BYD%20Sealion6_Owner%E2%80%99s%20Manual.pdf"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "Shell S3 ATF MD3 или Castrol BOT 384",
+    "vol": "0,8 л",
+    "note": "Только 4WD",
+    "src": "https://www.byd.com/material/byd-site/mea-public/after-sales/manual/south-africa/byd-sealion-6/BYD%20Sealion6_Owner%E2%80%99s%20Manual.pdf",
+    "alt": [
+     "Castrol BOT 384",
+     "Shell Spirax S3 ATF MD3"
+    ]
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "Sinopec HZY6",
+    "spec": "HZY6 / DOT4",
+    "vol": "970 ± 50 мл",
+    "src": "https://www.byd.com/material/byd-site/mea-public/after-sales/manual/south-africa/byd-sealion-6/BYD%20Sealion6_Owner%E2%80%99s%20Manual.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость ДВС",
+    "oil": "Этиленгликолевый антифриз",
+    "vol": "7,5 ± 0,5 л",
+    "note": "Высокотемпературный контур",
+    "src": "https://www.byd.com/material/byd-site/mea-public/after-sales/manual/south-africa/byd-sealion-6/BYD%20Sealion6_Owner%E2%80%99s%20Manual.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "Этиленгликолевый антифриз",
+    "vol": "6,0 + 0,5 л (2WD); 7,0 ± 0,5 л (4WD)",
+    "note": "Низкотемпературный контур",
+    "src": "https://www.byd.com/material/byd-site/mea-public/after-sales/manual/south-africa/byd-sealion-6/BYD%20Sealion6_Owner%E2%80%99s%20Manual.pdf"
+   }
+  ]
+ },
+ {
+  "brand": "BYD",
+  "model": "Sealion 05 DM-i",
+  "sub": "Гибрид (PHEV), 2025–, руководство для Австралии (Sealion 5)",
+  "code": "ДВС BYD472QA",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "0W-20",
+    "spec": "API SP или ACEA C5 (SN+/SP)",
+    "vol": "3,3 л",
+    "src": "https://bydautomotive.com.au/brochures/BYD-SEALION-5-Owners-Handbook.pdf"
+   },
+   {
+    "name": "Гибридная коробка (DHT)",
+    "oil": "BYD EHSF-2LV",
+    "vol": "2,5 л",
+    "note": "С фильтром 3,0 л, после переборки 3,6 л",
+    "src": "https://bydautomotive.com.au/brochures/BYD-SEALION-5-Owners-Handbook.pdf"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "spec": "HZY6 / DOT4",
+    "vol": "1,1 ± 0,05 л",
+    "src": "https://bydautomotive.com.au/brochures/BYD-SEALION-5-Owners-Handbook.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость ДВС",
+    "oil": "Этиленгликолевый антифриз",
+    "spec": "-40 °C",
+    "vol": "7,0 ± 0,2 л",
+    "src": "https://bydautomotive.com.au/brochures/BYD-SEALION-5-Owners-Handbook.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "Этиленгликолевый антифриз",
+    "spec": "-40 °C",
+    "vol": "4,35 ± 0,2 л",
+    "src": "https://bydautomotive.com.au/brochures/BYD-SEALION-5-Owners-Handbook.pdf"
+   }
+  ]
+ },
+ {
+  "brand": "BYD",
+  "model": "Shark 6",
+  "sub": "Гибрид (PHEV) пикап, 2024–, руководство для ЮАР",
+  "code": "ДВС BYD476ZQF",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "0W-20",
+    "spec": "API SP",
+    "vol": "4,5 ± 0,15 л",
+    "note": "Без замены фильтра 4,2 ± 0,15 л; первая заправка 5,0 л",
+    "src": "https://www.byd.com/material/byd-site/mea-public/after-sales/manual/south-africa/byd-shark-6/BYD%20Shark6%20Owner%E2%80%99s%20Manual.pdf"
+   },
+   {
+    "name": "Гибридная коробка (DHT)",
+    "oil": "BYD EHSF-2LV",
+    "vol": "5,7 ± 0,1 л",
+    "src": "https://www.byd.com/material/byd-site/mea-public/after-sales/manual/south-africa/byd-shark-6/BYD%20Shark6%20Owner%E2%80%99s%20Manual.pdf"
+   },
+   {
+    "name": "Передний редуктор",
+    "oil": "Castrol / Total 80W-90 GL-5",
+    "spec": "API GL-5 80W-90",
+    "vol": "1,3 ± 0,1 л",
+    "note": "Дифференциал при гибридной коробке (EHS)",
+    "src": "https://www.byd.com/material/byd-site/mea-public/after-sales/manual/south-africa/byd-shark-6/BYD%20Shark6%20Owner%E2%80%99s%20Manual.pdf"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "Castrol BOT 384",
+    "vol": "1,3 ± 0,1 л",
+    "src": "https://www.byd.com/material/byd-site/mea-public/after-sales/manual/south-africa/byd-shark-6/BYD%20Shark6%20Owner%E2%80%99s%20Manual.pdf"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "HZY6",
+    "spec": "HZY6",
+    "vol": "1,15 ± 0,2 л",
+    "note": "Замена каждые 2 года или 30 000 км",
+    "src": "https://www.byd.com/material/byd-site/mea-public/after-sales/manual/south-africa/byd-shark-6/BYD%20Shark6%20Owner%E2%80%99s%20Manual.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость ДВС",
+    "oil": "Этиленгликолевый антифриз",
+    "spec": "-40 °C",
+    "vol": "8,8 ± 0,5 л",
+    "note": "Органический антифриз, замена каждые 6 лет или 90 000 км",
+    "src": "https://www.byd.com/material/byd-site/mea-public/after-sales/manual/south-africa/byd-shark-6/BYD%20Shark6%20Owner%E2%80%99s%20Manual.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "Этиленгликолевый антифриз",
+    "spec": "-40 °C",
+    "vol": "10,1 ± 0,5 л",
+    "src": "https://www.byd.com/material/byd-site/mea-public/after-sales/manual/south-africa/byd-shark-6/BYD%20Shark6%20Owner%E2%80%99s%20Manual.pdf"
+   }
+  ]
+ },
+ {
+  "brand": "BYD",
+  "model": "Seal U",
+  "sub": "Электро, 2024–, руководство для Европы",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "Castrol BOT 383 / BOT 384",
+    "vol": "1,5 ± 0,05 л",
+    "note": "Марка масла в таблице по исполнениям: BOT383 или BOT384",
+    "src": "https://www.byd.com/material/byd-site/eu/support/service/manual/20250812/BYD%20SEAL%20U%20EV%20Owner's%20Manual-Left-hand%20Drive-EN.pdf"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "HZY6",
+    "spec": "HZY6",
+    "vol": "1,1 ± 0,05 л",
+    "src": "https://www.byd.com/material/byd-site/eu/support/service/manual/20250812/BYD%20SEAL%20U%20EV%20Owner's%20Manual-Left-hand%20Drive-EN.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "Этиленгликолевый антифриз",
+    "vol": "4,0 ± 0,5 л",
+    "src": "https://www.byd.com/material/byd-site/eu/support/service/manual/20250812/BYD%20SEAL%20U%20EV%20Owner's%20Manual-Left-hand%20Drive-EN.pdf"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R1234yf",
+    "src": "https://www.byd.com/material/byd-site/eu/support/service/manual/20250812/BYD%20SEAL%20U%20EV%20Owner's%20Manual-Left-hand%20Drive-EN.pdf"
+   }
+  ]
+ },
+ {
+  "brand": "BYD",
+  "model": "Yuan Pro",
+  "sub": "Электро, 2024–, руководство для Колумбии",
+  "code": "SC3EA / SC3EB",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "Castrol BOT 384 / BOT 383 / W5",
+    "vol": "0,45 ± 0,05 л или 0,6 ± 0,05 л",
+    "note": "Объём по исполнениям SC3EA / SC3EB (в таблице две колонки)",
+    "src": "https://www.byd.com/material/byd-site/co/support/new-owners-manual/YUANPRO-MANUAL-DE-USUARIO-CO.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "Органический гликолевый антифриз (OAT)",
+    "spec": "-40 °C",
+    "vol": "3,5 ± 0,5 л",
+    "note": "В таблице – «охлаждающая жидкость двигателя», у электромобиля это контур электропривода",
+    "src": "https://www.byd.com/material/byd-site/co/support/new-owners-manual/YUANPRO-MANUAL-DE-USUARIO-CO.pdf"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "spec": "DOT4 / HZY6",
+    "vol": "1050 ± 50 мл",
+    "src": "https://www.byd.com/material/byd-site/co/support/new-owners-manual/YUANPRO-MANUAL-DE-USUARIO-CO.pdf"
+   }
+  ]
+ },
+ {
+  "brand": "Haval",
+  "model": "Jolion HEV",
+  "sub": "Гибрид (HEV), 2022–, руководство для Таиланда",
+  "code": "ДВС GW4G15H",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "Полностью синтетическое, вязкость по температуре (API)",
+    "vol": "3,1 ± 0,1 л",
+    "note": "Без замены фильтра 2,8 ± 0,1 л",
+    "src": "https://www.gwm.co.th/content/dam/gwm/pages/th/en/privacy-policy/jolion-owner-manual-th_compressed.pdf"
+   },
+   {
+    "name": "Гибридная коробка (DHT)",
+    "oil": "DHTF2",
+    "spec": "DHTF2",
+    "vol": "2,9 ± 0,1 л",
+    "src": "https://www.gwm.co.th/content/dam/gwm/pages/th/en/privacy-policy/jolion-owner-manual-th_compressed.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость ДВС",
+    "oil": "Этиленгликолевый антифриз",
+    "spec": "-35 (-45 для высокогорья)",
+    "vol": "7,5 ± 0,5 л",
+    "src": "https://www.gwm.co.th/content/dam/gwm/pages/th/en/privacy-policy/jolion-owner-manual-th_compressed.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "Этиленгликолевый антифриз",
+    "spec": "-35 (-45 для высокогорья)",
+    "vol": "3,5 ± 0,5 л",
+    "src": "https://www.gwm.co.th/content/dam/gwm/pages/th/en/privacy-policy/jolion-owner-manual-th_compressed.pdf"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4 синтетическая",
+    "spec": "DOT4",
+    "vol": "0,72 ± 0,1 л",
+    "src": "https://www.gwm.co.th/content/dam/gwm/pages/th/en/privacy-policy/jolion-owner-manual-th_compressed.pdf"
+   }
+  ]
+ },
+ {
+  "brand": "Haval",
+  "model": "H6 HEV",
+  "sub": "Гибрид (HEV), рестайлинг 2025–, руководство для Мексики",
+  "code": "ДВС GW4B15D",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "0W-20",
+    "spec": "API SP (средне-низкозольное) или ACEA C5",
+    "vol": "4,0 ± 0,1 л",
+    "note": "Без замены фильтра 3,7 ± 0,1 л",
+    "src": "https://www.gwm-mx.com/content/dam/gwm/pages/mx/es/new-h6/H6FL-manual-2025.2.21.pdf"
+   },
+   {
+    "name": "Гибридная коробка (DHT)",
+    "oil": "DHTF2",
+    "spec": "DHTF2",
+    "vol": "2,5 ± 0,05 л",
+    "note": "Тайская таблица ТО H6 HEV указывает 2,9 л DHTF",
+    "src": "https://www.gwm-mx.com/content/dam/gwm/pages/mx/es/new-h6/H6FL-manual-2025.2.21.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость ДВС",
+    "oil": "Этиленгликолевый антифриз",
+    "spec": "-35 (-45 для высокогорья)",
+    "vol": "8,0 ± 0,5 л",
+    "src": "https://www.gwm-mx.com/content/dam/gwm/pages/mx/es/new-h6/H6FL-manual-2025.2.21.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "Этиленгликолевый антифриз",
+    "spec": "-35 (-45 для высокогорья)",
+    "vol": "3,5 ± 0,5 л",
+    "src": "https://www.gwm-mx.com/content/dam/gwm/pages/mx/es/new-h6/H6FL-manual-2025.2.21.pdf"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4 синтетическая",
+    "spec": "DOT4",
+    "vol": "0,86 ± 0,1 л",
+    "src": "https://www.gwm-mx.com/content/dam/gwm/pages/mx/es/new-h6/H6FL-manual-2025.2.21.pdf"
+   }
+  ]
+ },
+ {
+  "brand": "Ora",
+  "model": "03 (Good Cat)",
+  "sub": "Электро, 2022–, руководство для Великобритании",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "Castrol BOT 352 B1 BEV",
+    "vol": "0,74 ± 0,02 л",
+    "src": "https://web.archive.org/web/2025id_/https://gwmora.co.uk/wp-content/uploads/2024/01/ORA-03_owners-manual.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "Этиленгликолевый антифриз",
+    "spec": "-35 (кроме очень холодных и высокогорных регионов)",
+    "vol": "6,5 ± 0,2 л (левый руль); 6,7 ± 0,2 л (правый)",
+    "src": "https://web.archive.org/web/2025id_/https://gwmora.co.uk/wp-content/uploads/2024/01/ORA-03_owners-manual.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость салона (отопитель и кондиционер)",
+    "oil": "Этиленгликолевый антифриз",
+    "spec": "-35",
+    "vol": "2,1 ± 0,2 л",
+    "src": "https://web.archive.org/web/2025id_/https://gwmora.co.uk/wp-content/uploads/2024/01/ORA-03_owners-manual.pdf"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4 синтетическая",
+    "spec": "DOT4",
+    "vol": "0,72 ± 0,1 л",
+    "src": "https://web.archive.org/web/2025id_/https://gwmora.co.uk/wp-content/uploads/2024/01/ORA-03_owners-manual.pdf"
+   }
+  ]
+ },
+ {
+  "brand": "Leapmotor",
+  "model": "C10",
+  "sub": "Электро, 2024–2025, экспортное руководство (левый руль)",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "Idemitsu Lube LP-EDF-01",
+    "vol": "2,0 ± 0,05 л",
+    "note": "«Центральный редуктор» (один), ось в таблице не указана",
+    "src": "https://www.leapmotor.net/docs/default-source/c10---documents/c10_english_0809-compressed.pdf?sfvrsn=1976e28a_37"
+   },
+   {
+    "name": "Охлаждающая жидкость батареи",
+    "oil": "OAT-антифриз",
+    "spec": "OAT -25 / -40 °C",
+    "vol": "12,3 ± 0,6 л",
+    "note": "Общий контур тягового мотора и батареи",
+    "src": "https://www.leapmotor.net/docs/default-source/c10---documents/c10_english_0809-compressed.pdf?sfvrsn=1976e28a_37"
+   },
+   {
+    "name": "Охлаждающая жидкость салона (отопитель и кондиционер)",
+    "vol": "2,7 ± 0,3 л",
+    "src": "https://www.leapmotor.net/docs/default-source/c10---documents/c10_english_0809-compressed.pdf?sfvrsn=1976e28a_37"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "spec": "DOT4",
+    "vol": "884 ± 70 мл",
+    "note": "Замена каждые 2 года или 40 000 км",
+    "src": "https://www.leapmotor.net/docs/default-source/c10---documents/c10_english_0809-compressed.pdf?sfvrsn=1976e28a_37"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R1234yf",
+    "vol": "1100 ± 20 г",
+    "src": "https://www.leapmotor.net/docs/default-source/c10---documents/c10_english_0809-compressed.pdf?sfvrsn=1976e28a_37"
+   }
+  ]
+ },
+ {
+  "brand": "Leapmotor",
+  "model": "C10",
+  "sub": "Электро, с 10.2025, экспортное руководство",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "Idemitsu Daphne LI-004C",
+    "vol": "2,0 ± 0,05 л",
+    "note": "Ось в таблице не указана",
+    "src": "https://www.leapmotor.net/docs/default-source/c10---documents/y0c10ao2507en-1_content_print_10-2025-present_compressed-1.pdf?sfvrsn=b3fd07c1_49"
+   },
+   {
+    "name": "Охлаждающая жидкость батареи",
+    "oil": "OAT-антифриз",
+    "spec": "OAT -25 / -40 °C",
+    "vol": "12,8 ± 0,6 л (2WD); 13,3 ± 0,6 л (4WD)",
+    "note": "Общий контур тягового мотора и батареи",
+    "src": "https://www.leapmotor.net/docs/default-source/c10---documents/y0c10ao2507en-1_content_print_10-2025-present_compressed-1.pdf?sfvrsn=b3fd07c1_49"
+   },
+   {
+    "name": "Охлаждающая жидкость салона (отопитель и кондиционер)",
+    "vol": "2,7 ± 0,3 л",
+    "src": "https://www.leapmotor.net/docs/default-source/c10---documents/y0c10ao2507en-1_content_print_10-2025-present_compressed-1.pdf?sfvrsn=b3fd07c1_49"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "spec": "DOT4",
+    "vol": "884 ± 70 мл",
+    "note": "Замена каждые 2 года или 40 000 км",
+    "src": "https://www.leapmotor.net/docs/default-source/c10---documents/y0c10ao2507en-1_content_print_10-2025-present_compressed-1.pdf?sfvrsn=b3fd07c1_49"
+   }
+  ]
+ },
+ {
+  "brand": "Leapmotor",
+  "model": "T03",
+  "sub": "Электро, 2022–, экспортное руководство, ред. 05.2026",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "Shell SL2808",
+    "vol": "0,8–0,85 л",
+    "src": "https://www.leapmotor.net/docs/default-source/t03-library/ycrcaom2605it-20260511-web-1753d51330b6840cb9e6c96f765427c8d.pdf?sfvrsn=ce743b1_60"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "OAT-антифриз",
+    "spec": "OAT -40 °C / -25 °C",
+    "vol": "3,55 ± 0,1 л",
+    "note": "В таблице одна строка «Coolant»",
+    "src": "https://www.leapmotor.net/docs/default-source/t03-library/ycrcaom2605it-20260511-web-1753d51330b6840cb9e6c96f765427c8d.pdf?sfvrsn=ce743b1_60"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "spec": "DOT4",
+    "vol": "600 ± 70 мл",
+    "src": "https://www.leapmotor.net/docs/default-source/t03-library/ycrcaom2605it-20260511-web-1753d51330b6840cb9e6c96f765427c8d.pdf?sfvrsn=ce743b1_60"
+   }
+  ]
+ },
+ {
+  "brand": "Leapmotor",
+  "model": "B10",
+  "sub": "Электро, 2025–, руководство для Австралии (правый руль)",
+  "rows": [
+   {
+    "name": "Задний редуктор",
+    "oil": "Idemitsu LI-004C",
+    "vol": "1,75 ± 0,05 л",
+    "note": "«Центральный редуктор» (один); у B10 привод задний, в самой таблице ось не названа",
+    "src": "https://www.leapmotor.net/docs/lpmiwebsiteenaulibraries/manuals/leapmotor-b10-owners-manual.pdf?sfvrsn=1ddb1083_2"
+   },
+   {
+    "name": "Охлаждающая жидкость батареи",
+    "oil": "OAT-антифриз",
+    "spec": "OAT -40 °C",
+    "vol": "9 ± 0,45 л",
+    "note": "В таблице одна строка «Coolant» на все контуры",
+    "src": "https://www.leapmotor.net/docs/lpmiwebsiteenaulibraries/manuals/leapmotor-b10-owners-manual.pdf?sfvrsn=1ddb1083_2"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "spec": "DOT4",
+    "vol": "660 ± 50 мл",
+    "src": "https://www.leapmotor.net/docs/lpmiwebsiteenaulibraries/manuals/leapmotor-b10-owners-manual.pdf?sfvrsn=1ddb1083_2"
+   }
+  ]
+ },
+ {
+  "brand": "Leapmotor",
+  "model": "B10 REEV",
+  "sub": "Гибрид с удлинителем пробега (REEV), 2025–, экспортное руководство",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "5W-30 малозольное",
+    "spec": "API SN",
+    "vol": "3,0 л",
+    "note": "С фильтром 3,0 л; после капремонта 3,5 л",
+    "src": "https://www.leapmotor.net/docs/default-source/b10-reev-documents/1782892382893b10_hev_user_manual-(1).pdf?sfvrsn=5203c551_54"
+   },
+   {
+    "name": "Охлаждающая жидкость ДВС",
+    "oil": "OAT-антифриз",
+    "spec": "OAT -40 °C",
+    "vol": "8,2 ± 0,4 л",
+    "note": "Контур ДВС и отопителя/кондиционера",
+    "src": "https://www.leapmotor.net/docs/default-source/b10-reev-documents/1782892382893b10_hev_user_manual-(1).pdf?sfvrsn=5203c551_54"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "vol": "7,6 ± 0,4 л",
+    "src": "https://www.leapmotor.net/docs/default-source/b10-reev-documents/1782892382893b10_hev_user_manual-(1).pdf?sfvrsn=5203c551_54"
+   },
+   {
+    "name": "Охлаждающая жидкость батареи",
+    "vol": "2,8 ± 0,3 л",
+    "src": "https://www.leapmotor.net/docs/default-source/b10-reev-documents/1782892382893b10_hev_user_manual-(1).pdf?sfvrsn=5203c551_54"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "Idemitsu LI-004C",
+    "vol": "1,75 ± 0,05 л",
+    "note": "«Центральный редуктор» (один); ось в таблице не названа",
+    "src": "https://www.leapmotor.net/docs/default-source/b10-reev-documents/1782892382893b10_hev_user_manual-(1).pdf?sfvrsn=5203c551_54"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "spec": "DOT4",
+    "vol": "660 ± 50 мл",
+    "src": "https://www.leapmotor.net/docs/default-source/b10-reev-documents/1782892382893b10_hev_user_manual-(1).pdf?sfvrsn=5203c551_54"
+   }
+  ]
+ },
+ {
+  "brand": "Haval",
+  "model": "H6 PHEV",
+  "sub": "Гибрид (PHEV), 2025–, английское руководство (копия на ManualsLib)",
+  "code": "ДВС GW4B15D",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "0W-20",
+    "spec": "API SP (средне-низкозольное) или ACEA C5",
+    "vol": "4,0 ± 0,1 л",
+    "note": "Без замены фильтра 3,7 ± 0,1 л",
+    "src": "https://www.manualslib.com/manual/3965805/Haval-H6-2025.html?page=310"
+   },
+   {
+    "name": "Гибридная коробка (DHT)",
+    "oil": "DHTF2",
+    "spec": "DHTF2",
+    "vol": "2,5 ± 0,05 л",
+    "src": "https://www.manualslib.com/manual/3965805/Haval-H6-2025.html?page=311"
+   },
+   {
+    "name": "Охлаждающая жидкость ДВС",
+    "oil": "Этиленгликолевый антифриз",
+    "spec": "-35",
+    "vol": "8,5 ± 0,2 л",
+    "note": "Порядок значений в извлечённом тексте таблицы восстановлен по очерёдности, проверить по скану",
+    "src": "https://www.manualslib.com/manual/3965805/Haval-H6-2025.html?page=311"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "Этиленгликолевый антифриз",
+    "spec": "-35",
+    "vol": "5,6 ± 0,2 л",
+    "src": "https://www.manualslib.com/manual/3965805/Haval-H6-2025.html?page=311"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4 синтетическая",
+    "spec": "DOT4",
+    "vol": "0,86 ± 0,1 л",
+    "src": "https://www.manualslib.com/manual/3965805/Haval-H6-2025.html?page=311"
+   }
+  ]
+ },
+ {
+  "brand": "Wey",
+  "model": "80 (G9)",
+  "sub": "Гибрид (PHEV), 2025–, руководство для Малайзии (Wey G9 – экспортное имя Wey 80 / Gaoshan)",
+  "code": "ДВС E15BM",
+  "nsk": 1,
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "0W-20",
+    "spec": "API SP и выше (средне-низкозольное) или ACEA C5",
+    "vol": "4,0 ± 0,1 л",
+    "note": "Без замены фильтра 3,7 ± 0,1 л",
+    "src": "https://www.gwm.com.my/content/dam/gwm/pages/my/en/models/wey-g9/wey-g9-manual.pdf"
+   },
+   {
+    "name": "Гибридная коробка (DHT)",
+    "oil": "GWM ATF 9",
+    "spec": "GWM ATF 9",
+    "vol": "5,0 ± 0,1 л",
+    "note": "Объём при обслуживании. Тайская таблица ТО Wey G9 указывает 4 л ATF9",
+    "src": "https://www.gwm.com.my/content/dam/gwm/pages/my/en/models/wey-g9/wey-g9-manual.pdf"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "75W GL-4",
+    "spec": "API GL-4 75W",
+    "vol": "0,95 ± 0,02 л",
+    "note": "В таблице – «жидкость заднего дифференциала»",
+    "src": "https://www.gwm.com.my/content/dam/gwm/pages/my/en/models/wey-g9/wey-g9-manual.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость ДВС",
+    "oil": "Этиленгликолевый антифриз",
+    "spec": "-35 (-45 для высокогорья)",
+    "vol": "10,5 ± 0,5 л",
+    "note": "Высокотемпературный контур",
+    "src": "https://www.gwm.com.my/content/dam/gwm/pages/my/en/models/wey-g9/wey-g9-manual.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "Этиленгликолевый антифриз",
+    "spec": "-35 (-45 для высокогорья)",
+    "vol": "10,3 ± 0,5 л",
+    "note": "Низкотемпературный контур",
+    "src": "https://www.gwm.com.my/content/dam/gwm/pages/my/en/models/wey-g9/wey-g9-manual.pdf"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4 синтетическая",
+    "spec": "DOT4",
+    "vol": "1,15 ± 0,1 л",
+    "src": "https://www.gwm.com.my/content/dam/gwm/pages/my/en/models/wey-g9/wey-g9-manual.pdf"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R134a",
+    "vol": "1200 ± 20 г",
+    "src": "https://www.gwm.com.my/content/dam/gwm/pages/my/en/models/wey-g9/wey-g9-manual.pdf"
+   }
+  ]
+ },
+ {
+  "brand": "BYD",
+  "model": "Destroyer 05 (Seal 5 DM-i)",
+  "sub": "Гибрид (PHEV), 2025–, экспортное руководство (левый руль, Seal 5 DM-i)",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "0W-20",
+    "spec": "ACEA C5",
+    "vol": "3,3 л",
+    "note": "С заменой фильтра",
+    "src": "https://www.byd.com/material/BYD%20SEAL%205%20Owner%27s%20Manual-Left-hand%20Drive-EN-250418.pdf"
+   },
+   {
+    "name": "Гибридная коробка (DHT)",
+    "oil": "BYD EHSF-2LV",
+    "vol": "3 ± 0,05 л",
+    "src": "https://www.byd.com/material/BYD%20SEAL%205%20Owner%27s%20Manual-Left-hand%20Drive-EN-250418.pdf"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "HZY6 / Hydraulic 404",
+    "spec": "HZY6",
+    "vol": "1050 мл",
+    "src": "https://www.byd.com/material/BYD%20SEAL%205%20Owner%27s%20Manual-Left-hand%20Drive-EN-250418.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость ДВС",
+    "oil": "Этиленгликолевый антифриз",
+    "spec": "-40 °C",
+    "vol": "6,1 ± 0,3 л",
+    "note": "Высокотемпературный контур",
+    "src": "https://www.byd.com/material/BYD%20SEAL%205%20Owner%27s%20Manual-Left-hand%20Drive-EN-250418.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "Этиленгликолевый антифриз",
+    "spec": "-40 °C",
+    "vol": "4,1 ± 0,3 л",
+    "note": "Низкотемпературный контур",
+    "src": "https://www.byd.com/material/BYD%20SEAL%205%20Owner%27s%20Manual-Left-hand%20Drive-EN-250418.pdf"
+   }
+  ]
+ },
+ {
+  "brand": "Wey",
+  "model": "03",
+  "sub": "Гибрид (PHEV), 2023–, руководство «GWM WEY 03» (Балтия, 05.2025) – ТОЛЬКО для версии с ДВС 2.0T E20N, сверить по VIN",
+  "code": "ДВС E20N",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "0W-20",
+    "spec": "API SP или ACEA C5",
+    "vol": "5,0 ± 0,1 л",
+    "note": "Без замены фильтра 4,7 ± 0,1 л. Внимание: у Coffee 02 известен мотор 1.5T, а в этом руководстве – 2.0T",
+    "src": "https://gwmcars.lv/uploads/Baltic/Warranty/gwm-wey-03-owners-manual-01.05-2025-en.pdf"
+   },
+   {
+    "name": "Гибридная коробка (DHT)",
+    "oil": "DCTF 9",
+    "spec": "DCTF 9",
+    "vol": "5,1 ± 0,1 л",
+    "note": "В таблице – «масло автоматической коробки»",
+    "src": "https://gwmcars.lv/uploads/Baltic/Warranty/gwm-wey-03-owners-manual-01.05-2025-en.pdf"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "75W GL-4",
+    "spec": "API GL-4 75W",
+    "vol": "0,95 ± 0,02 л",
+    "note": "Полный привод",
+    "src": "https://gwmcars.lv/uploads/Baltic/Warranty/gwm-wey-03-owners-manual-01.05-2025-en.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость ДВС",
+    "oil": "Этиленгликолевый антифриз",
+    "spec": "-35 (-45 для высокогорья)",
+    "vol": "11 ± 0,5 л",
+    "src": "https://gwmcars.lv/uploads/Baltic/Warranty/gwm-wey-03-owners-manual-01.05-2025-en.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "Этиленгликолевый антифриз",
+    "spec": "-35 (-45 для высокогорья)",
+    "vol": "7,7 ± 0,5 л (2WD); 8,3 ± 0,5 л (4WD)",
+    "src": "https://gwmcars.lv/uploads/Baltic/Warranty/gwm-wey-03-owners-manual-01.05-2025-en.pdf"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4 синтетическая",
+    "spec": "DOT4",
+    "vol": "0,82 ± 0,08 л",
+    "src": "https://gwmcars.lv/uploads/Baltic/Warranty/gwm-wey-03-owners-manual-01.05-2025-en.pdf"
+   }
+  ]
+ },
+ {
+  "brand": "Wuling",
+  "model": "Bingo EV",
+  "sub": "Электро, 2023–, английское руководство Wuling BinguoEV (копия на сайте дилера brownsev.com)",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "75W-80 GL-5",
+    "spec": "API GL-5 75W-80",
+    "vol": "0,4 ± 0,1 л; 410 км: 0,55 ± 0,05 (Shuanglin) или 0,65 ± 0,05 л (Zhongche)",
+    "note": "Объём зависит от версии и производителя редуктора; раскладка по колонкам восстановлена из текста таблицы",
+    "src": "https://www.brownsev.com/pdfs/08-25-2025/wuling-binguo-user-manual-v2.pdf"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "spec": "DOT4",
+    "vol": "0,7 л",
+    "src": "https://www.brownsev.com/pdfs/08-25-2025/wuling-binguo-user-manual-v2.pdf"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R134a",
+    "vol": "360 ± 20 г",
+    "src": "https://www.brownsev.com/pdfs/08-25-2025/wuling-binguo-user-manual-v2.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "Этиленгликолевый антифриз",
+    "vol": "2,8–3,4 л",
+    "src": "https://www.brownsev.com/pdfs/08-25-2025/wuling-binguo-user-manual-v2.pdf"
+   }
+  ]
+ }
+]

@@ -64,6 +64,7 @@ for f in sorted(os.listdir(R)):
     for m in json.load(open(os.path.join(R, f))):
         brand = BRAND.get(m['brand'].lower(), m['brand'])
         if (f, brand, m['model']) in SKIP: continue
+        if brand == 'Firefly': brand, m['model'] = 'Nio', 'Firefly'
         e = {'brand': brand, 'model': ru(m['model'])}
         sub = ru(m.get('sub', ''))
         if sub.lower().startswith('дополнение'):
@@ -95,6 +96,10 @@ for f in sorted(os.listdir(R)):
                 if x in row: row[x] = bez_kit(row[x])
             reduktor(row)
             rows.append(row)
+        names = [r['name'] for r in rows]
+        for row in rows:  # две строки одного узла – различие (2WD / 4WD) из примечания в название
+            w = re.match(r'(?:Только )?(2WD|4WD)', row.get('note', ''))
+            if names.count(row['name']) > 1 and w: row['name'] += f' ({w[1]})'
         for pb, pm, ps, pn, upd in PATCH:
             if brand == pb and e['model'] == pm and e.get('sub', '').startswith(ps):
                 for row in rows:

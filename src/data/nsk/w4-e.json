@@ -1,0 +1,659 @@
+[
+ {
+  "brand": "Xpeng",
+  "model": "G6",
+  "sub": "Электро, 2023– (руководство для Европы, июль 2024)",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "FUCHS 4101",
+    "vol": "1,4 л",
+    "note": "только на версиях с передним мотором (полный привод)",
+    "src": "https://edge.sitecorecloud.io/hedinitaban27a1-hedin8837-prod5c4b-4604/media/project/hedin/distribution-cars/xpengchsite/user-manual/user-manual-g6-en.pdf"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "FUCHS 4101",
+    "vol": "1,35 л",
+    "src": "https://edge.sitecorecloud.io/hedinitaban27a1-hedin8837-prod5c4b-4604/media/project/hedin/distribution-cars/xpengchsite/user-manual/user-manual-g6-en.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость",
+    "oil": "Смесь этиленгликоля с водой",
+    "vol": "14,5 л",
+    "note": "общий контур, до метки MAX (около 14,5 л)",
+    "src": "https://edge.sitecorecloud.io/hedinitaban27a1-hedin8837-prod5c4b-4604/media/project/hedin/distribution-cars/xpengchsite/user-manual/user-manual-g6-en.pdf"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R-1234yf",
+    "vol": "1150±15 г",
+    "src": "https://edge.sitecorecloud.io/hedinitaban27a1-hedin8837-prod5c4b-4604/media/project/hedin/distribution-cars/xpengchsite/user-manual/user-manual-g6-en.pdf"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "vol": "1,02 л",
+    "note": "до метки MAX, объём приблизительный",
+    "src": "https://edge.sitecorecloud.io/hedinitaban27a1-hedin8837-prod5c4b-4604/media/project/hedin/distribution-cars/xpengchsite/user-manual/user-manual-g6-en.pdf"
+   }
+  ]
+ },
+ {
+  "brand": "Xpeng",
+  "model": "G6",
+  "sub": "Электро, 2025– (обновлённый, руководство для Таиланда)",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "FUCHS 4101",
+    "vol": "1,4 л",
+    "note": "только на версиях с передним мотором (полный привод). В руководстве G6 2025 для Австралии (правый руль) другие цифры: 1,35 л (https://www.xpeng.com/au/user-manual/UM2509001_en/DOC25061800361_en?country=AU&model=F30bVR)",
+    "src": "https://xpeng.co.th/wp-content/uploads/download/Xpeng%20New%20G6%20User%20Manual%20(English).pdf"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "FUCHS 4101",
+    "vol": "2 л",
+    "note": "В руководстве G6 2025 для Австралии (правый руль) другие цифры: 1,4 л (https://www.xpeng.com/au/user-manual/UM2509001_en/DOC25061800361_en?country=AU&model=F30bVR)",
+    "src": "https://xpeng.co.th/wp-content/uploads/download/Xpeng%20New%20G6%20User%20Manual%20(English).pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость",
+    "oil": "Смесь этиленгликоля с водой",
+    "vol": "14,8 л",
+    "note": "задний привод около 14,8 л, полный около 15,2 л",
+    "src": "https://xpeng.co.th/wp-content/uploads/download/Xpeng%20New%20G6%20User%20Manual%20(English).pdf"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R1234yf или R134a – смотреть табличку",
+    "vol": "1150±15 г (R1234yf) / 1250±15 г (R134a)",
+    "src": "https://xpeng.co.th/wp-content/uploads/download/Xpeng%20New%20G6%20User%20Manual%20(English).pdf"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "vol": "1,04 л",
+    "note": "до метки MAX, объём приблизительный",
+    "src": "https://xpeng.co.th/wp-content/uploads/download/Xpeng%20New%20G6%20User%20Manual%20(English).pdf"
+   }
+  ]
+ },
+ {
+  "brand": "Xpeng",
+  "model": "X9",
+  "sub": "Электро, 2024– (руководство New X9 для Таиланда)",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "FUCHS 4101",
+    "vol": "1,4 л",
+    "note": "только на версиях с передним мотором (полный привод)",
+    "src": "https://xpeng.co.th/wp-content/uploads/download/Xpeng%20New%20X9%20User%20Manual%20(English).pdf"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "FUCHS 4101",
+    "vol": "1,4 л",
+    "src": "https://xpeng.co.th/wp-content/uploads/download/Xpeng%20New%20X9%20User%20Manual%20(English).pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость",
+    "oil": "Shell, универсальный антифриз",
+    "vol": "18,4 л",
+    "note": "задний привод 18,4±2 л, полный 20,2±2 л; в таблице – Shell universal coolant",
+    "src": "https://xpeng.co.th/wp-content/uploads/download/Xpeng%20New%20X9%20User%20Manual%20(English).pdf"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R1234yf или R134a – смотреть табличку",
+    "vol": "1400±15 г (R1234yf) / 1550±15 г (R134a)",
+    "note": "в руководстве X9 RHD для Малайзии – R134a 1550±25 г",
+    "src": "https://xpeng.co.th/wp-content/uploads/download/Xpeng%20New%20X9%20User%20Manual%20(English).pdf"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "vol": "1,02 л",
+    "note": "до метки MAX, объём приблизительный",
+    "src": "https://xpeng.co.th/wp-content/uploads/download/Xpeng%20New%20X9%20User%20Manual%20(English).pdf"
+   }
+  ]
+ },
+ {
+  "brand": "Xpeng",
+  "model": "P7i",
+  "sub": "Электро, 2023– (P7 Global Edition, руководство для Европы)",
+  "note": "Руководство называется «P7 Global Edition»; что это P7i – наш вывод, сверить с машиной.",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "BOT350M3",
+    "vol": "0,8 л",
+    "note": "0,8±0,03 л; только на полном приводе",
+    "src": "https://www.xpeng.com/de/user-manual/UM2503026_en/DOC25031809896_en?country=DE&model=E28A"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "BOT350M3",
+    "vol": "0,9 л",
+    "note": "0,9±0,03 л",
+    "src": "https://www.xpeng.com/de/user-manual/UM2503026_en/DOC25031809896_en?country=DE&model=E28A"
+   },
+   {
+    "name": "Охлаждающая жидкость",
+    "oil": "Смесь этиленгликоля с водой",
+    "vol": "16 л",
+    "note": "задний привод 16 л, полный 17,5 л",
+    "src": "https://www.xpeng.com/de/user-manual/UM2503026_en/DOC25031809896_en?country=DE&model=E28A"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R1234yf",
+    "vol": "1150±25 г",
+    "src": "https://www.xpeng.com/de/user-manual/UM2503026_en/DOC25031809896_en?country=DE&model=E28A"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "vol": "750±50 мл",
+    "src": "https://www.xpeng.com/de/user-manual/UM2503026_en/DOC25031809896_en?country=DE&model=E28A"
+   }
+  ]
+ },
+ {
+  "brand": "Xpeng",
+  "model": "G9",
+  "sub": "Электро, 2023–2024 (руководство G9 2023 для Европы)",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "BOT350M3",
+    "vol": "0,55 л",
+    "note": "0,55±0,05 л; только на полном приводе",
+    "src": "https://www.xpeng.com/de/user-manual/UM2503027_en/DOC25031811888_en?country=DE&model=EABS"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "BOT350M3",
+    "vol": "0,85 л",
+    "note": "0,85±0,08 л",
+    "src": "https://www.xpeng.com/de/user-manual/UM2503027_en/DOC25031811888_en?country=DE&model=EABS"
+   },
+   {
+    "name": "Охлаждающая жидкость",
+    "oil": "Смесь этиленгликоля с водой",
+    "vol": "16 л",
+    "note": "до метки MAX, объём приблизительный",
+    "src": "https://www.xpeng.com/de/user-manual/UM2503027_en/DOC25031811888_en?country=DE&model=EABS"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R-1234yf",
+    "vol": "1240±25 г",
+    "src": "https://www.xpeng.com/de/user-manual/UM2503027_en/DOC25031811888_en?country=DE&model=EABS"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "vol": "0,85 л",
+    "note": "до метки MAX, объём приблизительный",
+    "src": "https://www.xpeng.com/de/user-manual/UM2503027_en/DOC25031811888_en?country=DE&model=EABS"
+   }
+  ]
+ },
+ {
+  "brand": "Xpeng",
+  "model": "G9",
+  "sub": "Электро, 2025– (рестайлинг, руководство G9 2025 для Европы)",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "FUCHS 4101",
+    "vol": "1,65 л",
+    "note": "только на полном приводе",
+    "src": "https://www.xpeng.com/de/user-manual/UM2508005_en/DOC25040900353_en?country=DE&model=EEBY"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "FUCHS 4101",
+    "vol": "1,58 л",
+    "src": "https://www.xpeng.com/de/user-manual/UM2508005_en/DOC25040900353_en?country=DE&model=EEBY"
+   },
+   {
+    "name": "Охлаждающая жидкость",
+    "oil": "Смесь этиленгликоля с водой",
+    "vol": "16 л",
+    "note": "до метки MAX, объём приблизительный",
+    "src": "https://www.xpeng.com/de/user-manual/UM2508005_en/DOC25040900353_en?country=DE&model=EEBY"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R134a или R1234yf – смотреть табличку",
+    "vol": "1250±15 г",
+    "src": "https://www.xpeng.com/de/user-manual/UM2508005_en/DOC25040900353_en?country=DE&model=EEBY"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "vol": "1,03 л",
+    "note": "до метки MAX, объём приблизительный",
+    "src": "https://www.xpeng.com/de/user-manual/UM2508005_en/DOC25040900353_en?country=DE&model=EEBY"
+   }
+  ]
+ },
+ {
+  "brand": "Nio",
+  "model": "ES6",
+  "sub": "Электро, 2023– (европейское название EL6)",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "Castrol BOT350M3",
+    "vol": "0,8 л",
+    "src": "https://www.nio.com/cdn-static/www/user-instructions/EL6/index.html"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "Castrol BOT350M3",
+    "vol": "1 л",
+    "src": "https://www.nio.com/cdn-static/www/user-instructions/EL6/index.html"
+   },
+   {
+    "name": "Охлаждающая жидкость",
+    "oil": "OAT, -40 °C (водный раствор этиленгликоля)",
+    "vol": "13 л",
+    "note": "75 кВт·ч – 13,25 л; 100 кВт·ч – 13 л (CATL) или 12,91 л (CALB)",
+    "src": "https://www.nio.com/cdn-static/www/user-instructions/EL6/index.html"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R1234yf",
+    "vol": "1000 г",
+    "src": "https://www.nio.com/cdn-static/www/user-instructions/EL6/index.html"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "vol": "0,85 л",
+    "src": "https://www.nio.com/cdn-static/www/user-instructions/EL6/index.html"
+   }
+  ]
+ },
+ {
+  "brand": "Nio",
+  "model": "ET5",
+  "sub": "Электро, 2022– (руководство для Европы)",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "Castrol BOT350M3",
+    "vol": "0,8 л",
+    "src": "https://www.nio.com/cdn-static/www/user-instructions/ET5/index.html"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "Castrol BOT350M3",
+    "vol": "1 л",
+    "src": "https://www.nio.com/cdn-static/www/user-instructions/ET5/index.html"
+   },
+   {
+    "name": "Охлаждающая жидкость",
+    "oil": "OAT, -40 °C (водный раствор этиленгликоля)",
+    "vol": "18 л",
+    "note": "100 кВт·ч – 18 л, 12,9 л (CATL) или 12,8 л (CALB); 75 кВт·ч – 13,15 л (A) или 12,8 л (B)",
+    "src": "https://www.nio.com/cdn-static/www/user-instructions/ET5/index.html"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R1234yf",
+    "vol": "1000 г",
+    "src": "https://www.nio.com/cdn-static/www/user-instructions/ET5/index.html"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "vol": "0,9 л",
+    "src": "https://www.nio.com/cdn-static/www/user-instructions/ET5/index.html"
+   }
+  ]
+ },
+ {
+  "brand": "Nio",
+  "model": "ES8",
+  "sub": "Электро, 2018–2023 (первое поколение, руководство для Европы)",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "Castrol BOT350M3",
+    "vol": "1,3 л",
+    "src": "https://www.nio.com/cdn-static/www/user-instructions/ES8/index.html"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "Castrol BOT350M3",
+    "vol": "1,6 л",
+    "src": "https://www.nio.com/cdn-static/www/user-instructions/ES8/index.html"
+   },
+   {
+    "name": "Охлаждающая жидкость",
+    "oil": "OAT, -40 °C (водный раствор этиленгликоля)",
+    "vol": "15,5 л",
+    "src": "https://www.nio.com/cdn-static/www/user-instructions/ES8/index.html"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R1234yf",
+    "vol": "1300 г",
+    "src": "https://www.nio.com/cdn-static/www/user-instructions/ES8/index.html"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "vol": "0,61 л",
+    "src": "https://www.nio.com/cdn-static/www/user-instructions/ES8/index.html"
+   }
+  ]
+ },
+ {
+  "brand": "Nio",
+  "model": "Firefly",
+  "sub": "Электро, 2025– (марка Nio, европейское руководство на английском)",
+  "rows": [
+   {
+    "name": "Задний редуктор",
+    "oil": "Castrol BOT350M3",
+    "vol": "0,8 л",
+    "src": "https://cdn-up-public.firefly.world/www-firefly/user-instructions/FIREFLY/index.html"
+   },
+   {
+    "name": "Охлаждающая жидкость",
+    "oil": "Низкопроводящий антифриз, -40 °C",
+    "vol": "8,1 л",
+    "src": "https://cdn-up-public.firefly.world/www-firefly/user-instructions/FIREFLY/index.html"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R-1234yf",
+    "vol": "400±20 г",
+    "note": "проверить табличку хладагента на машине",
+    "src": "https://cdn-up-public.firefly.world/www-firefly/user-instructions/FIREFLY/index.html"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "vol": "0,75 л",
+    "src": "https://cdn-up-public.firefly.world/www-firefly/user-instructions/FIREFLY/index.html"
+   }
+  ]
+ },
+ {
+  "brand": "Polestar",
+  "model": "2",
+  "sub": "Электро, 2022– (руководство 2025 г., Австралия)",
+  "rows": [
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4 / 5.1",
+    "spec": "DOT 4, 5.1, ISO 4925 класс 6",
+    "src": "https://www.polestar.com/au/manual/polestar-2/2025/article/1abb0e6d68531605c0a80151285539d7/"
+   },
+   {
+    "name": "Масло компрессора кондиционера",
+    "oil": "POE V68",
+    "vol": "110 мл без теплового насоса / 260 мл с тепловым насосом",
+    "src": "https://www.polestar.com/au/manual/polestar-2/2025/article/b176f5ea68531857c0a801514c8b3766/"
+   }
+  ]
+ },
+ {
+  "brand": "Polestar",
+  "model": "4",
+  "sub": "Электро, 2024– (руководство 2025 г., Великобритания)",
+  "rows": [
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "src": "https://www.polestar.com/uk/manual/polestar-4/2025/article/0ed816eed33d98cac0a8cc377bc12bc7-5567940359502005c0a8b0974799ce06-8664b2fa77a7e089c0a8296870d1a409/"
+   },
+   {
+    "name": "Масло компрессора кондиционера",
+    "oil": "POE HAF-68D1C",
+    "vol": "200 мл",
+    "note": "хладагент R1234yf, масса указана только на табличке под капотом",
+    "src": "https://www.polestar.com/uk/manual/polestar-4/2025/article/0ed816eed33d98cac0a8cc377bc12bc7-7b0412c659513e58c0a8b097243fe859-8664b2fa77a7e089c0a8296870d1a409/"
+   }
+  ]
+ },
+ {
+  "brand": "MG",
+  "model": "Cyberster",
+  "sub": "Электро, 2024– (краткое руководство, Великобритания)",
+  "note": "Таблица краткого руководства прочитана через пересказ страницы, не дословно – объёмы сверить.",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "Shell E-Fluid E6 iX (SL2808)",
+    "vol": "1,1 л",
+    "note": "только двухмоторная версия",
+    "src": "https://www.manualslib.com/manual/3718949/Mg-Motor-Mg-Cyberster.html?page=9"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "Shell E-Fluid E6 iX (SL2808)",
+    "vol": "2,35 л",
+    "src": "https://www.manualslib.com/manual/3718949/Mg-Motor-Mg-Cyberster.html?page=9"
+   },
+   {
+    "name": "Охлаждающая жидкость батареи",
+    "oil": "Гликолевый антифриз OAT",
+    "vol": "4,0 л",
+    "src": "https://www.manualslib.com/manual/3718949/Mg-Motor-Mg-Cyberster.html?page=9"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "Гликолевый антифриз OAT",
+    "vol": "5,4 л",
+    "note": "двухмоторная версия 5,4 л; одномоторная 4,8 л",
+    "src": "https://www.manualslib.com/manual/3718949/Mg-Motor-Mg-Cyberster.html?page=9"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "vol": "0,8 л",
+    "src": "https://www.manualslib.com/manual/3718949/Mg-Motor-Mg-Cyberster.html?page=9"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R-1234yf",
+    "vol": "540±20 г",
+    "src": "https://www.manualslib.com/manual/3718949/Mg-Motor-Mg-Cyberster.html?page=9"
+   }
+  ]
+ },
+ {
+  "brand": "MG",
+  "model": "S5 EV",
+  "sub": "Электро, 2025– (ES5; краткое руководство, Великобритания)",
+  "note": "Таблица краткого руководства прочитана через пересказ страницы, не дословно – объёмы сверить.",
+  "rows": [
+   {
+    "name": "Задний редуктор",
+    "oil": "Shell E-Fluid E6 iX (SL2808)",
+    "vol": "0,9 л",
+    "note": "170 кВт – 0,9 л; 125 кВт – 0,85 л",
+    "src": "https://www.manualslib.com/manual/3723055/Mg-Motor-Mgs5-Ev.html?page=8"
+   },
+   {
+    "name": "Охлаждающая жидкость батареи",
+    "oil": "Гликолевый антифриз OAT",
+    "vol": "4,2 л",
+    "src": "https://www.manualslib.com/manual/3723055/Mg-Motor-Mgs5-Ev.html?page=8"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "Гликолевый антифриз OAT",
+    "vol": "5,8 л",
+    "src": "https://www.manualslib.com/manual/3723055/Mg-Motor-Mgs5-Ev.html?page=8"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "vol": "0,8 л",
+    "src": "https://www.manualslib.com/manual/3723055/Mg-Motor-Mgs5-Ev.html?page=8"
+   }
+  ]
+ },
+ {
+  "brand": "Onvo",
+  "model": "L60",
+  "sub": "Электро, 2024– (китайское руководство)",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "Castrol BOT350M3",
+    "vol": "0,8 л",
+    "note": "только на полном приводе",
+    "src": "https://cdn-public.nio.com/www-alps-cn/user-manuals/L60/index.html"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "Castrol BOT350M3",
+    "vol": "1 л",
+    "src": "https://cdn-public.nio.com/www-alps-cn/user-manuals/L60/index.html"
+   },
+   {
+    "name": "Охлаждающая жидкость",
+    "oil": "Водный раствор этиленгликоля с ингибиторами, -40 °C",
+    "vol": "12,56 л",
+    "note": "60 кВт·ч FinDreams: 12,56 л (задний) / 13,06 л (полный); 60 кВт·ч CATL: 11,46 / 11,96 л; 85 кВт·ч: 10,96 / 11,46 л",
+    "src": "https://cdn-public.nio.com/www-alps-cn/user-manuals/L60/index.html"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R134a",
+    "vol": "1000 г",
+    "note": "в руководстве указан R134a – сверить с табличкой на машине",
+    "src": "https://cdn-public.nio.com/www-alps-cn/user-manuals/L60/index.html"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "vol": "1 л",
+    "src": "https://cdn-public.nio.com/www-alps-cn/user-manuals/L60/index.html"
+   }
+  ]
+ },
+ {
+  "brand": "Nio",
+  "model": "ES8",
+  "sub": "Электро, 2023– (второе поколение, в Европе EL8)",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "Castrol BOT350M3",
+    "vol": "1 л",
+    "src": "https://www.nio.com/cdn-static/www/user-instructions/EL8/index.html"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "Castrol BOT350M3",
+    "vol": "1,6 л",
+    "src": "https://www.nio.com/cdn-static/www/user-instructions/EL8/index.html"
+   },
+   {
+    "name": "Охлаждающая жидкость",
+    "oil": "OAT, -40 °C (водный раствор этиленгликоля)",
+    "vol": "14,5 л",
+    "note": "75 кВт·ч – 14,75 л (A) или 14,4 л (B); 100 кВт·ч – 14,5 л (CATL) или 14,41 л (CALB); 150 кВт·ч – 19,6 л",
+    "src": "https://www.nio.com/cdn-static/www/user-instructions/EL8/index.html"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R1234yf",
+    "vol": "1350 г",
+    "src": "https://www.nio.com/cdn-static/www/user-instructions/EL8/index.html"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "vol": "0,98 л",
+    "src": "https://www.nio.com/cdn-static/www/user-instructions/EL8/index.html"
+   }
+  ]
+ },
+ {
+  "brand": "Smart",
+  "model": "#1",
+  "sub": "Электро, 2023– (руководство 25MY, Австралия)",
+  "rows": [
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "Хладагент, допущенный smart (тип – на табличке под капотом)",
+    "vol": "950±20 г с тепловым насосом / 500±20 г без него",
+    "src": "https://au.smart.com/en/digital-manual/files/HX11%2025MY%20Digital%20User%20Manual-AUS%20202506.pdf"
+   },
+   {
+    "name": "Масло компрессора кондиционера",
+    "oil": "Масло компрессора, допущенное smart",
+    "vol": "300 г с тепловым насосом / 150 г без него",
+    "src": "https://au.smart.com/en/digital-manual/files/HX11%2025MY%20Digital%20User%20Manual-AUS%20202506.pdf"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "src": "https://au.smart.com/en/digital-manual/files/HX11%2025MY%20Digital%20User%20Manual-AUS%20202506.pdf"
+   }
+  ]
+ },
+ {
+  "brand": "Smart",
+  "model": "#3",
+  "sub": "Электро, 2024– (руководство 2025, Австралия)",
+  "rows": [
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "Хладагент, допущенный smart (тип – на табличке под капотом)",
+    "vol": "950±20 г с тепловым насосом / 500±20 г без него",
+    "src": "https://au.smart.com/en/digital-manual/files/HC11%20Digital%20User%20Manual-AUS%20202506.pdf"
+   },
+   {
+    "name": "Масло компрессора кондиционера",
+    "oil": "Масло компрессора, допущенное smart",
+    "vol": "300 мл с тепловым насосом / 150 мл без него",
+    "src": "https://au.smart.com/en/digital-manual/files/HC11%20Digital%20User%20Manual-AUS%20202506.pdf"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "src": "https://au.smart.com/en/digital-manual/files/HC11%20Digital%20User%20Manual-AUS%20202506.pdf"
+   }
+  ]
+ },
+ {
+  "brand": "Smart",
+  "model": "#5",
+  "sub": "Электро, 2025– (руководство 27M, Австралия)",
+  "rows": [
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "Хладагент, допущенный smart (тип – на табличке под капотом)",
+    "vol": "925±25 г с тепловым насосом / 525±25 г без него",
+    "src": "https://au.smart.com/en/digital-manual/files/HY11%2027M%20Digital%20User%20Manual-202610-AUS.pdf"
+   },
+   {
+    "name": "Масло компрессора кондиционера",
+    "oil": "Масло компрессора, допущенное smart",
+    "vol": "250 или 210 мл с тепловым насосом / 160 или 170 мл без него",
+    "note": "два исполнения (Specification 1 / 2) – смотреть табличку",
+    "src": "https://au.smart.com/en/digital-manual/files/HY11%2027M%20Digital%20User%20Manual-202610-AUS.pdf"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "src": "https://au.smart.com/en/digital-manual/files/HY11%2027M%20Digital%20User%20Manual-202610-AUS.pdf"
+   }
+  ]
+ }
+]

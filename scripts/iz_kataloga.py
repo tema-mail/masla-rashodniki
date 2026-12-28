@@ -73,7 +73,19 @@ def year(x):
     y = [int(a) for a in re.findall(r'(?:19|20)\d\d', x['years'])]
     if not y: return None
     return (y[0], y[1] if 'по' in x['years'] and len(y) > 1 else None)
-G = collections.OrderedDict(); why = collections.Counter()
+# Карточки из руководств (w1-*, w2-*, w4-*) главнее: та же модель и тот же тип (электро / гибрид) из каталога не берётся
+import glob
+STEM = lambda s: re.sub(r'(phev|hev|dmi|dmp|cdm|reev|erev|emp|emi|shs|csh|ev|touring|hybrid|hi4t)+$', '', norm(re.sub(r'\(.*?\)', '', s)).replace('sealion', 'sl')) or norm(s)
+NUL = lambda k: re.sub(r'(?<=[a-z])0(?=\d)', '', k)  # Seal 06 = Seal 6
+RUK = set()
+for f in glob.glob(f'{ROOT}/research/w[124]-*.json'):
+    for m in json.load(open(f)):
+        t = 'Г' if re.search(r'гибрид|PHEV|HEV|EREV|REEV|DM-i', m.get('sub', '') + m['model'], re.I) else 'Э'
+        for a in [m['model'], *m['model'].split('/'), *re.findall(r'\(([^)]*)\)', m['model'])]: RUK.add((norm(m['brand']), NUL(STEM(a)), t))
+def iz_rukovodstva(B, model, gibrid):
+    m = re.sub(r',\s*[A-Z0-9]{2,6}$|\bII?I?$', '', model)
+    return any((norm(B), NUL(STEM(a)), 'Г' if gibrid else 'Э') in RUK for a in [m, NAME.get(model, m), *m.split('/')])
+G = collections.OrderedDict(); why = collections.Counter(); zam = set()
 for x in D:
     b = x['brand'].split('-', 1)[1]
     if b not in BR: why['марка уже есть или не берём: ' + b] += 1; continue
@@ -82,6 +94,7 @@ for x in D:
     if SKIP.search(t): why['48 В, фургоны'] += 1; continue
     k = norm(x['model'])
     if any((k == h if (B, h) in EXACT or len(h) == 1 and h else k.startswith(h)) for h in HAVE.get(B, [])): why['уже есть'] += 1; continue
+    if iz_rukovodstva(B, x['model'], 'гибрид' in x['fuel']): why['есть из руководства'] += 1; zam.add(f"{B} {x['model']}"); continue
     rr = rows(x)
     if not any(re.search('ДВС|редуктор|коробка', r['name']) and 'Охл' not in r['name'] for r in rr): why['нет узлов'] += 1; continue
     kind = 'Гибрид' if 'гибрид' in x['fuel'] else 'Электро'
@@ -103,3 +116,4 @@ for (b, name, kind, _), v in G.items():
 json.dump(out, open(f'{ROOT}/research/w3-ravenol.json', 'w'), ensure_ascii=False, indent=1)
 json.dump(sorted(pusto), open(f'{ROOT}/research/ravenol/bez-tsifr.json', 'w'), ensure_ascii=False, indent=0)
 print('карточек', len(out), 'моделей', len({(m['brand'], m['model']) for m in out}), 'строк', sum(len(m['rows']) for m in out)); print(dict(why))
+print('уступили руководствам:', '; '.join(sorted(zam)))
