@@ -720,7 +720,8 @@
     "oil": "Shell SL2808",
     "vol": "0,8–0,85 л",
     "src": "https://www.leapmotor.net/docs/default-source/t03-library/ycrcaom2605it-20260511-web-1753d51330b6840cb9e6c96f765427c8d.pdf?sfvrsn=ce743b1_60",
-    "quote": "Reducer oil Shell SL2808 0.8–0.85 L"
+    "quote": "Reducer oil Shell SL2808 0.8–0.85 L",
+    "note": "В таблице – «масло редуктора» без указания оси"
    },
    {
     "name": "Охлаждающая жидкость электропривода",
@@ -750,7 +751,7 @@
     "name": "Задний редуктор",
     "oil": "Idemitsu LI-004C",
     "vol": "1,75 ± 0,05 л",
-    "note": "«Центральный редуктор» (один); у B10 привод задний, в самой таблице ось не названа",
+    "note": "В таблице – «центральный редуктор» (один); ось там не названа, «задний» – по компоновке, проверить",
     "src": "https://www.leapmotor.net/docs/lpmiwebsiteenaulibraries/manuals/leapmotor-b10-owners-manual.pdf?sfvrsn=1ddb1083_2",
     "quote": "Reducer gear oil Idemitsu lubricant LI-004C 1.75 ± 0.05L"
    },
@@ -812,7 +813,7 @@
     "name": "Задний редуктор",
     "oil": "Idemitsu LI-004C",
     "vol": "1,75 ± 0,05 л",
-    "note": "«Центральный редуктор» (один); ось в таблице не названа",
+    "note": "В таблице – «центральный редуктор» (один); ось там не названа, «задний» – по компоновке, проверить",
     "src": "https://www.leapmotor.net/docs/default-source/b10-reev-documents/1782892382893b10_hev_user_manual-(1).pdf?sfvrsn=5203c551_54",
     "quote": "Reducer gear oil Idemitsu lubricant LI-004C (1.75±0.05) L"
    },
@@ -874,7 +875,8 @@
     "src": "https://www.manualslib.com/manual/3965805/Haval-H6-2025.html?page=311",
     "quote": "DOT4 synthetic brake fluid 0.86 ± 0.1"
    }
-  ]
+  ],
+  "note": "Руководство доступно только копией на ManualsLib, дословно перепроверить не удалось – объёмы сверить."
  },
  {
   "brand": "Wey",
@@ -1004,7 +1006,7 @@
     "oil": "0W-20",
     "spec": "API SP или ACEA C5",
     "vol": "5,0 ± 0,1 л",
-    "note": "Без замены фильтра 4,7 ± 0,1 л. Внимание: у Coffee 02 известен мотор 1.5T, а в этом руководстве – 2.0T",
+    "note": "Без замены фильтра 4,7 ± 0,1 л. Перед заливкой сверить мотор по VIN: руководство описывает только 2.0T E20N",
     "src": "https://gwmcars.lv/uploads/Baltic/Warranty/gwm-wey-03-owners-manual-01.05-2025-en.pdf",
     "quote": "E20N: SP 0W-20 ... C5 0W-20; 5.0 ± 0.1 (oil and filter), 4.7 ± 0.1 (only oil)"
    },
@@ -1087,6 +1089,44 @@
     "vol": "2,8–3,4 л",
     "src": "https://www.brownsev.com/pdfs/08-25-2025/wuling-binguo-user-manual-v2.pdf",
     "quote": "Coolant Fluid Ethylene Glycol L 2.8 - 3.4"
+   }
+  ]
+ },
+ {
+  "brand": "Denza",
+  "model": "D9",
+  "sub": "Электро, 2023–, руководство для Индонезии (ред. 01.2025)",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "Castrol BOT 383 (W5)",
+    "vol": "1,5 ± 0,05 л",
+    "src": "https://www.denza.com/material/tengshi-overseas-site/id/support/userguide/Denza_D9_OM_Update_14_January_2025.pdf",
+    "quote": "Castrol BOT-383, W5; Front drive gear transmission oil amount (L) 1.5±0.05"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "Castrol BOT 384",
+    "vol": "0,5 ± 0,05 л",
+    "note": "Только полный привод",
+    "src": "https://www.denza.com/material/tengshi-overseas-site/id/support/userguide/Denza_D9_OM_Update_14_January_2025.pdf",
+    "quote": "Rear drive gear transmission oil type Castrol BOT-384; amount (L) / 0.5±0.05"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "spec": "DOT4",
+    "vol": "1,1 ± 0,02 л",
+    "src": "https://www.denza.com/material/tengshi-overseas-site/id/support/userguide/Denza_D9_OM_Update_14_January_2025.pdf",
+    "quote": "Brake fluid type DOT4; amount (L) 1.1±0.02"
+   },
+   {
+    "name": "Охлаждающая жидкость батареи",
+    "oil": "Этиленгликолевый антифриз",
+    "vol": "3,8 ± 0,5 л (передний привод); 6,8 ± 0,5 л (полный)",
+    "note": "В таблице – общая строка «электроника мотора и батарея»",
+    "src": "https://www.denza.com/material/tengshi-overseas-site/id/support/userguide/Denza_D9_OM_Update_14_January_2025.pdf",
+    "quote": "Motor controller battery coolant: Ethylene glycol long-acting anti-rust antifreeze; 3.8±0.5 / 6.8±0.5"
    }
   ]
  }

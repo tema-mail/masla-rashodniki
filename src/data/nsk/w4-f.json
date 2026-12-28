@@ -645,6 +645,7 @@
     "name": "Передний редуктор",
     "oil": "Shell SL2808",
     "vol": "0,8–0,85 л",
+    "note": "В таблице – «масло редуктора» без указания оси",
     "src": "https://www.leapmotor.net/docs/default-source/t03-library/ycrcaom2605it-20260511-web-1753d51330b6840cb9e6c96f765427c8d.pdf?sfvrsn=ce743b1_60"
    },
    {
@@ -673,7 +674,7 @@
     "name": "Задний редуктор",
     "oil": "Idemitsu LI-004C",
     "vol": "1,75 ± 0,05 л",
-    "note": "«Центральный редуктор» (один); у B10 привод задний, в самой таблице ось не названа",
+    "note": "В таблице – «центральный редуктор» (один); ось там не названа, «задний» – по компоновке, проверить",
     "src": "https://www.leapmotor.net/docs/lpmiwebsiteenaulibraries/manuals/leapmotor-b10-owners-manual.pdf?sfvrsn=1ddb1083_2"
    },
    {
@@ -728,7 +729,7 @@
     "name": "Задний редуктор",
     "oil": "Idemitsu LI-004C",
     "vol": "1,75 ± 0,05 л",
-    "note": "«Центральный редуктор» (один); ось в таблице не названа",
+    "note": "В таблице – «центральный редуктор» (один); ось там не названа, «задний» – по компоновке, проверить",
     "src": "https://www.leapmotor.net/docs/default-source/b10-reev-documents/1782892382893b10_hev_user_manual-(1).pdf?sfvrsn=5203c551_54"
    },
    {
@@ -745,6 +746,7 @@
   "model": "H6 PHEV",
   "sub": "Гибрид (PHEV), 2025–, английское руководство (копия на ManualsLib)",
   "code": "ДВС GW4B15D",
+  "note": "Руководство доступно только копией на ManualsLib, дословно перепроверить не удалось – объёмы сверить.",
   "rows": [
    {
     "name": "Масло ДВС",
@@ -902,7 +904,7 @@
     "oil": "0W-20",
     "spec": "API SP или ACEA C5",
     "vol": "5,0 ± 0,1 л",
-    "note": "Без замены фильтра 4,7 ± 0,1 л. Внимание: у Coffee 02 известен мотор 1.5T, а в этом руководстве – 2.0T",
+    "note": "Без замены фильтра 4,7 ± 0,1 л. Перед заливкой сверить мотор по VIN: руководство описывает только 2.0T E20N",
     "src": "https://gwmcars.lv/uploads/Baltic/Warranty/gwm-wey-03-owners-manual-01.05-2025-en.pdf"
    },
    {
@@ -975,6 +977,40 @@
     "oil": "Этиленгликолевый антифриз",
     "vol": "2,8–3,4 л",
     "src": "https://www.brownsev.com/pdfs/08-25-2025/wuling-binguo-user-manual-v2.pdf"
+   }
+  ]
+ },
+ {
+  "brand": "Denza",
+  "model": "D9",
+  "sub": "Электро, 2023–, руководство для Индонезии (ред. 01.2025)",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "Castrol BOT 383 (W5)",
+    "vol": "1,5 ± 0,05 л",
+    "src": "https://www.denza.com/material/tengshi-overseas-site/id/support/userguide/Denza_D9_OM_Update_14_January_2025.pdf"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "Castrol BOT 384",
+    "vol": "0,5 ± 0,05 л",
+    "note": "Только полный привод",
+    "src": "https://www.denza.com/material/tengshi-overseas-site/id/support/userguide/Denza_D9_OM_Update_14_January_2025.pdf"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "spec": "DOT4",
+    "vol": "1,1 ± 0,02 л",
+    "src": "https://www.denza.com/material/tengshi-overseas-site/id/support/userguide/Denza_D9_OM_Update_14_January_2025.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость батареи",
+    "oil": "Этиленгликолевый антифриз",
+    "vol": "3,8 ± 0,5 л (передний привод); 6,8 ± 0,5 л (полный)",
+    "note": "В таблице – общая строка «электроника мотора и батарея»",
+    "src": "https://www.denza.com/material/tengshi-overseas-site/id/support/userguide/Denza_D9_OM_Update_14_January_2025.pdf"
    }
   ]
  }

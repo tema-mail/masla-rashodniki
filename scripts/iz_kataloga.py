@@ -11,10 +11,10 @@ BR = {'byd':'BYD','chery':'Chery','gac':'GAC','geely':'Geely','changan':'Changan
  'venucia-':'Venucia','stelato-':'Stelato','maextro-':'Maextro','moskvich':'Москвич','mengshi':'M-Hero','omoda':'Omoda','jaecoo':'Jaecoo','umo':'UMO','eonyx-':'Eonyx','jmev-':'JMEV',
  'GWM-Tank':'Tank','avatr':'Avatr'}
 # уже есть в справочнике (таблица владельца или руководства) – по началу названия без пробелов и знаков
-HAVE = {'BYD':['songplus','songmax','e2','yuanup','yuanplus','han','sealion07','songl','qinplus','tangev','seal','dolphin','tangdm','songpro','seagull','fangchengbaoleopard8','fangchengbaoleopard3','yangwangu8','yangwangu9'],
+HAVE = {'BYD':['songplus','songmax','e2','yuanup','yuanplus','han','sealion07','songl','qinplus','tangev','seal','dolphin','tangdm','songpro','seagull','fangchengbaoleopard8','fangchengbaoleopard3','yangwangu8','yangwangu9','shark'],
  'Changan':['nevoqiyuana07','nevoqiyuanq07','qiyuanq05','qiyuana06','deepalshenlansl03','deepall07','deepalshenlang318','deepals05','deepalshenlans07','deepalshenlans7','deepalshenlans09','hunterk50','nevoqiyuanhunter'],
- 'Denza':['z9'],'Evolute':['ispace','ipro','ijoy','isky'],'Exeed':['sterraetexlantixet','et8'],'Chery':['icar03','icarv23','icarv27'],
- 'GAC':['aionyplus','trumpchis9','trumpchis7','trumpchigs8','m8trumpchi','trumpchie8'],
+ 'Denza':['z9'],'Evolute':['ispace','ipro','ijoy','isky'],'Exeed':['sterraetexlantixet','et8'],'Chery':['icar03','icarv23','icarv27','tiggo7pro'],
+ 'GAC':['aionyplus','trumpchis9','trumpchis7','trumpchigs8','m8trumpchi','trumpchie8','trumpchie9','aionhyperht','trumpchiemkoo'],
  'Geely':['galaxye8','ex5e5','monjaro','galaxym7','geomexingyuan','geometryc','galaxystarship7','jiyue'],'Hongqi':['hs9','eqm5','hs7'],'JAC':['m3'],
  'Leapmotor':['zerorunc11'],'Lynk & Co':['08','900','06','01','z20'],'MG':['4ev'],'SAIC':['mg4'],'Stelato':['s9'],'Tank':[''],'Avatr':['11','12','07','06'],
  'Weltmeister':['ex5','ex5z'],'Xiaomi':['su7','yu7','mx11'],'Zeekr':['001','007','009','x','7x','8x','9x'],'Voyah':[''],'Москвич':['3']}

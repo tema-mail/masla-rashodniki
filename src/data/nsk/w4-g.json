@@ -152,6 +152,7 @@
   "model": "Tiggo 7 PHEV",
   "sub": "Гибрид PHEV (Tiggo 7 Pro Max PHEV), 2023–, руководство для Чили (испанский)",
   "code": "ДВС SQRE4T15C, коробка 351HHA",
+  "note": "Только ДВС SQRE4T15C с коробкой 351HHA. На новые CSH (ДВС SQRH4J15) эти объёмы не переносить.",
   "rows": [
    {
     "name": "Масло ДВС",
@@ -198,6 +199,7 @@
   "model": "Tiggo 8 PHEV",
   "sub": "Гибрид PHEV (Tiggo 8 Pro PHEV), 2023–, руководство для Чили (испанский)",
   "code": "ДВС SQRE4T15C, коробка 351HHA",
+  "note": "Только ДВС SQRE4T15C с коробкой 351HHA. На новые CSH (ДВС SQRH4J15) эти объёмы не переносить.",
   "rows": [
    {
     "name": "Масло ДВС",
@@ -516,33 +518,6 @@
   ]
  },
  {
-  "brand": "Geely",
-  "model": "Starship 7 (EX5 EM-i)",
-  "sub": "Гибрид PHEV, 2025–, руководство для Чили (испанский), экспортное имя EX5 EM-i",
-  "rows": [
-   {
-    "name": "Масло ДВС",
-    "oil": "0W-20 (выше +40 °C максимума – 5W-40)",
-    "spec": "API SP",
-    "vol": "4,3 л «сухой»; 4,0 л при замене (в таблице «тип влажный»)",
-    "src": "https://www.geely.cl/content/uploads/2026/05/Manual-de-Usuario-EX5-EM-i_compressed.pdf"
-   },
-   {
-    "name": "Охлаждающая жидкость ДВС",
-    "oil": "Этиленгликолевая, одобренная Geely",
-    "vol": "9,5 л",
-    "src": "https://www.geely.cl/content/uploads/2026/05/Manual-de-Usuario-EX5-EM-i_compressed.pdf"
-   },
-   {
-    "name": "Тормозная жидкость",
-    "oil": "DOT4",
-    "spec": "DOT4",
-    "vol": "0,86 л",
-    "src": "https://www.geely.cl/content/uploads/2026/05/Manual-de-Usuario-EX5-EM-i_compressed.pdf"
-   }
-  ]
- },
- {
   "brand": "Jaecoo",
   "model": "J5 EV",
   "sub": "Электро, 2025–, руководство для Италии (итальянский)",
@@ -621,6 +596,296 @@
     "oil": "PVE (с тепловым насосом) / PAG (без него)",
     "vol": "PVE – 220±10 г; PAG – 180±10 г",
     "src": "https://omodajaecooitalia.com/wp-content/uploads/Omoda-5-EV-20241105_compressed.pdf"
+   }
+  ]
+ },
+ {
+  "brand": "Omoda",
+  "model": "7 PHEV (SHS)",
+  "sub": "Гибрид PHEV, 2025–, руководство для Италии (итальянский)",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "0W-20",
+    "spec": "ACEA C5",
+    "vol": "4,5±0,2 л",
+    "note": "с заменой фильтра",
+    "src": "https://omodajaecooitalia.com/wp-content/uploads/Omoda-7-SHS-P-04062026.pdf"
+   },
+   {
+    "name": "Гибридная коробка (DHT)",
+    "oil": "TITAN DHT 5105",
+    "spec": "DHT5105",
+    "vol": "4,1±0,1 л",
+    "src": "https://omodajaecooitalia.com/wp-content/uploads/Omoda-7-SHS-P-04062026.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость ДВС",
+    "oil": "OAT (на органических кислотах)",
+    "spec": "OAT",
+    "vol": "8,0±0,5 л",
+    "src": "https://omodajaecooitalia.com/wp-content/uploads/Omoda-7-SHS-P-04062026.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость батареи",
+    "oil": "OAT (на органических кислотах)",
+    "spec": "OAT",
+    "vol": "7,5±0,5 л",
+    "note": "в руководстве – низкотемпературный контур",
+    "src": "https://omodajaecooitalia.com/wp-content/uploads/Omoda-7-SHS-P-04062026.pdf"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "spec": "DOT4",
+    "src": "https://omodajaecooitalia.com/wp-content/uploads/Omoda-7-SHS-P-04062026.pdf"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R1234yf",
+    "vol": "550±15 г",
+    "src": "https://omodajaecooitalia.com/wp-content/uploads/Omoda-7-SHS-P-04062026.pdf"
+   },
+   {
+    "name": "Масло компрессора кондиционера",
+    "oil": "PVE",
+    "spec": "PVE",
+    "vol": "180±10 г",
+    "src": "https://omodajaecooitalia.com/wp-content/uploads/Omoda-7-SHS-P-04062026.pdf"
+   }
+  ]
+ },
+ {
+  "brand": "Omoda",
+  "model": "9 PHEV (SHS)",
+  "sub": "Гибрид PHEV, 2025–, руководство для Италии (итальянский)",
+  "code": "коробка 351HHB",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "0W-20",
+    "spec": "ACEA C5",
+    "vol": "4,5±0,2 л",
+    "note": "с заменой фильтра",
+    "src": "https://omodajaecooitalia.com/wp-content/uploads/Omoda-9-SHS-P-04062026.pdf"
+   },
+   {
+    "name": "Гибридная коробка (DHT)",
+    "oil": "TITAN DHT 5105",
+    "spec": "DHT5105",
+    "vol": "4,7±0,2 л",
+    "note": "коробка 351HHB",
+    "src": "https://omodajaecooitalia.com/wp-content/uploads/Omoda-9-SHS-P-04062026.pdf"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "Castrol BOT 805 C EV",
+    "spec": "Castrol BOT 805 C EV",
+    "vol": "1,4±0,05 л",
+    "note": "задний электромотор, если есть",
+    "src": "https://omodajaecooitalia.com/wp-content/uploads/Omoda-9-SHS-P-04062026.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость ДВС",
+    "oil": "OAT (на органических кислотах)",
+    "spec": "OAT",
+    "vol": "8,5±0,5 л",
+    "src": "https://omodajaecooitalia.com/wp-content/uploads/Omoda-9-SHS-P-04062026.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость батареи",
+    "oil": "OAT (на органических кислотах)",
+    "spec": "OAT",
+    "vol": "короткий запас – 7,0±0,5 л; длинный – 8,0±0,5 л",
+    "note": "в руководстве – низкотемпературный контур",
+    "src": "https://omodajaecooitalia.com/wp-content/uploads/Omoda-9-SHS-P-04062026.pdf"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "spec": "DOT4",
+    "src": "https://omodajaecooitalia.com/wp-content/uploads/Omoda-9-SHS-P-04062026.pdf"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R1234yf",
+    "vol": "700±15 г",
+    "src": "https://omodajaecooitalia.com/wp-content/uploads/Omoda-9-SHS-P-04062026.pdf"
+   },
+   {
+    "name": "Масло компрессора кондиционера",
+    "oil": "PVE",
+    "spec": "PVE",
+    "vol": "180±10 г",
+    "src": "https://omodajaecooitalia.com/wp-content/uploads/Omoda-9-SHS-P-04062026.pdf"
+   }
+  ]
+ },
+ {
+  "brand": "Omoda",
+  "model": "5 HEV (SHS-H)",
+  "sub": "Гибрид HEV, 2025–, руководство для Италии (итальянский)",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "0W-20",
+    "spec": "ACEA C5",
+    "vol": "4,5±0,2 л",
+    "note": "с заменой фильтра",
+    "src": "https://omodajaecooitalia.com/wp-content/uploads/Omoda-5-SHS-H-04062026.pdf"
+   },
+   {
+    "name": "Гибридная коробка (DHT)",
+    "oil": "TITAN DHT 5105",
+    "spec": "DHT5105",
+    "vol": "4,1±0,1 л",
+    "src": "https://omodajaecooitalia.com/wp-content/uploads/Omoda-5-SHS-H-04062026.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость ДВС",
+    "oil": "OAT (на органических кислотах)",
+    "spec": "OAT",
+    "vol": "8 л",
+    "src": "https://omodajaecooitalia.com/wp-content/uploads/Omoda-5-SHS-H-04062026.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость батареи",
+    "oil": "OAT (на органических кислотах)",
+    "spec": "OAT",
+    "vol": "7,5 л",
+    "note": "в руководстве – низкотемпературный контур",
+    "src": "https://omodajaecooitalia.com/wp-content/uploads/Omoda-5-SHS-H-04062026.pdf"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "spec": "DOT4",
+    "src": "https://omodajaecooitalia.com/wp-content/uploads/Omoda-5-SHS-H-04062026.pdf"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R1234yf",
+    "vol": "620±15 г",
+    "src": "https://omodajaecooitalia.com/wp-content/uploads/Omoda-5-SHS-H-04062026.pdf"
+   },
+   {
+    "name": "Масло компрессора кондиционера",
+    "oil": "PAG",
+    "spec": "PAG",
+    "vol": "180±10 г",
+    "src": "https://omodajaecooitalia.com/wp-content/uploads/Omoda-5-SHS-H-04062026.pdf"
+   }
+  ]
+ },
+ {
+  "brand": "GAC",
+  "model": "M8 PHEV",
+  "sub": "Гибрид PHEV, 2025–, руководство для Австралии (английский)",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "0W-20",
+    "spec": "API SN / ILSAC GF-5",
+    "vol": "при замене с фильтром 4,8 л; полный 5,4 л",
+    "src": "https://eu-www-resouce-cdn.gacgroup.com/static/AU/platform/language/common/202509/1759135148807-M8_PHEV_OwnersManual.pdf"
+   },
+   {
+    "name": "Гибридная коробка (DHT)",
+    "oil": "GHTF",
+    "spec": "GHTF",
+    "vol": "полный 6,3±0,2 л; при замене 4,4±0,2 л",
+    "src": "https://eu-www-resouce-cdn.gacgroup.com/static/AU/platform/language/common/202509/1759135148807-M8_PHEV_OwnersManual.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость ДВС",
+    "oil": "DF-6 (-35 °C)",
+    "spec": "DF-6",
+    "vol": "12,4±0,3 л",
+    "src": "https://eu-www-resouce-cdn.gacgroup.com/static/AU/platform/language/common/202509/1759135148807-M8_PHEV_OwnersManual.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость интеркулера",
+    "oil": "DF-6 (-35 °C)",
+    "spec": "DF-6",
+    "vol": "5,1±0,2 л",
+    "src": "https://eu-www-resouce-cdn.gacgroup.com/static/AU/platform/language/common/202509/1759135148807-M8_PHEV_OwnersManual.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость батареи",
+    "oil": "DF-6 (-35 °C)",
+    "spec": "DF-6",
+    "vol": "4,1±0,2 л",
+    "src": "https://eu-www-resouce-cdn.gacgroup.com/static/AU/platform/language/common/202509/1759135148807-M8_PHEV_OwnersManual.pdf"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "spec": "DOT4",
+    "vol": "1,02±0,05 л",
+    "src": "https://eu-www-resouce-cdn.gacgroup.com/static/AU/platform/language/common/202509/1759135148807-M8_PHEV_OwnersManual.pdf"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R134a (HFC-134a)",
+    "spec": "HFC-134a",
+    "vol": "925±15 г",
+    "src": "https://eu-www-resouce-cdn.gacgroup.com/static/AU/platform/language/common/202509/1759135148807-M8_PHEV_OwnersManual.pdf"
+   }
+  ]
+ },
+ {
+  "brand": "GAC",
+  "model": "E9 PHEV",
+  "sub": "Гибрид PHEV, 2025–, руководство для Гонконга (английский)",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "0W-20",
+    "spec": "API SN / ILSAC GF-5",
+    "vol": "при замене с фильтром 4,8 л; полный 5,4 л",
+    "src": "https://sg-www-resouce-cdn.gacgroup.com/static/HK/platform/language/common/202510/1761726225397-E9_PHEV_Owners_manual.pdf"
+   },
+   {
+    "name": "Гибридная коробка (DHT)",
+    "oil": "GHTF",
+    "spec": "GHTF",
+    "vol": "полный 6,3±0,2 л; при замене 4,4±0,2 л",
+    "src": "https://sg-www-resouce-cdn.gacgroup.com/static/HK/platform/language/common/202510/1761726225397-E9_PHEV_Owners_manual.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость ДВС",
+    "oil": "DF-6 (-35 °C)",
+    "spec": "DF-6",
+    "vol": "12,4±0,3 л",
+    "src": "https://sg-www-resouce-cdn.gacgroup.com/static/HK/platform/language/common/202510/1761726225397-E9_PHEV_Owners_manual.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость интеркулера",
+    "oil": "DF-6 (-35 °C)",
+    "spec": "DF-6",
+    "vol": "5,1±0,2 л",
+    "src": "https://sg-www-resouce-cdn.gacgroup.com/static/HK/platform/language/common/202510/1761726225397-E9_PHEV_Owners_manual.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость батареи",
+    "oil": "DF-6 (-35 °C)",
+    "spec": "DF-6",
+    "vol": "4,1±0,2 л",
+    "src": "https://sg-www-resouce-cdn.gacgroup.com/static/HK/platform/language/common/202510/1761726225397-E9_PHEV_Owners_manual.pdf"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "spec": "DOT4",
+    "vol": "1,02±0,05 л",
+    "src": "https://sg-www-resouce-cdn.gacgroup.com/static/HK/platform/language/common/202510/1761726225397-E9_PHEV_Owners_manual.pdf"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R134a (HFC-134a)",
+    "spec": "HFC-134a",
+    "vol": "925±15 г",
+    "src": "https://sg-www-resouce-cdn.gacgroup.com/static/HK/platform/language/common/202510/1761726225397-E9_PHEV_Owners_manual.pdf"
    }
   ]
  }

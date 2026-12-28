@@ -30,7 +30,7 @@ ADD_MAP = {
  ('Li Auto (Lixiang)', 'L9'): ('L6 / L7 / L8 / L9', '', ' (L9)'),
 }
 # Дубли: эти записи перекрыты более полными из других файлов
-SKIP = {('w2-d.json', 'Geely', 'EX2 (Xingyuan)'), ('ev.json', 'Voyah', 'Free'), ('ev.json', 'Li Auto (Lixiang)', 'L7'), ('ev.json', 'Li Auto (Lixiang)', 'L9')}
+SKIP = {('w4-g.json', 'Geely', 'Starship 7 (EX5 EM-i)'), ('w2-d.json', 'Geely', 'EX2 (Xingyuan)'), ('ev.json', 'Voyah', 'Free'), ('ev.json', 'Li Auto (Lixiang)', 'L7'), ('ev.json', 'Li Auto (Lixiang)', 'L9')}
 def fix(s): return re.sub(r'\s*—\s*', ' – ', s).strip() if isinstance(s, str) else s
 def ru(s):  # названия без китайских иероглифов; ссылки и примечания не трогать – в адресах руководств есть иероглифы
     s = re.sub(r'\s*[（(][^()（）]*[\u4e00-\u9fff][^()（）]*[)）]', lambda m: '' if not re.search(r'[A-Za-zА-я]{3}', m[0]) else re.sub(r'\s*[\u4e00-\u9fff]+[\dA-Za-z]*', '', m[0]), fix(s))

@@ -2461,30 +2461,6 @@
  },
  {
   "brand": "GAC",
-  "model": "Aion Hyper HT",
-  "sub": "Электро, 180 / 250 кВт·ч, 2023–",
-  "note": "Источник – каталог подбора RAVENOL, не руководство завода. Прочерк в объёме: в каталоге стоит круглая заглушка, лить по уровню.",
-  "rows": [
-   {
-    "name": "Задний редуктор",
-    "oil": "Аналог: RAVENOL EV-Synto Super Fluid 75W E-TF",
-    "vol": "2,4 л",
-    "src": "https://podbor.ravenol.ru/1-cars/736-gac/201308-aion-hyper-ht/206349-ev-2wd-180-kwh250-kwh"
-   },
-   {
-    "name": "Тормозная жидкость",
-    "oil": "DOT 4 LV",
-    "src": "https://podbor.ravenol.ru/1-cars/736-gac/201308-aion-hyper-ht/206349-ev-2wd-180-kwh250-kwh"
-   },
-   {
-    "name": "Охлаждающая жидкость",
-    "oil": "Аналог: Антифриз RAVENOL OTC Protect C12+ Premix -40C (готовый)",
-    "src": "https://podbor.ravenol.ru/1-cars/736-gac/201308-aion-hyper-ht/206349-ev-2wd-180-kwh250-kwh"
-   }
-  ]
- },
- {
-  "brand": "GAC",
   "model": "Aion Hyper SSR",
   "sub": "Электро, полный привод, 900 кВт·ч, 2022–",
   "note": "Источник – каталог подбора RAVENOL, не руководство завода. Прочерк в объёме: в каталоге стоит круглая заглушка, лить по уровню.",
@@ -2587,63 +2563,6 @@
  },
  {
   "brand": "GAC",
-  "model": "Trumpchi E9",
-  "sub": "Электро, 2023–",
-  "note": "Источник – каталог подбора RAVENOL, не руководство завода. Прочерк в объёме: в каталоге стоит круглая заглушка, лить по уровню.",
-  "rows": [
-   {
-    "name": "Передний редуктор",
-    "oil": "Аналог: Масло АКПП RAVENOL DCT-LV Fluid",
-    "vol": "4 л",
-    "src": "https://podbor.ravenol.ru/1-cars/736-gac/201323-TRUMPCHI-E9/206371-ev-2wd-274-kvt"
-   },
-   {
-    "name": "Тормозная жидкость",
-    "oil": "DOT 4",
-    "vol": "0,8 л",
-    "src": "https://podbor.ravenol.ru/1-cars/736-gac/201323-TRUMPCHI-E9/206371-ev-2wd-274-kvt"
-   },
-   {
-    "name": "Охлаждающая жидкость",
-    "oil": "Аналог: Антифриз RAVENOL OTC Protect C12+ Premix -40C (готовый)",
-    "vol": "10,2 л",
-    "src": "https://podbor.ravenol.ru/1-cars/736-gac/201323-TRUMPCHI-E9/206371-ev-2wd-274-kvt"
-   }
-  ]
- },
- {
-  "brand": "GAC",
-  "model": "Trumpchi E9",
-  "sub": "Гибрид PHEV, передний привод, 2023–",
-  "note": "Источник – каталог подбора RAVENOL, не руководство завода. Прочерк в объёме: в каталоге стоит круглая заглушка, лить по уровню.",
-  "rows": [
-   {
-    "name": "Масло ДВС (4B20J2)",
-    "oil": "SAE 0W-20 или 5W-30",
-    "vol": "4 л",
-    "src": "https://podbor.ravenol.ru/1-cars/736-gac/201323-TRUMPCHI-E9/210334-20-hybrid-phev-fwd-2wd-4b20j2-182-ls-134-kvt"
-   },
-   {
-    "name": "Гибридная коробка",
-    "oil": "Аналог: RAVENOL EV-Synto Extra Fluid 70W E-TF",
-    "src": "https://podbor.ravenol.ru/1-cars/736-gac/201323-TRUMPCHI-E9/210334-20-hybrid-phev-fwd-2wd-4b20j2-182-ls-134-kvt"
-   },
-   {
-    "name": "Тормозная жидкость",
-    "oil": "DOT 4",
-    "vol": "0,8 л",
-    "src": "https://podbor.ravenol.ru/1-cars/736-gac/201323-TRUMPCHI-E9/210334-20-hybrid-phev-fwd-2wd-4b20j2-182-ls-134-kvt"
-   },
-   {
-    "name": "Охлаждающая жидкость",
-    "oil": "Аналог: Антифриз RAVENOL OTC Protect C12+ Premix -40C (готовый)",
-    "vol": "10,2 л",
-    "src": "https://podbor.ravenol.ru/1-cars/736-gac/201323-TRUMPCHI-E9/210334-20-hybrid-phev-fwd-2wd-4b20j2-182-ls-134-kvt"
-   }
-  ]
- },
- {
-  "brand": "GAC",
   "model": "Aion S Max",
   "sub": "Электро, 2023–",
   "note": "Источник – каталог подбора RAVENOL, не руководство завода. Прочерк в объёме: в каталоге стоит круглая заглушка, лить по уровню.",
@@ -2663,42 +2582,6 @@
     "name": "Охлаждающая жидкость",
     "oil": "Аналог: Антифриз RAVENOL OTC Protect C12+ Premix -40C (готовый)",
     "src": "https://podbor.ravenol.ru/1-cars/736-gac/201341-aion-s-max/206401-ev-2wd-595-kwh679-kwh"
-   }
-  ]
- },
- {
-  "brand": "GAC",
-  "model": "Trumpchi Emkoo / Yingku",
-  "sub": "Гибрид HEV, 2022–",
-  "note": "Источник – каталог подбора RAVENOL, не руководство завода. Прочерк в объёме: в каталоге стоит круглая заглушка, лить по уровню.",
-  "rows": [
-   {
-    "name": "Масло ДВС (4B20L1)",
-    "oil": "SAE 0W-30 или 5W-30",
-    "vol": "5,4 л",
-    "src": "https://podbor.ravenol.ru/1-cars/736-gac/201527-trumpchi-emkoo/206844-20-dht-hybrid-2wd-4b20l1-140-ls"
-   },
-   {
-    "name": "Гибридная коробка",
-    "oil": "Аналог: RAVENOL EV-Synto Extra Fluid 70W E-TF",
-    "src": "https://podbor.ravenol.ru/1-cars/736-gac/201527-trumpchi-emkoo/206844-20-dht-hybrid-2wd-4b20l1-140-ls"
-   },
-   {
-    "name": "Тормозная жидкость",
-    "oil": "DOT 4 LV",
-    "vol": "0,82 л",
-    "src": "https://podbor.ravenol.ru/1-cars/736-gac/201527-trumpchi-emkoo/206844-20-dht-hybrid-2wd-4b20l1-140-ls"
-   },
-   {
-    "name": "Охлаждающая жидкость",
-    "oil": "Аналог: Антифриз RAVENOL OTC Protect C12+ Premix -40C (готовый)",
-    "vol": "10,2 л",
-    "src": "https://podbor.ravenol.ru/1-cars/736-gac/201527-trumpchi-emkoo/206844-20-dht-hybrid-2wd-4b20l1-140-ls"
-   },
-   {
-    "name": "Охлаждающая жидкость батареи",
-    "oil": "Аналог: Антифриз RAVENOL OTC Protect C12+ Premix -40C (готовый)",
-    "src": "https://podbor.ravenol.ru/1-cars/736-gac/201527-trumpchi-emkoo/206844-20-dht-hybrid-2wd-4b20l1-140-ls"
    }
   ]
  },
@@ -4859,40 +4742,6 @@
  },
  {
   "brand": "BYD",
-  "model": "Shark",
-  "sub": "Гибрид PHEV, полный привод, 2024–",
-  "note": "Источник – каталог подбора RAVENOL, не руководство завода. Прочерк в объёме: в каталоге стоит круглая заглушка, лить по уровню.",
-  "rows": [
-   {
-    "name": "Масло ДВС (BYD476ZQF)",
-    "oil": "SAE 0W-20",
-    "vol": "4 л",
-    "src": "https://podbor.ravenol.ru/1-cars/82-byd/201609-shark/207082-15-phev-15-4wd"
-   },
-   {
-    "name": "Гибридная коробка",
-    "oil": "Аналог: RAVENOL EV-Synto Extra Fluid 70W E-TF",
-    "src": "https://podbor.ravenol.ru/1-cars/82-byd/201609-shark/207082-15-phev-15-4wd"
-   },
-   {
-    "name": "Задний редуктор",
-    "oil": "Аналог: RAVENOL EV-Synto Super Fluid 75W E-TF",
-    "src": "https://podbor.ravenol.ru/1-cars/82-byd/201609-shark/207082-15-phev-15-4wd"
-   },
-   {
-    "name": "Тормозная жидкость",
-    "oil": "DOT 4 LV",
-    "src": "https://podbor.ravenol.ru/1-cars/82-byd/201609-shark/207082-15-phev-15-4wd"
-   },
-   {
-    "name": "Охлаждающая жидкость",
-    "oil": "Аналог: Антифриз RAVENOL OTC Protect C12+ Premix -40C (готовый)",
-    "src": "https://podbor.ravenol.ru/1-cars/82-byd/201609-shark/207082-15-phev-15-4wd"
-   }
-  ]
- },
- {
-  "brand": "BYD",
   "model": "Seal 07",
   "sub": "Гибрид PHEV, 2023–",
   "note": "Источник – каталог подбора RAVENOL, не руководство завода. Прочерк в объёме: в каталоге стоит круглая заглушка, лить по уровню.",
@@ -5555,48 +5404,6 @@
     "name": "Охлаждающая жидкость",
     "oil": "Аналог: Антифриз RAVENOL ETC Protect C12evo Premix -40C (готовый)",
     "src": "https://podbor.ravenol.ru/1-cars/94-changan/202787-eado-iii/210081-15-hybrid-phev-fwd-2wd-jl473zqa"
-   }
-  ]
- },
- {
-  "brand": "Chery",
-  "model": "Tiggo 7 Pro PHEV",
-  "sub": "Гибрид PHEV, 19,2 кВт·ч, 2023–",
-  "note": "Источник – каталог подбора RAVENOL, не руководство завода. Прочерк в объёме: в каталоге стоит круглая заглушка, лить по уровню.",
-  "rows": [
-   {
-    "name": "Масло ДВС (SQRE4T15C)",
-    "oil": "SAE 5W-30 или 5W-40",
-    "vol": "4,7 л",
-    "src": "https://podbor.ravenol.ru/1-cars/97-chery/10427-tiggo-7-pro--tiggo-7-pro-plug-in-hybrid-t1e/207563-15-t-phev-2wd-sqre4t15c-192-kwh-235-ls"
-   },
-   {
-    "name": "Гибридная коробка",
-    "oil": "Аналог: RAVENOL EV-Synto Extra Fluid 70W E-TF",
-    "src": "https://podbor.ravenol.ru/1-cars/97-chery/10427-tiggo-7-pro--tiggo-7-pro-plug-in-hybrid-t1e/207563-15-t-phev-2wd-sqre4t15c-192-kwh-235-ls"
-   },
-   {
-    "name": "Задний редуктор",
-    "oil": "Аналог: RAVENOL EV-Synto Extra Fluid 70W E-TF",
-    "src": "https://podbor.ravenol.ru/1-cars/97-chery/10427-tiggo-7-pro--tiggo-7-pro-plug-in-hybrid-t1e/207563-15-t-phev-2wd-sqre4t15c-192-kwh-235-ls"
-   },
-   {
-    "name": "Тормозная жидкость",
-    "oil": "DOT 4 LV",
-    "vol": "0,9 л",
-    "src": "https://podbor.ravenol.ru/1-cars/97-chery/10427-tiggo-7-pro--tiggo-7-pro-plug-in-hybrid-t1e/207563-15-t-phev-2wd-sqre4t15c-192-kwh-235-ls"
-   },
-   {
-    "name": "Охлаждающая жидкость ДВС",
-    "oil": "Аналог: Антифриз RAVENOL ETC Protect C12evo Premix -40C (готовый)",
-    "vol": "10,57 л",
-    "src": "https://podbor.ravenol.ru/1-cars/97-chery/10427-tiggo-7-pro--tiggo-7-pro-plug-in-hybrid-t1e/207563-15-t-phev-2wd-sqre4t15c-192-kwh-235-ls"
-   },
-   {
-    "name": "Охлаждающая жидкость батареи",
-    "oil": "Аналог: Антифриз RAVENOL ETC Protect C12evo Premix -40C (готовый)",
-    "vol": "3,08 л",
-    "src": "https://podbor.ravenol.ru/1-cars/97-chery/10427-tiggo-7-pro--tiggo-7-pro-plug-in-hybrid-t1e/207563-15-t-phev-2wd-sqre4t15c-192-kwh-235-ls"
    }
   ]
  },
