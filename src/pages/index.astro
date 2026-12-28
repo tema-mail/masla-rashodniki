@@ -33,6 +33,9 @@ const searchText = (brand: string, m: Model) =>
     .join(' ')
     .toLowerCase();
 
+// Адреса внутри примечаний – короткой ссылкой, а не длинной строкой: нечётные куски после split – это адреса.
+const parts = (v: string) => v.split(/(https?:\/\/[^\s)]+[^\s).,;:])/);
+
 // Неразрывные пробелы в объёме, чтобы «л» не отрывалось от числа; «±» можно переносить целиком: «1,15 / ± 0,1 л».
 const nb = (v: string) => v.replace(/ (±) /g, ' $1\u00a0').replace(/(\d) (л|мл|г)(?![а-яa-z])/g, '$1\u00a0$2');
 ---
@@ -124,7 +127,7 @@ const nb = (v: string) => v.replace(/ (±) /g, ' $1\u00a0').replace(/(\d) (л|м
                                 ) : (
                                   <div class="meta">аналог {r.alt.join(' · ')}</div>
                                 ))}
-                              {r.note && <div class="rnote">{r.note}</div>}
+                              {r.note && <div class="rnote">{parts(r.note).map((p, i) => (i % 2 ? <a href={p} target="_blank" rel="noopener">ссылка</a> : p))}</div>}
                               {r.src && (
                                 <a class="src" href={r.src} target="_blank" rel="noopener noreferrer">
                                   источник
@@ -139,7 +142,7 @@ const nb = (v: string) => v.replace(/ (±) /g, ' $1\u00a0').replace(/(\d) (л|м
                     ))}
                   </table>
 
-                  {m.note && <p class="note">{m.note}</p>}
+                  {m.note && <p class="note">{parts(m.note).map((p, i) => (i % 2 ? <a href={p} target="_blank" rel="noopener">ссылка</a> : p))}</p>}
                 </article>
               ))}
             </div>
