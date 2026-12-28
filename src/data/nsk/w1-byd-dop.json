@@ -1,0 +1,113 @@
+[
+ {
+  "brand": "BYD",
+  "model": "Song Plus DM-i",
+  "sub": "Гибрид PHEV, 2021–, китайская версия",
+  "code": "BYD6470ST6HEV, BYD6483ST6HEV; ДВС BYD472QA / BYD476ZQC",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "0W-20",
+    "spec": "API SP / ACEA C5",
+    "vol": "3,0 л (BYD472QA) / 3,7 л (BYD476ZQC, полный привод)",
+    "src": "https://toyota-club.net/files/techdata/alt/byd_song_plus.htm"
+   },
+   {
+    "name": "Гибридная коробка (EHS)",
+    "oil": "EHSF-1 (кузов BYD6470) / EHSF-2LV (кузов BYD6483)",
+    "vol": "замена 3,0 л, полный 3,6 л; полный привод HEV3 – 3,5 / 4,1 л",
+    "note": "Жидкости разные: сверить по коду кузова на табличке.",
+    "src": "https://toyota-club.net/files/techdata/alt/byd_song_plus.htm"
+   },
+   {
+    "name": "Задний редуктор (полный привод, HEV3)",
+    "oil": "Shell S3 ATF MD3",
+    "vol": "0,75–0,85 л",
+    "src": "https://toyota-club.net/files/techdata/alt/byd_song_plus.htm"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "HZY6 / DOT4",
+    "vol": "1,06 ± 0,05 л (кузов BYD6470) / 1,1 л (BYD6483, HEV3)",
+    "note": "Для кузова BYD6483 указана только HZY6.",
+    "src": "https://toyota-club.net/files/techdata/alt/byd_song_plus.htm"
+   }
+  ]
+ },
+ {
+  "brand": "BYD",
+  "model": "Song Plus EV",
+  "sub": "Электро, 2020–, китайская версия",
+  "code": "BYD6470SBEV, BYD6483SBEV",
+  "rows": [
+   {
+    "name": "Редуктор (BYD6470SBEV, SBEV1)",
+    "oil": "Shell S3 ATF MD3",
+    "vol": "0,7–0,8 л",
+    "src": "https://toyota-club.net/files/techdata/alt/byd_song_plus.htm",
+    "alt": [
+     "Total GL-4 75W-90",
+     "JSD-75W"
+    ]
+   },
+   {
+    "name": "Редуктор (BYD6470SBEV2)",
+    "oil": "Castrol BOT 805C EV",
+    "vol": "1,1 ± 0,1 л",
+    "src": "https://toyota-club.net/files/techdata/alt/byd_song_plus.htm"
+   },
+   {
+    "name": "Редуктор (BYD6483SBEV)",
+    "oil": "Castrol BOT 384",
+    "vol": "0,6 ± 0,05 л",
+    "src": "https://toyota-club.net/files/techdata/alt/byd_song_plus.htm",
+    "alt": [
+     "Shell S3 ATF MD3",
+     "JSD-75W"
+    ]
+   },
+   {
+    "name": "Редуктор (BYD6483SBEV1)",
+    "oil": "Castrol BOT 383",
+    "vol": "1,5 ± 0,05 л",
+    "src": "https://toyota-club.net/files/techdata/alt/byd_song_plus.htm"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "vol": "4,4 л (SBEV, SBEV1) / 3,5 л (SBEV2) / 4,0 ± 0,5 л (BYD6483)",
+    "src": "https://toyota-club.net/files/techdata/alt/byd_song_plus.htm"
+   },
+   {
+    "name": "Охлаждающая жидкость батареи",
+    "vol": "5,5 л (кузов BYD6470)",
+    "src": "https://toyota-club.net/files/techdata/alt/byd_song_plus.htm"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "vol": "1,1 ± 0,05 л",
+    "src": "https://toyota-club.net/files/techdata/alt/byd_song_plus.htm"
+   }
+  ]
+ },
+ {
+  "brand": "BYD",
+  "model": "Yuan Plus",
+  "addTo": "Yuan Plus",
+  "nsk": 1,
+  "rows": [
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "BYD-40",
+    "vol": "3,9 ± 0,1 л",
+    "src": "https://toyota-club.net/files/techdata/alt/byd_yuan_plus.htm"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "HZY6 / DOT4",
+    "vol": "1,05 ± 0,05 л",
+    "src": "https://toyota-club.net/files/techdata/alt/byd_yuan_plus.htm"
+   }
+  ]
+ }
+]

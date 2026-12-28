@@ -29,18 +29,28 @@ ADD_MAP = {
  ('Li Auto (Lixiang)', 'L9'): ('L6 / L7 / L8 / L9', '', ' (L9)'),
 }
 # Дубли: эти записи перекрыты более полными из других файлов
-SKIP = {('ev.json', 'Voyah', 'Free'), ('ev.json', 'Li Auto (Lixiang)', 'L7'), ('ev.json', 'Li Auto (Lixiang)', 'L9')}
+SKIP = {('w2-d.json', 'Geely', 'EX2 (Xingyuan)'), ('ev.json', 'Voyah', 'Free'), ('ev.json', 'Li Auto (Lixiang)', 'L7'), ('ev.json', 'Li Auto (Lixiang)', 'L9')}
 def fix(s): return re.sub(r'\s*—\s*', ' – ', s).strip() if isinstance(s, str) else s
+def ru(s):  # названия без китайских иероглифов; ссылки и примечания не трогать – в адресах руководств есть иероглифы
+    s = re.sub(r'\s*[（(][^()（）]*[\u4e00-\u9fff][^()（）]*[)）]', lambda m: '' if not re.search(r'[A-Za-zА-я]{3}', m[0]) else re.sub(r'\s*[\u4e00-\u9fff]+[\dA-Za-z]*', '', m[0]), fix(s))
+    return re.sub(r'  +', ' ', re.sub(r'[\u4e00-\u9fff]+\d*', '', s)).strip()
+def reduktor(row):
+    # Каталог RAVENOL пишет редукторам круглые 1 и 2 л, а руководства дают другое (Seagull 0,55 л против 2,5; Leopard 8 5,7 против 2; S07 1 против 2):
+    # такой объём не показываем как норму, только в примечании
+    v = row.get('vol', '')
+    if 'ravenol' in row.get('src', '').lower() and 'редуктор' in row['name'].lower() and re.search(r'(?<![\d,])(1|2|1,0[12]) л', v):
+        row['vol'] = 'по уровню'
+        row['note'] = f"Каталог RAVENOL даёт: {v} – руководством не подтверждено, на других машинах эта цифра расходилась с заводской. Лить по контрольному отверстию или мерить слитое."
 files = {}
 dropped = []
 for f in sorted(os.listdir(R)):
-    if not f.endswith('.json'): continue
+    if not f.endswith('.json') or f.startswith('drom-'): continue
     out = []
     for m in json.load(open(os.path.join(R, f))):
         brand = BRAND.get(m['brand'].lower(), m['brand'])
         if (f, brand, m['model']) in SKIP: continue
-        e = {'brand': brand, 'model': fix(m['model'])}
-        sub = fix(m.get('sub', ''))
+        e = {'brand': brand, 'model': ru(m['model'])}
+        sub = ru(m.get('sub', ''))
         if sub.lower().startswith('дополнение'):
             e['addTo'] = e['model']
             rest = sub.split(':', 1)[1].strip() if ':' in sub else ''
@@ -49,7 +59,7 @@ for f in sorted(os.listdir(R)):
             if keep(sub) is False:  # поколение закончилось до 2023 – не берём
                 dropped.append(f"{m['brand']} {m['model']} | {sub}"); continue
             if sub: e['sub'] = sub
-        if m.get('code'): e['code'] = fix(m['code'])
+        if m.get('code'): e['code'] = ru(m['code'])
         if m.get('note') and 'addTo' not in e: e['note'] = fix(m['note'])
         k = DROM.get((brand, m['model'])) or next((v for (b, mm), v in DROM.items() if b == brand and m['model'].startswith(mm)), None)
         if not k:  # общее правило: объявления «Марка Модель…» на drom (все варианты названия)
@@ -66,6 +76,7 @@ for f in sorted(os.listdir(R)):
         for r in m['rows']:
             row = {x: fix(r[x]) for x in ('name', 'oil', 'spec', 'part', 'vol', 'note', 'src') if r.get(x)}
             if r.get('alt'): row['alt'] = [fix(a) for a in r['alt'] if a]
+            reduktor(row)
             rows.append(row)
         for pb, pm, ps, pn, upd in PATCH:
             if brand == pb and e['model'] == pm and e.get('sub', '').startswith(ps):

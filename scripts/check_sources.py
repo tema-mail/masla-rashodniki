@@ -1,9 +1,10 @@
 """Сверка собранных строк с источниками: открывается ли src и есть ли там цитата (quote).
 Запуск: python scripts/check_sources.py research/w1-a.json …  Нужен pymupdf (для PDF).
 Статусы: ОК – цитата найдена; ЧИСЛА – цитаты нет, но все числа объёма на странице есть; НЕТ – не найдено; НЕДОСТУПНО – страница не открылась или пустая (JS)."""
-import collections, html, json, re, subprocess, sys, urllib.parse
+import collections, hashlib, html, json, os, re, tempfile, subprocess, sys, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 
+CACHE = os.path.join(tempfile.gettempdir(), 'masla-istochniki')
 norm = lambda s: re.sub(r'[^0-9a-zа-яё\u4e00-\u9fff]', '', html.unescape(s).lower())
 nums = lambda s: set(re.findall(r'\d+(?:\.\d+)?', (s or '').replace(',', '.')))
 
@@ -11,8 +12,17 @@ def fetch(u):
     try:
         q = urllib.parse.quote(u.split('#')[0], safe=':/?&=%+,;@~()!*\'$')
         if not q.startswith('http'): raise ValueError('не ссылка')
-        b = subprocess.run(['curl', '-sLf', '--compressed', '--max-time', '40', '--max-filesize', '80000000', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131 Safari/537.36', '--', q], capture_output=True).stdout
-        if not b: raise ValueError('curl: пусто')
+        os.makedirs(CACHE, exist_ok=True)
+        c = os.path.join(CACHE, hashlib.md5(q.encode()).hexdigest())
+        if os.path.exists(c): b = open(c, 'rb').read()
+        else:
+            b = b''
+            for ua in ('Mozilla/5.0', 'curl/8.7.1', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131 Safari/537.36'):
+                x = subprocess.run(['curl', '-sLf', '--compressed', '--max-time', '50', '--max-filesize', '120000000', '-A', ua, '--', q], capture_output=True)
+                if x.returncode == 0 and len(x.stdout) > len(b): b = x.stdout
+                if b[:4] == b'%PDF' or len(b) > 30000: break
+            if not b: raise ValueError('curl: пусто')
+            open(c, 'wb').write(b)
         if b[:4] == b'%PDF':
             import pymupdf
             return ' '.join(p.get_text() for p in pymupdf.open(stream=b, filetype='pdf'))

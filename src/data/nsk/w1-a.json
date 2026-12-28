@@ -1,0 +1,553 @@
+[
+ {
+  "brand": "Changan Deepal",
+  "model": "S07",
+  "sub": "Гибрид EREV (REEV), 2023–",
+  "code": "ДВС 1,5 л атмосферный, электропривод XTDM66, батарея 31,74 кВт·ч",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "5W-30",
+    "spec": "SN/GF-5 или выше, Q/JD J-GY5",
+    "vol": "3,8 ± 0,1 л",
+    "note": "Каталог RAVENOL указывает 3,6 л – верить руководству.",
+    "src": "https://online.flippingbook.com/view/909168157/220/"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "Castrol BOT805C EV",
+    "vol": "1,0 л",
+    "note": "Каталог RAVENOL указывает 2 л – верить руководству.",
+    "src": "https://online.flippingbook.com/view/909168157/220/"
+   },
+   {
+    "name": "Охлаждающая жидкость (общий объём по руководству)",
+    "oil": "Антифриз LEC-II-40",
+    "spec": "Q/JD1028, LEC-II-40",
+    "vol": "11,6 л",
+    "note": "Руководство даёт одну цифру без разбивки по контурам; единица измерения в таблице не напечатана.",
+    "src": "https://online.flippingbook.com/view/909168157/220/"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "HZY4 или DOT4",
+    "spec": "HZY4 / DOT4",
+    "vol": "950 ± 50 мл",
+    "src": "https://online.flippingbook.com/view/909168157/220/"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R134a",
+    "vol": "480 г",
+    "note": "Для версии под R1234yf проверить шильдик на машине.",
+    "src": "https://online.flippingbook.com/view/909168157/220/"
+   },
+   {
+    "name": "Масло компрессора кондиционера",
+    "oil": "FVC 56EA",
+    "vol": "140 мл",
+    "src": "https://online.flippingbook.com/view/909168157/220/"
+   }
+  ]
+ },
+ {
+  "brand": "Changan Deepal",
+  "model": "S07",
+  "sub": "Электро, 2023–",
+  "code": "Электропривод XTDM16, батарея 79,97 кВт·ч, задний привод",
+  "rows": [
+   {
+    "name": "Задний редуктор",
+    "oil": "Castrol BOT805C EV",
+    "vol": "1,0 л",
+    "note": "Замена каждые 3 года или 60 000 км (регламент австралийского руководства).",
+    "src": "https://www.deepal.com.au/media/lemnpbqs/deepal_s07_owners_manual_211125.pdf"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода и батареи",
+    "oil": "Антифриз LEC-II-40",
+    "spec": "Q/JD1028, LEC-II-40",
+    "vol": "13 ± 0,2 л",
+    "note": "Общий объём; замена каждые 3 года или 80 000 км.",
+    "src": "https://www.deepal.com.au/media/lemnpbqs/deepal_s07_owners_manual_211125.pdf"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "HZY4 или DOT4",
+    "spec": "HZY4 / DOT4",
+    "vol": "950 ± 50 мл",
+    "note": "Замена каждые 4 года или 40 000 км.",
+    "src": "https://www.deepal.com.au/media/lemnpbqs/deepal_s07_owners_manual_211125.pdf"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R134a или R1234yf (по исполнению)",
+    "vol": "550 г (допуск вниз 10 г)",
+    "src": "https://www.deepal.com.au/media/lemnpbqs/deepal_s07_owners_manual_211125.pdf"
+   },
+   {
+    "name": "Масло компрессора кондиционера",
+    "oil": "FVC 56EA",
+    "vol": "160 мл",
+    "src": "https://www.deepal.com.au/media/lemnpbqs/deepal_s07_owners_manual_211125.pdf"
+   }
+  ]
+ },
+ {
+  "brand": "Geely",
+  "model": "EX2 (Xingyuan)",
+  "sub": "Электро, 2024–",
+  "rows": [
+   {
+    "name": "Редуктор",
+    "oil": "DEXRON VI ATF",
+    "spec": "DEXRON VI",
+    "note": "Бразильская гарантийная книжка Geely EX2 (PDF на стороннем сайте). Объём не указан. По каталогу RAVENOL (не проверено) объём 1 л: https://podbor.ravenol.ru/1-cars/189-geely/201942-geome-xingyuan/207838-ev-3012-kwh-4016-kwh-2wd-79-ls-116-ls Каталог предлагает 70W – следовать книжке (DEXRON VI).",
+    "src": "https://carroscomcamanzi.com.br/garantia-byd-dolphin-vs-geely-ex2-quais-as-pegadinhas/geely_ex2_manual_de_garantia_2025-13-00-51"
+   },
+   {
+    "name": "Охлаждающая жидкость батареи",
+    "oil": "Антифриз на этиленгликоле, одобренный Geely",
+    "note": "Бразильская гарантийная книжка Geely EX2 (PDF на стороннем сайте). Объём не указан. По каталогу RAVENOL (не проверено) объём 10 л: https://podbor.ravenol.ru/1-cars/189-geely/201942-geome-xingyuan/207838-ev-3012-kwh-4016-kwh-2wd-79-ls-116-ls",
+    "src": "https://carroscomcamanzi.com.br/garantia-byd-dolphin-vs-geely-ex2-quais-as-pegadinhas/geely_ex2_manual_de_garantia_2025-13-00-51"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "Антифриз на этиленгликоле, одобренный Geely",
+    "note": "Бразильская гарантийная книжка Geely EX2 (PDF на стороннем сайте). Объём не указан.",
+    "src": "https://carroscomcamanzi.com.br/garantia-byd-dolphin-vs-geely-ex2-quais-as-pegadinhas/geely_ex2_manual_de_garantia_2025-13-00-51"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "spec": "DOT4",
+    "note": "Бразильская гарантийная книжка Geely EX2 (PDF на стороннем сайте). Объём не указан. По каталогу RAVENOL (не проверено) объём 1 л: https://podbor.ravenol.ru/1-cars/189-geely/201942-geome-xingyuan/207838-ev-3012-kwh-4016-kwh-2wd-79-ls-116-ls",
+    "src": "https://carroscomcamanzi.com.br/garantia-byd-dolphin-vs-geely-ex2-quais-as-pegadinhas/geely_ex2_manual_de_garantia_2025-13-00-51"
+   }
+  ]
+ },
+ {
+  "brand": "Changan",
+  "model": "UNI-K iDD",
+  "sub": "Гибрид PHEV, 2022–",
+  "code": "ДВС JL473ZQ6, коробка DCT6 / HF640",
+  "note": "Источник – каталог подбора RAVENOL, а не руководство завода. Объёмы ориентировочные: на Deepal S07 каталог разошёлся с руководством (редуктор 2 л против 1 л). Заливать по уровню.",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "0W-20",
+    "vol": "4 л",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/200153-uni-k/206172-15-t-idd-hybrid-phev-2wd-jl473zq6"
+   },
+   {
+    "name": "Гибридная коробка (DCT6)",
+    "oil": "RAVENOL DCT-LV Fluid (аналог по каталогу)",
+    "vol": "4,9 л",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/200153-uni-k/206172-15-t-idd-hybrid-phev-2wd-jl473zq6"
+   },
+   {
+    "name": "Охлаждающая жидкость (общий объём по каталогу)",
+    "oil": "Антифриз -40 °C (аналог по каталогу: RAVENOL OTC Protect C12+)",
+    "vol": "9,3 л",
+    "note": "Завод использует свою жидкость – не смешивать без полной замены.",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/200153-uni-k/206172-15-t-idd-hybrid-phev-2wd-jl473zq6"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT 4 LV",
+    "spec": "DOT 4 LV",
+    "vol": "0,8 л",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/200153-uni-k/206172-15-t-idd-hybrid-phev-2wd-jl473zq6"
+   }
+  ]
+ },
+ {
+  "brand": "Changan",
+  "model": "UNI-V iDD",
+  "sub": "Гибрид PHEV, 2023–",
+  "code": "ДВС JL473ZQ6 / JL473Q5",
+  "note": "Источник – каталог подбора RAVENOL, а не руководство завода. Объёмы ориентировочные: на Deepal S07 каталог разошёлся с руководством (редуктор 2 л против 1 л). Заливать по уровню.",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "0W-20",
+    "vol": "4 л",
+    "note": "Масло коробки не записано: каталог называет узел eCVT с жидкостью для электроредуктора, тип коробки не подтверждён вторым источником.",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/200151-uni-v/206215-15-phev-idd-2wd-jl473zq6"
+   },
+   {
+    "name": "Охлаждающая жидкость (общий объём по каталогу)",
+    "oil": "Антифриз -40 °C (аналог по каталогу: RAVENOL OTC Protect C12+)",
+    "vol": "8,7 л",
+    "note": "Завод использует свою жидкость – не смешивать без полной замены.",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/200151-uni-v/206215-15-phev-idd-2wd-jl473zq6"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT 4",
+    "spec": "DOT 4",
+    "vol": "0,73 л",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/200151-uni-v/206215-15-phev-idd-2wd-jl473zq6"
+   }
+  ]
+ },
+ {
+  "brand": "Changan",
+  "model": "UNI-Z iDD",
+  "sub": "Гибрид PHEV, по каталогу с 2021",
+  "code": "ДВС JL469Q1, коробка eCVT TZ270XY551",
+  "note": "Источник – каталог подбора RAVENOL, а не руководство завода. Объёмы ориентировочные: на Deepal S07 каталог разошёлся с руководством (редуктор 2 л против 1 л). Заливать по уровню.",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "0W-20",
+    "vol": "4 л",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/201495-uni-z/206764-15-hybrid-phev-fwd-2wd-jl469q1"
+   },
+   {
+    "name": "Гибридная коробка (eCVT)",
+    "oil": "RAVENOL EV-Synto ATF E-Transmission Fluid (аналог по каталогу)",
+    "note": "Объём редуктора не пишем: каталог даёт 2 л, а на Deepal S07 он расходится с руководством вдвое (2 л против 1 л). Только по контрольному уровню.",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/201495-uni-z/206764-15-hybrid-phev-fwd-2wd-jl469q1"
+   },
+   {
+    "name": "Охлаждающая жидкость (общий объём по каталогу)",
+    "oil": "Антифриз -40 °C (аналог по каталогу: RAVENOL OTC Protect C12+)",
+    "vol": "8,7 л",
+    "note": "Завод использует свою жидкость – не смешивать без полной замены.",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/201495-uni-z/206764-15-hybrid-phev-fwd-2wd-jl469q1"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT 4",
+    "spec": "DOT 4",
+    "vol": "0,73 л",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/201495-uni-z/206764-15-hybrid-phev-fwd-2wd-jl469q1"
+   }
+  ]
+ },
+ {
+  "brand": "Changan",
+  "model": "Qiyuan Q05",
+  "sub": "Гибрид PHEV, 2023–",
+  "code": "ДВС JL473Q5 / JL469Q1",
+  "note": "Источник – каталог подбора RAVENOL, а не руководство завода. Объёмы ориентировочные: на Deepal S07 каталог разошёлся с руководством (редуктор 2 л против 1 л). Заливать по уровню.",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "0W-30 / 5W-30",
+    "vol": "3,8 л",
+    "note": "Коробку не записали: каталог указывает ременный вариатор, для гибрида это сомнительно.",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/201494-qiyuan-q05/206762-15-hybrid-phev-2wd-jl473q5"
+   },
+   {
+    "name": "Охлаждающая жидкость (общий объём по каталогу)",
+    "oil": "Антифриз -40 °C (аналог по каталогу: RAVENOL OTC Protect C12+)",
+    "vol": "5,3 л",
+    "note": "Завод использует свою жидкость – не смешивать без полной замены.",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/201494-qiyuan-q05/206762-15-hybrid-phev-2wd-jl473q5"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT 4",
+    "spec": "DOT 4",
+    "vol": "0,8 л",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/201494-qiyuan-q05/206762-15-hybrid-phev-2wd-jl473q5"
+   }
+  ]
+ },
+ {
+  "brand": "Changan",
+  "model": "Qiyuan Q05",
+  "sub": "Электро, по каталогу с 2023",
+  "code": "Электропривод TZ180XS002, 120 кВт, передний привод",
+  "note": "Источник – каталог подбора RAVENOL, а не руководство завода. Объёмы ориентировочные: на Deepal S07 каталог разошёлся с руководством (редуктор 2 л против 1 л). Заливать по уровню.",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "RAVENOL EV-Synto Extra Fluid 70W E-TF (аналог по каталогу)",
+    "vol": "0,75 л",
+    "note": "Каталог даёт 0,75 л; руководства нет.",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/201494-qiyuan-q05/210661-ev-40-kvch-fwd-2wd-163-ls-120-kvt"
+   },
+   {
+    "name": "Охлаждающая жидкость (общий объём по каталогу)",
+    "oil": "Антифриз -40 °C (аналог по каталогу: RAVENOL OTC Protect C12+)",
+    "vol": "6 л",
+    "note": "Завод использует свою жидкость – не смешивать без полной замены.",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/201494-qiyuan-q05/210661-ev-40-kvch-fwd-2wd-163-ls-120-kvt"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT 4",
+    "spec": "DOT 4",
+    "vol": "0,8 л",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/201494-qiyuan-q05/210661-ev-40-kvch-fwd-2wd-163-ls-120-kvt"
+   }
+  ]
+ },
+ {
+  "brand": "Changan",
+  "model": "Qiyuan Q07",
+  "sub": "Гибрид PHEV, 2024–",
+  "code": "ДВС JL469Q1 / JL469ZQ1, коробка eCVT TZ270XY552",
+  "note": "Источник – каталог подбора RAVENOL, а не руководство завода. Объёмы ориентировочные: на Deepal S07 каталог разошёлся с руководством (редуктор 2 л против 1 л). Заливать по уровню.",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "0W-20",
+    "vol": "4 л",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/202065-qiyuan--nevo-c798/208219-15-hybrid-phev-2wd-jl469q1-224-ls-165-kvt"
+   },
+   {
+    "name": "Гибридная коробка (eCVT)",
+    "oil": "RAVENOL EV-Synto Extra Fluid 70W E-TF (аналог по каталогу)",
+    "note": "Объём редуктора не пишем: каталог даёт 2 л, а на Deepal S07 он расходится с руководством вдвое (2 л против 1 л). Только по контрольному уровню.",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/202065-qiyuan--nevo-c798/208219-15-hybrid-phev-2wd-jl469q1-224-ls-165-kvt"
+   },
+   {
+    "name": "Охлаждающая жидкость (общий объём по каталогу)",
+    "oil": "Антифриз -40 °C (аналог по каталогу: RAVENOL ETC Protect C12evo)",
+    "vol": "10 л",
+    "note": "Завод использует свою жидкость – не смешивать без полной замены.",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/202065-qiyuan--nevo-c798/208219-15-hybrid-phev-2wd-jl469q1-224-ls-165-kvt"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT 4 LV",
+    "spec": "DOT 4 LV",
+    "vol": "1 л",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/202065-qiyuan--nevo-c798/208219-15-hybrid-phev-2wd-jl469q1-224-ls-165-kvt"
+   }
+  ]
+ },
+ {
+  "brand": "Changan",
+  "model": "Qiyuan A06",
+  "sub": "Гибрид EREV, 2025–",
+  "code": "ДВС JL469Q1, задний электропривод",
+  "note": "Источник – каталог подбора RAVENOL, а не руководство завода. Объёмы ориентировочные: на Deepal S07 каталог разошёлся с руководством (редуктор 2 л против 1 л). Заливать по уровню.",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "0W-20 / 5W-30",
+    "vol": "4 л",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/202575-qiyuan-a06/209340-15-hybrid-e-rev-rwd-2wd-jl469q1-98-ls-72-kvt"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "RAVENOL EV-Synto Extra Fluid 70W E-TF (аналог по каталогу)",
+    "vol": "1,5 л",
+    "note": "Каталог даёт 1,5 л; руководства нет.",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/202575-qiyuan-a06/209340-15-hybrid-e-rev-rwd-2wd-jl469q1-98-ls-72-kvt"
+   },
+   {
+    "name": "Охлаждающая жидкость (общий объём по каталогу)",
+    "oil": "Антифриз -40 °C (аналог по каталогу: RAVENOL ETC Protect C12evo)",
+    "vol": "10 л",
+    "note": "Завод использует свою жидкость – не смешивать без полной замены.",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/202575-qiyuan-a06/209340-15-hybrid-e-rev-rwd-2wd-jl469q1-98-ls-72-kvt"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT 4 LV",
+    "spec": "DOT 4 LV",
+    "vol": "1 л",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/202575-qiyuan-a06/209340-15-hybrid-e-rev-rwd-2wd-jl469q1-98-ls-72-kvt"
+   }
+  ]
+ },
+ {
+  "brand": "Changan",
+  "model": "Qiyuan A06",
+  "sub": "Электро, 2025–",
+  "code": "Электропривод TZ180XS002 / ATDM04",
+  "note": "Источник – каталог подбора RAVENOL, а не руководство завода. Объёмы ориентировочные: на Deepal S07 каталог разошёлся с руководством (редуктор 2 л против 1 л). Заливать по уровню.",
+  "rows": [
+   {
+    "name": "Редуктор",
+    "oil": "RAVENOL EV-Synto Extra Fluid 70W E-TF (аналог по каталогу)",
+    "note": "Допуск у аналога BOT 805C EV. Каталог даёт 2 л и передний привод – не проверено, лить по контрольному уровню.",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/202575-qiyuan-a06/209339-ev-fwd-2wd-163-hp-286-hp-120-kw-210-kw-tz180xs002-atdm04"
+   },
+   {
+    "name": "Охлаждающая жидкость (общий объём по каталогу)",
+    "oil": "Антифриз -40 °C (аналог по каталогу: RAVENOL ETC Protect C12evo)",
+    "vol": "10 л",
+    "note": "Завод использует свою жидкость – не смешивать без полной замены.",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/202575-qiyuan-a06/209339-ev-fwd-2wd-163-hp-286-hp-120-kw-210-kw-tz180xs002-atdm04"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT 4 LV",
+    "spec": "DOT 4 LV",
+    "vol": "1 л",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/202575-qiyuan-a06/209339-ev-fwd-2wd-163-hp-286-hp-120-kw-210-kw-tz180xs002-atdm04"
+   }
+  ]
+ },
+ {
+  "brand": "Changan Deepal",
+  "model": "S09",
+  "sub": "Гибрид EREV, 2024–",
+  "code": "ДВС JL469ZQ1, задний или полный привод",
+  "note": "Источник – каталог подбора RAVENOL, а не руководство завода. Объёмы ориентировочные: на Deepal S07 каталог разошёлся с руководством (редуктор 2 л против 1 л). Заливать по уровню.",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "0W-20 / 5W-30",
+    "vol": "4 л",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/202578-deepal-shenlan-s09/209344-15-hybrid-e-rev-rwd-2wd-jl469zq1-150-ls-110-kvt"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "RAVENOL EV-Synto Extra Fluid 70W E-TF (аналог по каталогу)",
+    "note": "Задний привод: привод ATDM02. Объём редуктора не пишем: каталог даёт 2 л, а на Deepal S07 он расходится с руководством вдвое (2 л против 1 л). Только по контрольному уровню.",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/202578-deepal-shenlan-s09/209344-15-hybrid-e-rev-rwd-2wd-jl469zq1-150-ls-110-kvt"
+   },
+   {
+    "name": "Передний редуктор",
+    "oil": "RAVENOL EV-Synto Extra Fluid 70W E-TF (аналог по каталогу)",
+    "note": "Только полный привод (AYDM01). Объём редуктора не пишем: каталог даёт 2 л, а на Deepal S07 он расходится с руководством вдвое (2 л против 1 л). Только по контрольному уровню.",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/202578-deepal-shenlan-s09/209346-15-hybrid-e-rev-awd-4wd-jl469zq1-150-ls-110-kvt"
+   },
+   {
+    "name": "Охлаждающая жидкость (общий объём по каталогу)",
+    "oil": "Антифриз -40 °C (аналог по каталогу: RAVENOL ETC Protect C12evo)",
+    "vol": "10 л",
+    "note": "Завод использует свою жидкость – не смешивать без полной замены.",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/202578-deepal-shenlan-s09/209344-15-hybrid-e-rev-rwd-2wd-jl469zq1-150-ls-110-kvt"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT 4 LV",
+    "spec": "DOT 4 LV",
+    "vol": "1 л",
+    "src": "https://podbor.ravenol.ru/1-cars/94-changan/202578-deepal-shenlan-s09/209344-15-hybrid-e-rev-rwd-2wd-jl469zq1-150-ls-110-kvt"
+   }
+  ]
+ },
+ {
+  "brand": "Zeekr",
+  "model": "009",
+  "sub": "Электро, полный привод, 2022–",
+  "note": "Источник – каталог подбора RAVENOL, а не руководство завода. Объёмы ориентировочные: на Deepal S07 каталог разошёлся с руководством (редуктор 2 л против 1 л). Заливать по уровню.",
+  "rows": [
+   {
+    "name": "Передний редуктор (2022–2024)",
+    "oil": "ATF Dexron VI (аналог по каталогу)",
+    "spec": "GMN 10060 (Dexron VI)",
+    "vol": "по уровню",
+    "note": "Каталог RAVENOL даёт: 1 л – руководством не подтверждено, на других машинах эта цифра расходилась с заводской. Лить по контрольному отверстию или мерить слитое.",
+    "src": "https://podbor.ravenol.ru/1-cars/763-zeekr/200464-009/203048-009-awd-4wd",
+    "alt": [
+     "RAVENOL EV-Synto Extra Fluid 70W E-TF (BOT 805C EV)"
+    ]
+   },
+   {
+    "name": "Передний редуктор (после 2024)",
+    "oil": "ATF Dexron VI (аналог по каталогу)",
+    "spec": "GMN 10060 (Dexron VI)",
+    "vol": "1,8 л",
+    "note": "Каталог предлагает на выбор две разные жидкости – до замены проверить, что залито с завода. Для машин после 2024.",
+    "src": "https://podbor.ravenol.ru/1-cars/763-zeekr/200464-009/203048-009-awd-4wd",
+    "alt": [
+     "RAVENOL EV-Synto Extra Fluid 70W E-TF (BOT 805C EV)"
+    ]
+   },
+   {
+    "name": "Задний редуктор (2022–2024)",
+    "oil": "ATF Dexron VI (аналог по каталогу)",
+    "spec": "GMN 10060 (Dexron VI)",
+    "vol": "по уровню",
+    "note": "Каталог RAVENOL даёт: 1 л – руководством не подтверждено, на других машинах эта цифра расходилась с заводской. Лить по контрольному отверстию или мерить слитое.",
+    "src": "https://podbor.ravenol.ru/1-cars/763-zeekr/200464-009/203048-009-awd-4wd",
+    "alt": [
+     "RAVENOL EV-Synto Extra Fluid 70W E-TF (BOT 805C EV)"
+    ]
+   },
+   {
+    "name": "Задний редуктор (после 2024)",
+    "oil": "ATF Dexron VI (аналог по каталогу)",
+    "spec": "GMN 10060 (Dexron VI)",
+    "vol": "по уровню",
+    "note": "Каталог RAVENOL даёт: 2 л – руководством не подтверждено, на других машинах эта цифра расходилась с заводской. Лить по контрольному отверстию или мерить слитое.",
+    "src": "https://podbor.ravenol.ru/1-cars/763-zeekr/200464-009/203048-009-awd-4wd",
+    "alt": [
+     "RAVENOL EV-Synto Extra Fluid 70W E-TF (BOT 805C EV)"
+    ]
+   },
+   {
+    "name": "Охлаждающая жидкость (общий объём по каталогу)",
+    "oil": "Антифриз -40 °C (аналог по каталогу: RAVENOL HTC Protect MB 325.0)",
+    "vol": "20 л",
+    "note": "Завод использует свою жидкость – не смешивать без полной замены.",
+    "src": "https://podbor.ravenol.ru/1-cars/763-zeekr/200464-009/203048-009-awd-4wd"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT 4 LV",
+    "spec": "DOT 4 LV",
+    "vol": "1 л",
+    "src": "https://podbor.ravenol.ru/1-cars/763-zeekr/200464-009/203048-009-awd-4wd"
+   }
+  ]
+ },
+ {
+  "brand": "Zeekr",
+  "model": "009",
+  "sub": "Электро, задний привод, 2024–",
+  "code": "Электропривод TZ235XYC01",
+  "note": "Источник – каталог подбора RAVENOL, а не руководство завода. Объёмы ориентировочные: на Deepal S07 каталог разошёлся с руководством (редуктор 2 л против 1 л). Заливать по уровню.",
+  "rows": [
+   {
+    "name": "Задний редуктор",
+    "oil": "ATF Dexron VI (аналог по каталогу)",
+    "spec": "GMN 10060 (Dexron VI)",
+    "vol": "по уровню",
+    "note": "Каталог RAVENOL даёт: 2 л – руководством не подтверждено, на других машинах эта цифра расходилась с заводской. Лить по контрольному отверстию или мерить слитое.",
+    "src": "https://podbor.ravenol.ru/1-cars/763-zeekr/200464-009/209946-009-rwd-2wd",
+    "alt": [
+     "RAVENOL EV-Synto Extra Fluid 70W E-TF (BOT 805C EV)"
+    ]
+   },
+   {
+    "name": "Охлаждающая жидкость (общий объём по каталогу)",
+    "oil": "Антифриз -40 °C (аналог по каталогу: RAVENOL HTC Protect MB 325.0)",
+    "vol": "20 л",
+    "note": "Завод использует свою жидкость – не смешивать без полной замены. Тормозную жидкость не записали: в каталоге под ней ошибочно стоит антифриз и 7,5 л.",
+    "src": "https://podbor.ravenol.ru/1-cars/763-zeekr/200464-009/209946-009-rwd-2wd"
+   }
+  ]
+ },
+ {
+  "brand": "Lynk & Co",
+  "model": "06 EM-P",
+  "sub": "Гибрид PHEV, 2023–",
+  "code": "ДВС BHE15-BFD, коробка 3DHT TZ220WY035",
+  "note": "Источник – каталог подбора RAVENOL, а не руководство завода. Объёмы ориентировочные: на Deepal S07 каталог разошёлся с руководством (редуктор 2 л против 1 л). Заливать по уровню.",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "0W-20",
+    "vol": "4 л",
+    "note": "Масло коробки 3DHT не записано: каталог даёт 2 л жидкости для электроредуктора, для 3DHT это не подтверждено.",
+    "src": "https://podbor.ravenol.ru/1-cars/753-lynk--co/200397-06/202832-15-hybrid-phev-2wd-bhe15-bfd-118-ls-87-kvt"
+   },
+   {
+    "name": "Охлаждающая жидкость (общий объём по каталогу)",
+    "oil": "Антифриз -40 °C (аналог по каталогу: RAVENOL OTC Protect C12+)",
+    "vol": "6,5 л",
+    "note": "Завод использует свою жидкость – не смешивать без полной замены.",
+    "src": "https://podbor.ravenol.ru/1-cars/753-lynk--co/200397-06/202832-15-hybrid-phev-2wd-bhe15-bfd-118-ls-87-kvt"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT 4 LV",
+    "spec": "DOT 4 LV",
+    "vol": "0,8 л",
+    "src": "https://podbor.ravenol.ru/1-cars/753-lynk--co/200397-06/202832-15-hybrid-phev-2wd-bhe15-bfd-118-ls-87-kvt"
+   }
+  ]
+ }
+]

@@ -1,0 +1,80 @@
+[
+ {
+  "brand": "Zeekr",
+  "model": "007 GT",
+  "sub": "Электро, 2025– (экспортное имя Zeekr 7GT)",
+  "nsk": 1,
+  "rows": [
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "HFC-1234yf (R-1234yf)",
+    "vol": "875 ± 25 г",
+    "note": "Из спасательного листа европейской Zeekr 7GT (2026–). Для китайской 007 GT сверить с наклейкой под капотом.",
+    "src": "https://euroncaprescuesheets.blob.core.windows.net/rescuesheets/ZEEKR/Zeekr_7GT__Stationwagon_2026_5d_Electric_EN.pdf"
+   }
+  ]
+ },
+ {
+  "brand": "Lynk & Co",
+  "model": "01 PHEV",
+  "sub": "Гибрид PHEV, европейская версия, 2021–",
+  "rows": [
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R-1234yf",
+    "vol": "525 г",
+    "note": "Из спасательного листа европейской версии (версия 1.0 от 01/2021). После рестайлинга 2024 г. и для китайской 01 EM-P может отличаться – сверить с наклейкой под капотом.",
+    "src": "https://euroncaprescuesheets.blob.core.windows.net/rescuesheets/Lynk%20&%20Co/Lynk%20&%20Co_01_PHEV_SUV_2021_5d_Hybrid%20(Electric)_EN.pdf"
+   }
+  ]
+ },
+ {
+  "brand": "Lynk & Co",
+  "model": "Z20",
+  "sub": "Электро, 2025– (экспортное имя Lynk & Co 02)",
+  "rows": [
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "HFC-1234yf (R-1234yf)",
+    "vol": "900 ± 20 г",
+    "note": "Из спасательного листа европейской Lynk & Co 02 (2025–). Для китайской Z20 сверить с наклейкой под капотом.",
+    "src": "https://euroncaprescuesheets.blob.core.windows.net/rescuesheets/Lynk%20&%20Co/Lynk%20&%20Co_02__SUV_2025_5d_Electric_EN.pdf"
+   }
+  ]
+ },
+ {
+  "brand": "Geely",
+  "model": "Geometry C",
+  "sub": "Электро, 2022– (экспортное руководство 2023)",
+  "rows": [
+   {
+    "name": "Тормозная жидкость",
+    "spec": "DOT4",
+    "vol": "0,75 л",
+    "src": "https://www.manualslib.com/manual/3342607/Geely-Geometry-C-2023.html?page=183"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "Гликолевый антифриз, одобренный Geely",
+    "spec": "этиленгликолевый тип, одобренный Geely",
+    "vol": "7,0 л",
+    "note": "Общий контур электромотора и тяговой батареи.",
+    "src": "https://www.manualslib.com/manual/3342607/Geely-Geometry-C-2023.html?page=183"
+   },
+   {
+    "name": "Охлаждающая жидкость отопителя салона",
+    "oil": "Гликолевый антифриз, одобренный Geely",
+    "vol": "2,4 л",
+    "note": "Контур HVAC.",
+    "src": "https://www.manualslib.com/manual/3342607/Geely-Geometry-C-2023.html?page=183"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R134a или R1234yf",
+    "vol": "550 г (R134a) / 525 г (R1234yf)",
+    "note": "Зависит от рынка: смотреть наклейку под капотом, хладагенты не смешивать. Соответствие граммов типу восстановлено по порядку ячеек таблицы.",
+    "src": "https://www.manualslib.com/manual/3342607/Geely-Geometry-C-2023.html?page=183"
+   }
+  ]
+ }
+]

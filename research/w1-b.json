@@ -1,0 +1,590 @@
+[
+ {
+  "brand": "BYD",
+  "model": "Tang DM-i / DM-p",
+  "sub": "Гибрид PHEV, 2021–, китайская версия",
+  "code": "ДВС BYD476ZQC 1,5T",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "SAE 0W-20",
+    "spec": "API SP / ACEA C5",
+    "vol": "3,7 л",
+    "note": "Таблица по руководствам владельца китайской версии. Одинаково для DM-i и DM-p.",
+    "src": "https://toyota-club.net/files/techdata/alt/byd_tang.htm",
+    "quote": "Engine oil 3.7 API SP / ACEA C5 / SAE 0W-20"
+   },
+   {
+    "name": "Гибридная коробка (DHT)",
+    "oil": "BYD EHSF-1 (до Champion Edition) или EHSF-2LV (Champion Edition)",
+    "spec": "EHSF-1 / EHSF-2LV",
+    "vol": "EHSF-1: замена 3,5 л, полный 4,1 л; EHSF-2LV: замена 3,0 л, с фильтром 3,5 л, полный 4,1 л",
+    "note": "Жидкость зависит от исполнения: EHSF-1 – BYD6490ST6HEV6, 10, 11, 12, 14, 16; EHSF-2LV – версии CE: ST6HEV20 (DM-i) и ST6HEV10 (DM-p CE). Перед заливкой сверить по руководству конкретной машины.",
+    "src": "https://toyota-club.net/files/techdata/alt/byd_tang.htm",
+    "quote": "DM-i CE: repl./+filter/total 3.0/3.5/4.1 EHSF-2LV; DM-i: repl./total 3.5/4.1 EHSF-1"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "GL-5 75W-90",
+    "spec": "API GL-5",
+    "vol": "0,85–1,05 л",
+    "note": "Только DM-p (полный привод), задний мотор NRT33.",
+    "src": "https://toyota-club.net/files/techdata/alt/byd_tang.htm",
+    "quote": "DM-p: Rear motor NRT33 0.85-1.05 GL-5 75W-90"
+   },
+   {
+    "name": "Охлаждающая жидкость ДВС",
+    "oil": "Антифриз на органических кислотах (OAT)",
+    "spec": "OAT",
+    "vol": "8,5 / 11,2 л (DM-i до CE); 9,0 / 7,0 л (DM-i CE, 3-зонный / 2-зонный климат); 11,2 л (DM-p); 10,0 л (DM-p CE)",
+    "note": "Объём зависит от исполнения и батареи: DM-i с батареей 40 А·ч – 8,5 л, с 85,2 А·ч – 11,2 л.",
+    "src": "https://toyota-club.net/files/techdata/alt/byd_tang.htm",
+    "quote": "Cooling engine 8.5±0.5 OAC; 11.2±0.5 OAC; DM-i CE: engine (3-zone temp.) 9.0±0.5, (2-zone temp.) 7.0±0.5"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "Антифриз на органических кислотах (OAT)",
+    "spec": "OAT",
+    "vol": "4,7–4,8 л (DM-i); 5,8 л (DM-p)",
+    "src": "https://toyota-club.net/files/techdata/alt/byd_tang.htm",
+    "quote": "Cooling motor 4.7±0.2 OAC; 4.8±0.5 OAC; DM-p: motor 5.8±0.5 OAC"
+   },
+   {
+    "name": "Охлаждающая жидкость батареи",
+    "oil": "Низкопроводящий антифриз (фиолетовый)",
+    "spec": "Низкая электропроводность",
+    "vol": "5,0 ± 0,5 л",
+    "note": "Указана для DM-i с батареей 85,2 / 81,1 А·ч и для DM-p. Для DM-i с батареей 40 А·ч отдельный контур батареи в таблице не указан.",
+    "src": "https://toyota-club.net/files/techdata/alt/byd_tang.htm",
+    "quote": "battery 5.0±0.5 Low conductivity coolant (violet)"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "HZY6 / DOT4",
+    "spec": "HZY6 / DOT4",
+    "src": "https://toyota-club.net/files/techdata/alt/byd_tang.htm",
+    "quote": "Brakes HZY6/DOT4"
+   }
+  ]
+ },
+ {
+  "brand": "BYD",
+  "model": "Song Pro DM-i",
+  "sub": "Гибрид PHEV, 2021–, китайская версия",
+  "code": "ДВС BYD472QA 1,5 л",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "SAE 0W-20",
+    "spec": "API SP / ACEA C5",
+    "vol": "3,0 л",
+    "note": "Только Song Pro DM-i с мотором 1,5 BYD472QA. У старого Song Pro DM (2019–2021) другой мотор и другие объёмы.",
+    "src": "https://toyota-club.net/files/techdata/alt/byd_song_pro.htm",
+    "quote": "BYD472QA: Engine oil 3.0 API SP / ACEA C5 / SAE 0W-20"
+   },
+   {
+    "name": "Гибридная коробка (DHT)",
+    "oil": "BYD EHSF-2LV",
+    "spec": "EHSF-2LV",
+    "vol": "замена 2,5 л; с фильтром 3,0 л; полный 3,6 л",
+    "src": "https://toyota-club.net/files/techdata/alt/byd_song_pro.htm",
+    "quote": "Transmission repl./+filter/total 2.5/3.0/3.6 EHSF-2LV"
+   },
+   {
+    "name": "Охлаждающая жидкость ДВС",
+    "oil": "Антифриз (тип уточнить по руководству)",
+    "vol": "7,0 ± 0,2 л",
+    "note": "Объём приведён для BYD6471ST6HEV1–5 (обновлённый кузов). Тип жидкости в таблице не указан.",
+    "src": "https://toyota-club.net/files/techdata/alt/byd_song_pro.htm",
+    "quote": "BYD6471ST6HEV: Cooling engine 7.0±0.2"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "Антифриз (тип уточнить по руководству)",
+    "vol": "4,35 ± 0,2 л",
+    "note": "Объём приведён для BYD6471ST6HEV1–5. Тип жидкости в таблице не указан.",
+    "src": "https://toyota-club.net/files/techdata/alt/byd_song_pro.htm",
+    "quote": "BYD6471ST6HEV: Cooling motor 4.35±0.2"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "HZY6 / DOT4",
+    "spec": "HZY6 / DOT4",
+    "vol": "1,1 ± 0,05 л (BYD6471) / 1,06 ± 0,05 л (BYD6461)",
+    "src": "https://toyota-club.net/files/techdata/alt/byd_song_pro.htm",
+    "quote": "Brakes 1.1±0.05 HZY6/DOT4"
+   }
+  ]
+ },
+ {
+  "brand": "BYD",
+  "model": "Seagull (Dolphin Mini / Dolphin Surf)",
+  "sub": "Электромобиль, 2023–, руководство BYD Seagull для Марокко",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "Castrol BOT384 / BOT383 (Castrol ON EV Transmission Fluid W5)",
+    "vol": "0,55 ± 0,05 л",
+    "note": "Замена: первая – 24 мес. или 40 000 км, далее каждые 24 мес. или 48 000 км. Одинаково для батарей 100 и 135 А·ч. Руководство Dolphin Surf для ЮАР даёт то же: Castrol BOT384, 0,55 ± 0,05 л (https://www.byd.com/material/byd-site/mea-public/after-sales/manual/south-africa/byd-dolphin-surf/BYD%20Dolphin%20Surf%20Owner%E2%80%99s%20Manual.pdf).",
+    "src": "https://www.byd.com/material/byd-site/mea-public/after-sales/manual/maroc/byd-seagull/BYD%20SEAGULL%20Owner%E2%80%99s%20Manual%20EN.pdf",
+    "quote": "Model of transmission gear oil Castrol BOT384/Castrol BOT383(Castrol ON EV Transmlssion Fluid W5)"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "Антифриз на органических кислотах длительного действия, -40 °C",
+    "spec": "OAT, -40 °C",
+    "vol": "радиатор 2,2 ± 0,2 л + вспомогательный 0,7 ± 0,2 л",
+    "note": "Так объёмы разделены в руководстве. Замена каждые 4 года или 100 000 км. Расхождение: в руководстве Dolphin Surf для ЮАР – вспомогательный бачок 2,8 ± 0,2 л (https://www.byd.com/material/byd-site/mea-public/after-sales/manual/south-africa/byd-dolphin-surf/BYD%20Dolphin%20Surf%20Owner%E2%80%99s%20Manual.pdf).",
+    "src": "https://www.byd.com/material/byd-site/mea-public/after-sales/manual/maroc/byd-seagull/BYD%20SEAGULL%20Owner%E2%80%99s%20Manual%20EN.pdf",
+    "quote": "Motor coolant type -40℃ freezing point long-acting organic acid coolant. Motor coolant amount (L) Radiator 2.2±0.2L, Auxiliary Radiater 0.7±0.2L"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "BASF DOT4 / Sinopec HZY6",
+    "spec": "DOT4 / HZY6",
+    "vol": "1,0 ± 0,05 л",
+    "note": "Замена каждые 2 года или 40 000 км.",
+    "src": "https://www.byd.com/material/byd-site/mea-public/after-sales/manual/maroc/byd-seagull/BYD%20SEAGULL%20Owner%E2%80%99s%20Manual%20EN.pdf",
+    "quote": "Brake fluid type BASF DOT4/SINOPEC HZY6. Brake fluid amount (L) (1±0.05) L"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R134a",
+    "vol": "450 ± 10 г (Марокко) / 650 ± 10 г (ЮАР)",
+    "note": "Количество расходится: руководство Seagull для Марокко – 450 г, Dolphin Surf для ЮАР – 650 г (https://www.byd.com/material/byd-site/mea-public/after-sales/manual/south-africa/byd-dolphin-surf/BYD%20Dolphin%20Surf%20Owner%E2%80%99s%20Manual.pdf). Обязательно сверить по табличке на машине.",
+    "src": "https://www.byd.com/material/byd-site/mea-public/after-sales/manual/maroc/byd-seagull/BYD%20SEAGULL%20Owner%E2%80%99s%20Manual%20EN.pdf",
+    "quote": "Model of A/C refrigerant R134a. Amount of A/C refrigerant (g) 450g±10g"
+   }
+  ]
+ },
+ {
+  "brand": "Leopard",
+  "model": "Leopard 8 (方程豹豹8)",
+  "sub": "Гибрид PHEV, 2024–, по руководству Denza B8 (экспортное имя той же модели)",
+  "code": "ДВС 2,0T, трансмиссия EHS",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "ACEA C5 0W-20",
+    "spec": "ACEA C5 0W-20",
+    "vol": "5,4 ± 0,1 л с фильтром; 5,1 ± 0,1 л без фильтра (первичная заправка 6,1 л)",
+    "src": "https://www.denza.com/material/denzaph/ownersmanual/DENZA%20B8%20Owners%20Manual.pdf",
+    "quote": "Engine oil type C5 0W-20. Engine oil amount (L) Initial fill: 6.1±0.1; maintenance with oil filter replacement: 5.4±0.1"
+   },
+   {
+    "name": "Гибридная коробка (DHT)",
+    "oil": "BYD EHSF-2LV",
+    "spec": "EHSF-2LV",
+    "vol": "5,7 л",
+    "src": "https://www.denza.com/material/denzaph/ownersmanual/DENZA%20B8%20Owners%20Manual.pdf",
+    "quote": "EHS special transmission gear oil type EHSF-2LV. EHS special transmission gear oil amount (L) 5.7"
+   },
+   {
+    "name": "Передний редуктор",
+    "oil": "GL-5 80W-90",
+    "spec": "API GL-5",
+    "vol": "1,3 л",
+    "note": "В руководстве – «дифференциал EHS»: дифференциал переднего блока, отдельный от масла гибридной коробки.",
+    "src": "https://www.denza.com/material/denzaph/ownersmanual/DENZA%20B8%20Owners%20Manual.pdf",
+    "quote": "EHS differential gear oil type GL-5-80W-90. EHS differential gear oil amount (L) 1.3"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "BYD EHSF-2LV",
+    "spec": "EHSF-2LV",
+    "vol": "2,8 л",
+    "src": "https://www.denza.com/material/denzaph/ownersmanual/DENZA%20B8%20Owners%20Manual.pdf",
+    "quote": "Rear drive electric assembly gear oil type EHSF-2LV. amount (L) 2.8"
+   },
+   {
+    "name": "Охлаждающая жидкость ДВС",
+    "oil": "Этиленгликолевый антифриз, -40 °C",
+    "spec": "Этиленгликоль, -40 °C",
+    "vol": "10 ± 0,5 л",
+    "src": "https://www.denza.com/material/denzaph/ownersmanual/DENZA%20B8%20Owners%20Manual.pdf",
+    "quote": "Engine coolant type Ethylene glycol coolant. Antifreeze freezing point: -40°C. Engine coolant amount (L) 10±0.5"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "Этиленгликолевый антифриз, -40 °C",
+    "spec": "Этиленгликоль, -40 °C",
+    "vol": "10,6 ± 0,5 л",
+    "src": "https://www.denza.com/material/denzaph/ownersmanual/DENZA%20B8%20Owners%20Manual.pdf",
+    "quote": "Motor controller coolant type Ethylene glycol coolant. Motor coolant amount (L) 10.6±0.5"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "spec": "DOT4",
+    "vol": "1,2 л",
+    "src": "https://www.denza.com/material/denzaph/ownersmanual/DENZA%20B8%20Owners%20Manual.pdf",
+    "quote": "Brake fluid type DOT4. Brake fluid amount (L) 1.2"
+   },
+   {
+    "name": "Масло активной подвески",
+    "oil": "5045CY137 (красное)",
+    "vol": "6,9 ± 0,5 л",
+    "note": "Только для машин с гидравлической активной подвеской.",
+    "src": "https://www.denza.com/material/denzaph/ownersmanual/DENZA%20B8%20Owners%20Manual.pdf",
+    "quote": "Active suspension hydraulic oil type 5045CY137 (red). amount (L) 6.9±0.5"
+   }
+  ]
+ },
+ {
+  "brand": "Yangwang",
+  "model": "U8",
+  "sub": "Гибрид PHEV (увеличитель запаса хода), 2023–",
+  "code": "ДВС BYD487ZQD 2,0T",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "Подбор Ravenol: SAE 0W-30, 5W-30 или 5W-40",
+    "vol": "6 л",
+    "note": "Данные из подбора Ravenol (производитель масел), не из руководства завода. Оригинальная жидкость и допуск не подтверждены. Вязкостей предложено несколько – заводскую сверить по руководству. Осторожно: на других BYD объёмы этого каталога расходятся с руководствами – объём только ориентир.",
+    "src": "https://choise.ravenol.com/1-cars/82-byd/200382-yangwang-u8/202811-yangwang-u8-20t-phev",
+    "quote": "Engine BYD487ZQD Liquid volume (basic): 6 L. RAVENOL SSO SAE 0W-30"
+   },
+   {
+    "name": "Передний редуктор",
+    "oil": "Аналог: RAVENOL EV-Synto Extra Fluid 70W E-TF",
+    "vol": "2 л",
+    "note": "Данные из подбора Ravenol (производитель масел), не из руководства завода. Оригинальная жидкость и допуск не подтверждены. Узел – коробка с передним электроприводом 1-FGR TZ220XYP. Осторожно: на других BYD объёмы этого каталога расходятся с руководствами – объём только ориентир.",
+    "src": "https://choise.ravenol.com/1-cars/82-byd/200382-yangwang-u8/202811-yangwang-u8-20t-phev",
+    "quote": "Gearbox + electric drive front 1-FGR TZ220XYP Liquid volume (basic): 2 L"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "Аналог: RAVENOL EV-Synto Extra Fluid 70W E-TF",
+    "vol": "правый 1,01 л; левый 1,02 л",
+    "note": "Данные из подбора Ravenol (производитель масел), не из руководства завода. Оригинальная жидкость и допуск не подтверждены. Два отдельных задних электропривода: правый TZ220XYN и левый TZ220XYA. Осторожно: на других BYD объёмы этого каталога расходятся с руководствами – объём только ориентир.",
+    "src": "https://choise.ravenol.com/1-cars/82-byd/200382-yangwang-u8/202811-yangwang-u8-20t-phev",
+    "quote": "Rear electric drive on the right TZ220XYN Liquid volume (basic): 1.01 L; left TZ220XYA: 1.02 L"
+   },
+   {
+    "name": "Охлаждающая жидкость ДВС",
+    "oil": "Аналог: RAVENOL OTC Premix -40°C C12+",
+    "vol": "8 л",
+    "note": "Данные из подбора Ravenol (производитель масел), не из руководства завода. Оригинальная жидкость и допуск не подтверждены. В подборе контур назван «Cooling system», без разделения на ДВС и электропривод. Осторожно: на других BYD объёмы этого каталога расходятся с руководствами – объём только ориентир.",
+    "src": "https://choise.ravenol.com/1-cars/82-byd/200382-yangwang-u8/202811-yangwang-u8-20t-phev",
+    "quote": "Cooling system Liquid volume (basic): 8 L. RAVENOL OTC Premix -40°C Protect C12+"
+   },
+   {
+    "name": "Охлаждающая жидкость батареи",
+    "oil": "Аналог: RAVENOL OTC Premix -40°C C12+",
+    "vol": "3,5 л",
+    "note": "Данные из подбора Ravenol (производитель масел), не из руководства завода. Оригинальная жидкость и допуск не подтверждены. Требования к электропроводности не указаны – перед заливкой обязательно сверить с заводскими. Осторожно: на других BYD объёмы этого каталога расходятся с руководствами – объём только ориентир.",
+    "src": "https://choise.ravenol.com/1-cars/82-byd/200382-yangwang-u8/202811-yangwang-u8-20t-phev",
+    "quote": "Cooling system battery Liquid volume (basic): 3.5 L"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT 4",
+    "spec": "DOT 4",
+    "vol": "1 л",
+    "note": "Данные из подбора Ravenol (производитель масел), не из руководства завода. Оригинальная жидкость и допуск не подтверждены. Осторожно: на других BYD объёмы этого каталога расходятся с руководствами – объём только ориентир.",
+    "src": "https://choise.ravenol.com/1-cars/82-byd/200382-yangwang-u8/202811-yangwang-u8-20t-phev",
+    "quote": "Hydraulic system of brakes Liquid volume (basic): 1 L. RAVENOL DOT 4"
+   }
+  ]
+ },
+ {
+  "brand": "Yangwang",
+  "model": "U9",
+  "sub": "Электромобиль, 2024–",
+  "rows": [
+   {
+    "name": "Редуктор",
+    "oil": "Аналог: RAVENOL EV-Synto Extra Fluid 70W E-TF",
+    "vol": "2 л",
+    "note": "Только подбор Ravenol (производитель масел), не руководство завода; объём не подтверждён – у этого каталога на других BYD объёмы расходятся с руководствами. Мерить по уровню. В каталоге узел назван «Differential», деление по мостам не указано.",
+    "src": "https://choise.ravenol.com/1-cars/82-byd/201612-yangwang-u9/207089-100-kwh-4wd",
+    "quote": "Differential. Liquid volume (basic): 2 L. RAVENOL EV-Synto Extra Fluid 70W E-TF"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "Аналог: RAVENOL OTC Premix -40°C C12+",
+    "vol": "10 л",
+    "note": "Только подбор Ravenol (производитель масел), не руководство завода; объём не подтверждён – у этого каталога на других BYD объёмы расходятся с руководствами. Мерить по уровню. Контуры мотора и батареи в каталоге не разделены.",
+    "src": "https://choise.ravenol.com/1-cars/82-byd/201612-yangwang-u9/207089-100-kwh-4wd",
+    "quote": "Cooling system. Liquid volume (basic): 10 L. RAVENOL OTC Premix -40°C Protect C12+"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT 4 LV",
+    "spec": "DOT 4",
+    "vol": "1 л",
+    "note": "Только подбор Ravenol (производитель масел), не руководство завода; объём не подтверждён – у этого каталога на других BYD объёмы расходятся с руководствами. Мерить по уровню.",
+    "src": "https://choise.ravenol.com/1-cars/82-byd/201612-yangwang-u9/207089-100-kwh-4wd",
+    "quote": "Hydraulic brake system. Liquid volume (basic): 1 L. RAVENOL DOT 4 LV"
+   }
+  ]
+ },
+ {
+  "brand": "MG",
+  "model": "MG4 EV",
+  "sub": "Электромобиль, 2022–, британская спецификация",
+  "rows": [
+   {
+    "name": "Задний редуктор",
+    "oil": "Shell E-Fluid E6 iX (SL2808)",
+    "vol": "0,9 л",
+    "note": "Краткое руководство MG4 EV для Великобритании (2022). В руководстве – «жидкость трансмиссии электропривода». У полноприводной версии передний редуктор здесь не описан.",
+    "src": "https://web.archive.org/web/2023id_/https://www.mg.co.uk/sites/default/files/2022-09/MG4_EV_Quick_Guide.pdf",
+    "quote": "Electric drive transmission fluid Shell E-Fluid E6 iX (SL2808) 0.9 Litres"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "Гликолевый антифриз OAT",
+    "spec": "Glycol (OAT)",
+    "vol": "5,6 л",
+    "src": "https://web.archive.org/web/2023id_/https://www.mg.co.uk/sites/default/files/2022-09/MG4_EV_Quick_Guide.pdf",
+    "quote": "Electric drive transmission coolant Glycol (OAT) 5.6 Litres"
+   },
+   {
+    "name": "Охлаждающая жидкость батареи",
+    "oil": "Гликолевый антифриз OAT",
+    "spec": "Glycol (OAT)",
+    "vol": "4,0 л",
+    "src": "https://web.archive.org/web/2023id_/https://www.mg.co.uk/sites/default/files/2022-09/MG4_EV_Quick_Guide.pdf",
+    "quote": "High voltage battery pack coolant Glycol (OAT) 4.0 Litres"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT 4",
+    "spec": "DOT 4",
+    "vol": "0,8 л",
+    "src": "https://web.archive.org/web/2023id_/https://www.mg.co.uk/sites/default/files/2022-09/MG4_EV_Quick_Guide.pdf",
+    "quote": "Brake fluid DOT 4 0.8 Litres"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R-1234yf",
+    "vol": "580 ± 20 г",
+    "note": "На других рынках хладагент может быть другим – сверить по табличке.",
+    "src": "https://web.archive.org/web/2023id_/https://www.mg.co.uk/sites/default/files/2022-09/MG4_EV_Quick_Guide.pdf",
+    "quote": "Air conditioning refrigerant R-1234yf 580 ± 20g"
+   },
+   {
+    "name": "Масло компрессора кондиционера",
+    "oil": "HS1",
+    "vol": "150 ± 10 г",
+    "src": "https://web.archive.org/web/2023id_/https://www.mg.co.uk/sites/default/files/2022-09/MG4_EV_Quick_Guide.pdf",
+    "quote": "Air conditioning oil HS1 150 ± 10g"
+   }
+  ]
+ },
+ {
+  "brand": "Tank",
+  "model": "400 Hi4-T",
+  "sub": "Гибрид PHEV, 2023–, российская версия (руководство «Техно Премиум»)",
+  "code": "ДВС E20NA 2,0T, 9-ступенчатый гибридный автомат",
+  "rows": [
+   {
+    "name": "Гибридная коробка (9HAT)",
+    "oil": "SEID ATF 9",
+    "spec": "ATF 9",
+    "vol": "6,5 л",
+    "note": "Объём для замены, не полная заправка. Не путать с бензиновым TANK 400 с 48 В – там 6 л.",
+    "src": "https://cdn.perxis.ru/originals/dcijl6fvbdlg009u4810/original",
+    "quote": "Масло для коробки передач SEID ATF 9, ATF 9, 6,5 (рекомендуемый объем для замены)"
+   },
+   {
+    "name": "Передний редуктор",
+    "oil": "SEID 75W-90",
+    "spec": "DUAL 9 FE 75W-90 / GL-5",
+    "alt": [
+     "SINOPEC GL-5 75W-90"
+    ],
+    "vol": "1,05 ± 0,05 л (без блокировки) / 0,9 ± 0,05 л (с блокировкой)",
+    "note": "Руководство гибридного TANK 400 (Россия). Объём справочный.",
+    "src": "https://cdn.perxis.ru/originals/dcijl6fvbdlg009u4810/original",
+    "quote": "SEID 75W-90 DUAL 9 FE 75W-90 SINOPEC GL-5 75W-90: 1,05 ±0,05 / 0,9 ±0,05"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "SEID 75W-90",
+    "spec": "DUAL 9 FE 75W-90 / GL-5",
+    "alt": [
+     "SINOPEC GL-5 75W-90"
+    ],
+    "vol": "3,0 ± 0,1 л",
+    "note": "Руководство гибридного TANK 400 (Россия). Объём справочный.",
+    "src": "https://cdn.perxis.ru/originals/dcijl6fvbdlg009u4810/original",
+    "quote": "Масло для главного редуктора заднего моста SEID 75W-90 ... 3,0 ±0,1"
+   },
+   {
+    "name": "Раздаточная коробка",
+    "oil": "SEID MV",
+    "spec": "Mercon LV",
+    "vol": "1,7 ± 0,1 л",
+    "note": "Руководство гибридного TANK 400 (Россия). Объём справочный.",
+    "src": "https://cdn.perxis.ru/originals/dcijl6fvbdlg009u4810/original",
+    "quote": "Масло для раздаточной коробки SEID MV Mercon LV 1,7 ±0,1"
+   },
+   {
+    "name": "Масло ДВС",
+    "oil": "TANK MOTOR OIL C2 0W-30",
+    "spec": "Заменители: API SP 0W-20 или ACEA C5 0W-20",
+    "vol": "5,9 ± 0,1 л с фильтром; 5,5 ± 0,1 л без фильтра",
+    "note": "Если оригинала нет, руководство разрешает полностью синтетическое 0W-20: API не ниже SP (средняя и низкая зольность) или ACEA C5.",
+    "src": "https://cdn.perxis.ru/originals/dcijl6fvbdlg009u4810/original",
+    "quote": "рекомендуется использовать оригинальное моторное масло TANK MOTOR OIL C2 0W-30; E20NA 5,9 ±0,1 / 5,5 ±0,1"
+   },
+   {
+    "name": "Охлаждающая жидкость ДВС",
+    "oil": "TANK Coolant-45",
+    "spec": "Этиленгликоль, -45 °C",
+    "vol": "10,2 ± 0,5 л",
+    "src": "https://cdn.perxis.ru/originals/dcijl6fvbdlg009u4810/original",
+    "quote": "Охлаждающая жидкость (система охлаждения двигателя) TANK Coolant -45 Этиленгликоль-45 10,2 ±0,5"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "TANK Coolant-45",
+    "spec": "Этиленгликоль, -45 °C",
+    "vol": "8,9 ± 0,5 л",
+    "src": "https://cdn.perxis.ru/originals/dcijl6fvbdlg009u4810/original",
+    "quote": "Охлаждающая жидкость (система охлаждения электропривода) 8,9 ±0,5"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "Тормозная жидкость GWM",
+    "spec": "DOT 4 класс 6",
+    "vol": "1,05 ± 0,1 л",
+    "src": "https://cdn.perxis.ru/originals/dcijl6fvbdlg009u4810/original",
+    "quote": "Тормозная жидкость GWM DOT4 класса 6 1,05 ±0,1"
+   }
+  ]
+ },
+ {
+  "brand": "GAC",
+  "model": "GS8 Hybrid",
+  "sub": "Гибрид HEV, 2022–",
+  "code": "ДВС 4B20J2 2,0T",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "Подбор Ravenol: SAE 5W-30 или 0W-30",
+    "vol": "5,4 л",
+    "note": "Только подбор Ravenol (производитель масел), не руководство завода: вязкость, допуск и объём не подтверждены заводом, проверить по руководству.",
+    "src": "https://choise.ravenol.com/1-cars/736-gac/200392-trumpchi-gs8/210285-trumpchi-gs8-20-hybrid-hev-2wd-4wd",
+    "quote": "4B20J2 Liquid volume (basic): 5.4 L"
+   },
+   {
+    "name": "Охлаждающая жидкость ДВС",
+    "oil": "Аналог: RAVENOL OTC Premix -40°C Protect C12+",
+    "vol": "10,2 л",
+    "note": "Только подбор Ravenol (производитель масел), не руководство завода: вязкость, допуск и объём не подтверждены заводом, проверить по руководству. Контуры ДВС и электропривода в каталоге не разделены.",
+    "src": "https://choise.ravenol.com/1-cars/736-gac/200392-trumpchi-gs8/210285-trumpchi-gs8-20-hybrid-hev-2wd-4wd",
+    "quote": "Cooling system. Liquid volume (basic): 10.2 L. RAVENOL OTC Premix -40°C Protect C12+"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT 4",
+    "spec": "DOT 4",
+    "vol": "0,82 л",
+    "note": "Только подбор Ravenol (производитель масел), не руководство завода: вязкость, допуск и объём не подтверждены заводом, проверить по руководству.",
+    "src": "https://choise.ravenol.com/1-cars/736-gac/200392-trumpchi-gs8/210285-trumpchi-gs8-20-hybrid-hev-2wd-4wd",
+    "quote": "Hydraulic brake system. Liquid volume (basic): 0.82 L. RAVENOL DOT 4 LV"
+   }
+  ]
+ },
+ {
+  "brand": "GAC",
+  "model": "Trumpchi M8 / E8",
+  "sub": "Гибрид PHEV (Trumpchi E8 2,0), 2023–",
+  "code": "ДВС 4B20L1 2,0",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "Подбор Ravenol: SAE 5W-30 или 0W-30",
+    "vol": "5 л",
+    "note": "Только подбор Ravenol (производитель масел), не руководство завода: вязкость, допуск и объём не подтверждены заводом, проверить по руководству. Вторая карточка того же каталога даёт 5,4 л (https://choise.ravenol.com/1-cars/736-gac/201540-e8/206903-20-plug-in-hybrid-2wd-4b20l1).",
+    "src": "https://choise.ravenol.com/1-cars/736-gac/202888-trumpchi-e8/210333-20-hybrid-phev-4b20l1-182-ls-134-kvt",
+    "quote": "4B20L1 Liquid volume (basic): 5 L"
+   },
+   {
+    "name": "Охлаждающая жидкость ДВС",
+    "oil": "Аналог: RAVENOL ETC Premix -40°C Protect C12evo",
+    "vol": "10 л",
+    "note": "Только подбор Ravenol (производитель масел), не руководство завода: вязкость, допуск и объём не подтверждены заводом, проверить по руководству. Вторая карточка каталога даёт 10,2 л и другой тип (C12+) – не смешивать, проверить цвет и тип залитого.",
+    "src": "https://choise.ravenol.com/1-cars/736-gac/202888-trumpchi-e8/210333-20-hybrid-phev-4b20l1-182-ls-134-kvt",
+    "quote": "Cooling system. Liquid volume (basic): 10 L. RAVENOL ETC Premix -40°C Protect C12evo"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT 4",
+    "spec": "DOT 4",
+    "vol": "1 л",
+    "note": "Только подбор Ravenol (производитель масел), не руководство завода: вязкость, допуск и объём не подтверждены заводом, проверить по руководству.",
+    "src": "https://choise.ravenol.com/1-cars/736-gac/202888-trumpchi-e8/210333-20-hybrid-phev-4b20l1-182-ls-134-kvt",
+    "quote": "Hydraulic brake system. Liquid volume (basic): 1 L. RAVENOL DOT 4 LV"
+   }
+  ]
+ },
+ {
+  "brand": "Hongqi",
+  "model": "E-QM5",
+  "sub": "Электромобиль, 2021–",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "Аналог: RAVENOL EV-Synto Extra Fluid 70W E-TF",
+    "vol": "2 л",
+    "note": "Только подбор Ravenol (производитель масел), не руководство завода: вязкость, допуск и объём не подтверждены заводом, проверить по руководству.",
+    "src": "https://choise.ravenol.com/1-cars/236-hongqi/201840-e-qm5/207683-ev-54-kwh-56-kwh-60-kwh-72-kwh-749-kwh-82-kwh-2wd-136-ls-190-ls",
+    "quote": "Differential, front. Liquid volume (basic): 2 L. RAVENOL EV-Synto Extra Fluid 70W E-TF"
+   },
+   {
+    "name": "Охлаждающая жидкость батареи",
+    "oil": "Аналог: RAVENOL ETC Premix -40°C Protect C12evo",
+    "vol": "10 л",
+    "note": "Только подбор Ravenol (производитель масел), не руководство завода: вязкость, допуск и объём не подтверждены заводом, проверить по руководству.",
+    "src": "https://choise.ravenol.com/1-cars/236-hongqi/201840-e-qm5/207683-ev-54-kwh-56-kwh-60-kwh-72-kwh-749-kwh-82-kwh-2wd-136-ls-190-ls",
+    "quote": "Cooling system battery. Liquid volume (basic): 10 L. RAVENOL ETC Premix -40°C Protect C12evo"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT 4",
+    "spec": "DOT 4",
+    "vol": "1 л",
+    "note": "Только подбор Ravenol (производитель масел), не руководство завода: вязкость, допуск и объём не подтверждены заводом, проверить по руководству.",
+    "src": "https://choise.ravenol.com/1-cars/236-hongqi/201840-e-qm5/207683-ev-54-kwh-56-kwh-60-kwh-72-kwh-749-kwh-82-kwh-2wd-136-ls-190-ls",
+    "quote": "Hydraulic brake system. Liquid volume (basic): 1 L. RAVENOL DOT 4 LV"
+   }
+  ]
+ },
+ {
+  "brand": "Hongqi",
+  "model": "HS7",
+  "sub": "Гибрид PHEV (HS7 II, C206), 2024–, полный привод",
+  "code": "ДВС CA4GC20TDH-42 2,0T",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "Подбор Ravenol: SAE 5W-40 или 0W-40",
+    "vol": "4,8 л",
+    "note": "Только подбор Ravenol (производитель масел), не руководство завода: вязкость, допуск и объём не подтверждены заводом, проверить по руководству.",
+    "src": "https://choise.ravenol.com/1-cars/236-hongqi/202744-hs7-ii-c206/210341-hs7-hybrid-phev-20t-awd-4wd",
+    "quote": "CA4GC20TDH-42 Liquid volume (basic): 4.8 L"
+   },
+   {
+    "name": "Охлаждающая жидкость ДВС",
+    "oil": "Аналог: RAVENOL OTC Premix -40°C Protect C12+",
+    "vol": "10 л",
+    "note": "Только подбор Ravenol (производитель масел), не руководство завода: вязкость, допуск и объём не подтверждены заводом, проверить по руководству. Контуры ДВС и электропривода в каталоге не разделены.",
+    "src": "https://choise.ravenol.com/1-cars/236-hongqi/202744-hs7-ii-c206/210341-hs7-hybrid-phev-20t-awd-4wd",
+    "quote": "Cooling system. Liquid volume (basic): 10 L. RAVENOL OTC Premix -40°C Protect C12+"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT 4",
+    "spec": "DOT 4",
+    "vol": "1 л",
+    "note": "Только подбор Ravenol (производитель масел), не руководство завода: вязкость, допуск и объём не подтверждены заводом, проверить по руководству.",
+    "src": "https://choise.ravenol.com/1-cars/236-hongqi/202744-hs7-ii-c206/210341-hs7-hybrid-phev-20t-awd-4wd",
+    "quote": "Hydraulic brake system. Liquid volume (basic): 1 L. RAVENOL DOT 4"
+   }
+  ]
+ }
+]

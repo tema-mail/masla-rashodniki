@@ -1,0 +1,602 @@
+[
+ {
+  "brand": "Evolute",
+  "model": "i-Space",
+  "sub": "Гибрид PHEV, передний привод, руководство 2024 г. (2024–)",
+  "rows": [
+   {
+    "name": "Гибридная коробка (DHT)",
+    "oil": "Idemitsu EHSF-1",
+    "spec": "EHSF-1",
+    "vol": "3,0 ± 0,1 л при замене; 3,6 ± 0,1 л первая заливка",
+    "note": "При замене жидкости нужно заменить и фильтр коробки.",
+    "src": "https://www.evolute.ru/media-link/i-space-manual",
+    "quote": "Рабочая жидкость для гибридной коробки передач EHSF-1 / рекомендуемый производитель: Idemitsu … Первая заливка: (3,6 ± 0,1) л Последующая заливка: (3,0 ± 0,1) л"
+   },
+   {
+    "name": "Масло ДВС",
+    "oil": "Idemitsu / BYD SP 0W-20",
+    "spec": "API SP 0W-20",
+    "vol": "3,2 л с фильтром; 3,0 л без фильтра",
+    "note": "Первая заливка 3,7 л.",
+    "src": "https://www.evolute.ru/media-link/i-space-manual",
+    "quote": "Моторное масло Класс вязкости SP 0W-20 Рекомендуемый производитель: Idemitsu и BYD … 3,2 л (с заменой масляного фильтра), 3,0 л (без замены"
+   },
+   {
+    "name": "Охлаждающая жидкость ДВС",
+    "oil": "FD-40",
+    "spec": "FD-40",
+    "vol": "8,7 ± 0,2 л",
+    "src": "https://www.evolute.ru/media-link/i-space-manual",
+    "quote": "Охлаждающая жидкость FD-40 … Система охлаждения двигателя (высокотемпературный контур): (8,7 ± 0,2) л"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "FD-40",
+    "spec": "FD-40",
+    "vol": "5,3 ± 0,2 л",
+    "src": "https://www.evolute.ru/media-link/i-space-manual",
+    "quote": "Система терморегулирования электропривода с электронным управлением (криогенный контур): (5,3 ± 0,2) л"
+   },
+   {
+    "name": "Охлаждающая жидкость батареи",
+    "oil": "FD-40",
+    "spec": "FD-40",
+    "vol": "5,5 ± 0,2 л (запас хода 110 км); 2,5 ± 0,2 л (запас хода 100 км)",
+    "src": "https://www.evolute.ru/media-link/i-space-manual",
+    "quote": "Система охлаждения высоковольтной аккумуляторной батареи (запас хода 110 км): (5,5 ± 0,2) л … (запас хода 100 км): (2,5 ± 0,2) л"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "spec": "DOT4",
+    "vol": "1,2 ± 0,05 л",
+    "src": "https://www.evolute.ru/media-link/i-space-manual",
+    "quote": "Тормозная жидкость DOT4 … (1,2 ± 0,05) л"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R134a",
+    "vol": "630 ± 20 г",
+    "src": "https://www.evolute.ru/media-link/i-space-manual",
+    "quote": "Хладагент R134a … (630 ± 20) г"
+   }
+  ]
+ },
+ {
+  "brand": "Evolute",
+  "model": "i-Space",
+  "sub": "Гибрид PHEV, обновлённый, передний привод (2025–)",
+  "code": "ДВС с электродвигателем H15R",
+  "rows": [
+   {
+    "name": "Гибридная коробка (DHT)",
+    "oil": "Shell EV TF4107",
+    "vol": "2,8 ± 0,1 л при замене; 4 л первая заливка",
+    "note": "В разделе характеристик того же руководства объём с фильтром и радиатором указан как 2,5 ± 0,2 л – проверить по уровню.",
+    "src": "https://www.evolute.ru/media-link/new-i-space-manual",
+    "quote": "Трансмиссионное масло Shell EV TF4107 Первая заливка: 4 л, остаточный объем: 1,2 л. Последующая заливка: (2,8±0,1) л"
+   },
+   {
+    "name": "Масло ДВС",
+    "oil": "SN 5W-30",
+    "spec": "API SN 5W-30",
+    "vol": "3,5 л",
+    "src": "https://www.evolute.ru/media-link/new-i-space-manual",
+    "quote": "Моторное масло SN 5W-30 Первая заливка: 3,5 л Последующая заливка: (3,5±0,04) л"
+   },
+   {
+    "name": "Охлаждающая жидкость ДВС",
+    "oil": "FD-40",
+    "spec": "FD-40",
+    "vol": "6,1 ± 0,5 л",
+    "src": "https://www.evolute.ru/media-link/new-i-space-manual",
+    "quote": "Охлаждающая жидкость FD-40 Система охлаждения двигателя (высокотемпературный контур): (6,1±0,5) л"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "FD-40",
+    "spec": "FD-40",
+    "vol": "6,0 ± 0,5 л",
+    "src": "https://www.evolute.ru/media-link/new-i-space-manual",
+    "quote": "Система терморегулирования электропривода с электронным управлением (низкотемпературный контур): (6,0±0,5) л"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "spec": "DOT4",
+    "vol": "1,2 ± 0,05 л",
+    "src": "https://www.evolute.ru/media-link/new-i-space-manual",
+    "quote": "Тормозная жидкость DOT4 (1,2±0,05) л"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R134a",
+    "vol": "650 ± 20 г",
+    "src": "https://www.evolute.ru/media-link/new-i-space-manual",
+    "quote": "Хладагент R134a (650±20) г"
+   }
+  ]
+ },
+ {
+  "brand": "Evolute",
+  "model": "i-Space",
+  "sub": "Гибрид PHEV, полный привод 4x4 (2026–)",
+  "rows": [
+   {
+    "name": "Гибридная коробка (DHT)",
+    "oil": "Shell EVTF4107",
+    "vol": "3,1 ± 0,1 л при ТО; 4 л первая заливка",
+    "note": "В разделе характеристик того же руководства объём с фильтром и радиатором – 4 ± 0,2 л.",
+    "src": "https://www.evolute.ru/media-link/i-space-4x4-manual",
+    "quote": "Масло для редуктора гибридного привода Shell EVTF4107 Первая заливка: 4 л, остаточный объем: 1,5 л. Заправочный объем при техническом обслуживании: 3,1 ± 0,1 л"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "SK DHTF-01",
+    "vol": "0,75 ± 0,05 л",
+    "note": "Масло заднего электродвигателя с редуктором.",
+    "src": "https://www.evolute.ru/media-link/i-space-4x4-manual",
+    "quote": "Масло для заднего электродвигателя SK DHTF-01 0,75 +-0,05 л"
+   },
+   {
+    "name": "Масло ДВС",
+    "oil": "SN 5W-30",
+    "spec": "API SN 5W-30",
+    "vol": "3,5 л",
+    "src": "https://www.evolute.ru/media-link/i-space-4x4-manual",
+    "quote": "Моторное масло SN 5W/30 Первая заливка: 3,5 л Последующая заливка: (3,5±0,04) л"
+   },
+   {
+    "name": "Охлаждающая жидкость ДВС",
+    "oil": "FD40",
+    "spec": "FD40",
+    "vol": "7,5 ± 0,5 л",
+    "src": "https://www.evolute.ru/media-link/i-space-4x4-manual",
+    "quote": "Охлаждающая жидкость FD40 Система охлаждения двигателя (высокотемпературный контур): (7,5±0,5) л"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "FD40",
+    "spec": "FD40",
+    "vol": "6,7 ± 0,5 л",
+    "src": "https://www.evolute.ru/media-link/i-space-4x4-manual",
+    "quote": "Система терморегулирования электропривода с электронным управлением (низкотемпературный контур): (6,7±0,5) л"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "spec": "DOT4",
+    "vol": "1,2 ± 0,05 л",
+    "src": "https://www.evolute.ru/media-link/i-space-4x4-manual",
+    "quote": "Тормозная жидкость DOT4 (1,2±0,05) л"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R134a",
+    "vol": "650 ± 20 г",
+    "src": "https://www.evolute.ru/media-link/i-space-4x4-manual",
+    "quote": "Хладагент R134a (650±20) г"
+   }
+  ]
+ },
+ {
+  "brand": "Evolute",
+  "model": "i-Sky",
+  "sub": "Электро (2023–)",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "GL-4 75W-90",
+    "spec": "API GL-4",
+    "vol": "1,3 ± 0,05 л",
+    "src": "https://www.evolute.ru/media-link/i-sky-manual",
+    "quote": "Общее количество смазочного масла редуктора GL-4 75W-90 (1,30 ± 0,05) л"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "OAT-35",
+    "spec": "OAT, -35 °C",
+    "vol": "4 л",
+    "note": "Контур «три в одном» (силовая электроника и двигатель).",
+    "src": "https://www.evolute.ru/media-link/i-sky-manual",
+    "quote": "Охлаждающая жидкость тройного назначения ОАТ-35 4 л"
+   },
+   {
+    "name": "Охлаждающая жидкость батареи",
+    "oil": "OAT-35",
+    "spec": "OAT, -35 °C",
+    "vol": "6 л",
+    "src": "https://www.evolute.ru/media-link/i-sky-manual",
+    "quote": "Охлаждающая жидкость тяговой аккумуляторной батареи ОАТ-35 6 л"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "spec": "DOT4",
+    "vol": "0,7 ± 0,1 л",
+    "src": "https://www.evolute.ru/media-link/i-sky-manual",
+    "quote": "Тормозная жидкость DOT4 (0,7 ± 0,1) л"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R134a",
+    "vol": "550 ± 20 г",
+    "src": "https://www.evolute.ru/media-link/i-sky-manual",
+    "quote": "Хладагент HFC134a (550 ± 20) г"
+   }
+  ]
+ },
+ {
+  "brand": "Evolute",
+  "model": "i-Joy",
+  "sub": "Электро, обновлённый, руководство 2026 г. (2026–)",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "Total HBVFE-2 75W",
+    "spec": "API GL-4 75W",
+    "vol": "0,95 ± 0,05 л",
+    "note": "Заводская заливка; руководство называет объёмы количеством для дозаправки.",
+    "src": "https://www.evolute.ru/media-link/new-i-joy-manual",
+    "quote": "Масло редуктора Total HBVFE-2 GL-4 75W 0,95±0.05L"
+   },
+   {
+    "name": "Охлаждающая жидкость электропривода",
+    "oil": "DF-3",
+    "vol": "5 л",
+    "note": "Заводская заливка.",
+    "src": "https://www.evolute.ru/media-link/new-i-joy-manual",
+    "quote": "Охлаждающая жидкость для цепи электродвигателя DF-3 5L"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "Clariant Safebrake 16M",
+    "vol": "0,92 л",
+    "note": "Заводская заливка. Класс DOT в таблице не указан.",
+    "src": "https://www.evolute.ru/media-link/new-i-joy-manual",
+    "quote": "ТОРМОЗНАЯ ЖИДКОСТЬ CLARIANT SAFEBRAKE 16M 0.92L"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R134a",
+    "vol": "1300 г",
+    "note": "Значение необычно большое – сверить с табличкой под капотом перед заправкой.",
+    "src": "https://www.evolute.ru/media-link/new-i-joy-manual",
+    "quote": "Хладагент кондиционера R134a 1300г"
+   }
+  ]
+ },
+ {
+  "brand": "Rox",
+  "model": "Adamas",
+  "sub": "Гибрид EREV (последовательный, 1,5T), 2025–",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "0W-20",
+    "spec": "API SM и выше",
+    "note": "Объём в руководстве не указан.",
+    "src": "https://roxmotor.ao/assets/ROX%20ADAMAS%20User%20Manual.pdf",
+    "quote": "Engine oil type 0W-20 SM grade or higher"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT4",
+    "spec": "DOT4",
+    "vol": "около 0,85 л (до метки MAX)",
+    "src": "https://roxmotor.ao/assets/ROX%20ADAMAS%20User%20Manual.pdf",
+    "quote": "Brake fluid type DOT4 Filling volume Fill to close to the MAX line (approx. 0.85 L)"
+   },
+   {
+    "name": "Хладагент кондиционера",
+    "oil": "R134a",
+    "vol": "1100 ± 25 г",
+    "src": "https://roxmotor.ao/assets/ROX%20ADAMAS%20User%20Manual.pdf",
+    "quote": "Refrigerant type R134a Filling volume 1100g±25g"
+   }
+  ]
+ },
+ {
+  "brand": "Evolute",
+  "model": "i-Pro",
+  "sub": "Электро, 53 кВт·ч (2022–2025)",
+  "code": "Электродвигатель TZ200XSL",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "RAVENOL EV-Synto Extra Fluid 70W E-TF (подбор RAVENOL)",
+    "vol": "2 л",
+    "note": "Только каталог RAVENOL, объём округлён – проверить по уровню; в руководстве Evolute объёма нет.",
+    "src": "https://podbor.ravenol.ru/1-cars/840-evolute--/202009-i-pro/208056-ev-2wd-53-kwh-163-ls-120-kvt",
+    "quote": "Дифференциал передний | Объем жидкости (основной): 2 л | RAVENOL EV-Synto Extra Fluid 70W E-TF"
+   },
+   {
+    "name": "Охлаждающая жидкость",
+    "oil": "Готовый антифриз RAVENOL ETC C12evo Premix -40C (подбор RAVENOL)",
+    "vol": "10 л",
+    "note": "Вся система. Только каталог RAVENOL, объём округлён – проверить по уровню; в руководстве Evolute объёма нет.",
+    "src": "https://podbor.ravenol.ru/1-cars/840-evolute--/202009-i-pro/208056-ev-2wd-53-kwh-163-ls-120-kvt",
+    "quote": "Система охлаждения | Объем жидкости (основной): 10 л"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT 4 (подбор RAVENOL)",
+    "vol": "1 л",
+    "note": "Только каталог RAVENOL, объём округлён – проверить по уровню; в руководстве Evolute объёма нет.",
+    "src": "https://podbor.ravenol.ru/1-cars/840-evolute--/202009-i-pro/208056-ev-2wd-53-kwh-163-ls-120-kvt",
+    "quote": "Гидравлическая тормозная система | Объем жидкости (основной): 1 л"
+   }
+  ]
+ },
+ {
+  "brand": "Evolute",
+  "model": "i-Joy",
+  "sub": "Электро, до обновления, 53 кВт·ч (2022–)",
+  "code": "Электродвигатель TZ180XS119",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "RAVENOL EV-Synto Extra Fluid 70W E-TF (подбор RAVENOL)",
+    "vol": "2 л",
+    "note": "Только каталог RAVENOL, объём округлён – проверить по уровню; в руководстве Evolute объёма нет.",
+    "src": "https://podbor.ravenol.ru/1-cars/840-evolute--/202010-i-joy/208057-ev-2wd-53-kwh-163-ls-120-kvt",
+    "quote": "Дифференциал передний | Объем жидкости (основной): 2 л | RAVENOL EV-Synto Extra Fluid 70W E-TF"
+   },
+   {
+    "name": "Охлаждающая жидкость",
+    "oil": "Готовый антифриз RAVENOL ETC C12evo Premix -40C (подбор RAVENOL)",
+    "vol": "10 л",
+    "note": "Вся система. Только каталог RAVENOL, объём округлён – проверить по уровню; в руководстве Evolute объёма нет.",
+    "src": "https://podbor.ravenol.ru/1-cars/840-evolute--/202010-i-joy/208057-ev-2wd-53-kwh-163-ls-120-kvt",
+    "quote": "Система охлаждения | Объем жидкости (основной): 10 л"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT 4 (подбор RAVENOL)",
+    "vol": "1 л",
+    "note": "Только каталог RAVENOL, объём округлён – проверить по уровню; в руководстве Evolute объёма нет.",
+    "src": "https://podbor.ravenol.ru/1-cars/840-evolute--/202010-i-joy/208057-ev-2wd-53-kwh-163-ls-120-kvt",
+    "quote": "Гидравлическая тормозная система | Объем жидкости (основной): 1 л"
+   }
+  ]
+ },
+ {
+  "brand": "Exeed",
+  "model": "Exlantix ET8",
+  "sub": "Гибрид EREV, полный привод (в РФ – Esteo), 2025–",
+  "code": "ДВС SQRH4J15 1,5T",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "0W-20",
+    "spec": "подбор RAVENOL: ACEA C6/C5",
+    "vol": "4 л",
+    "note": "Только каталог RAVENOL, проверить по уровню. У RAVENOL на странице Exeed ET8 (40 кВт·ч, 2025) другое значение: 4,5 л (https://podbor.ravenol.ru/1-cars/734-exeed/202966-et8/210545-15-hybrid-e-rev-40-kvch-awd-4wd-sqrh4j15-469-ls-345-kvt).",
+    "src": "https://podbor.ravenol.ru/1-cars/885-esteo-/203112-exlantix-et8/211022-15-awd-4wd-hybrid-sqrh4j15",
+    "quote": "Esteo Exlantix ET8 1.5 AWD / 4WD Hybrid (SQRH4J15) | Двигатель SQRH4J15 | Объем жидкости (основной): 4 л | RAVENOL ECS EcoSynth 0W-20"
+   },
+   {
+    "name": "Передний редуктор",
+    "oil": "RAVENOL EV-Synto Extra Fluid 70W E-TF (подбор RAVENOL)",
+    "vol": "1,01 л",
+    "note": "Только каталог RAVENOL, проверить по уровню. У RAVENOL на странице Exeed ET8 (40 кВт·ч, 2025) другое значение: 2 л (коробка передач + электропривод передний).",
+    "src": "https://podbor.ravenol.ru/1-cars/885-esteo-/203112-exlantix-et8/211022-15-awd-4wd-hybrid-sqrh4j15",
+    "quote": "Электропривод передний | Объем жидкости (основной): 1.01 л | RAVENOL EV-Synto Extra Fluid 70W E-TF"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "RAVENOL EV-Synto Extra Fluid 70W E-TF (подбор RAVENOL)",
+    "vol": "1 л",
+    "note": "Только каталог RAVENOL, проверить по уровню.",
+    "src": "https://podbor.ravenol.ru/1-cars/885-esteo-/203112-exlantix-et8/211022-15-awd-4wd-hybrid-sqrh4j15",
+    "quote": "Электропривод задний | Объем жидкости (основной): 1 л | RAVENOL EV-Synto Extra Fluid 70W E-TF"
+   },
+   {
+    "name": "Охлаждающая жидкость",
+    "oil": "Готовый антифриз G12+ (подбор RAVENOL)",
+    "vol": "6 л",
+    "note": "Только каталог RAVENOL, проверить по уровню. У RAVENOL на странице Exeed ET8 (40 кВт·ч, 2025) другое значение: 10 л. Расхождение большое.",
+    "src": "https://podbor.ravenol.ru/1-cars/885-esteo-/203112-exlantix-et8/211022-15-awd-4wd-hybrid-sqrh4j15",
+    "quote": "Система охлаждения | Объем жидкости (основной): 6 л | RAVENOL OTC Protect C12+ Premix -40C"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT 4 LV (подбор RAVENOL)",
+    "vol": "1 л",
+    "note": "Только каталог RAVENOL, проверить по уровню.",
+    "src": "https://podbor.ravenol.ru/1-cars/885-esteo-/203112-exlantix-et8/211022-15-awd-4wd-hybrid-sqrh4j15",
+    "quote": "Гидравлическая тормозная система | Объем жидкости (основной): 1 л | RAVENOL DOT 4 LV"
+   }
+  ]
+ },
+ {
+  "brand": "iCar",
+  "model": "03",
+  "sub": "Электро, задний привод (2023–)",
+  "rows": [
+   {
+    "name": "Задний редуктор",
+    "oil": "RAVENOL EV-Synto Extra Fluid 70W E-TF (подбор RAVENOL)",
+    "vol": "2 л",
+    "note": "Только каталог RAVENOL, объём округлён – проверить по уровню.",
+    "src": "https://podbor.ravenol.ru/1-cars/97-chery/201883-iCar-03-03T/207747-ev-2wd-51-kvch-66-kvch-184-ls-135-kvt",
+    "quote": "Дифференциал задний | Объем жидкости (основной): 2 л | RAVENOL EV-Synto Extra Fluid 70W E-TF"
+   },
+   {
+    "name": "Охлаждающая жидкость",
+    "oil": "Готовый антифриз RAVENOL ETC C12evo Premix -40C (подбор RAVENOL)",
+    "vol": "10 л",
+    "note": "Вся система. Только каталог RAVENOL, объём округлён – проверить по уровню.",
+    "src": "https://podbor.ravenol.ru/1-cars/97-chery/201883-iCar-03-03T/207747-ev-2wd-51-kvch-66-kvch-184-ls-135-kvt",
+    "quote": "Система охлаждения | Объем жидкости (основной): 10 л"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT 4 (подбор RAVENOL)",
+    "vol": "1 л",
+    "note": "Только каталог RAVENOL, объём округлён – проверить по уровню.",
+    "src": "https://podbor.ravenol.ru/1-cars/97-chery/201883-iCar-03-03T/207747-ev-2wd-51-kvch-66-kvch-184-ls-135-kvt",
+    "quote": "Гидравлическая тормозная система | Объем жидкости (основной): 1 л"
+   }
+  ]
+ },
+ {
+  "brand": "iCar",
+  "model": "03",
+  "sub": "Электро, полный привод (2023–)",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "RAVENOL EV-Synto Extra Fluid 70W E-TF (подбор RAVENOL)",
+    "vol": "2 л",
+    "note": "Только каталог RAVENOL, объём округлён – проверить по уровню.",
+    "src": "https://podbor.ravenol.ru/1-cars/97-chery/201883-iCar-03-03T/207748-ev-4wd-70-kvch-66-kvch-279-ls-205-kvt",
+    "quote": "Дифференциал передний | Объем жидкости (основной): 2 л | RAVENOL EV-Synto Extra Fluid 70W E-TF"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "RAVENOL EV-Synto Extra Fluid 70W E-TF (подбор RAVENOL)",
+    "vol": "1 л",
+    "note": "Только каталог RAVENOL, объём округлён – проверить по уровню.",
+    "src": "https://podbor.ravenol.ru/1-cars/97-chery/201883-iCar-03-03T/207748-ev-4wd-70-kvch-66-kvch-279-ls-205-kvt",
+    "quote": "Дифференциал задний | Объем жидкости (основной): 1 л | RAVENOL EV-Synto Extra Fluid 70W E-TF"
+   },
+   {
+    "name": "Охлаждающая жидкость",
+    "oil": "Готовый антифриз RAVENOL ETC C12evo Premix -40C (подбор RAVENOL)",
+    "vol": "10 л",
+    "note": "Вся система. Только каталог RAVENOL, объём округлён – проверить по уровню.",
+    "src": "https://podbor.ravenol.ru/1-cars/97-chery/201883-iCar-03-03T/207748-ev-4wd-70-kvch-66-kvch-279-ls-205-kvt",
+    "quote": "Система охлаждения | Объем жидкости (основной): 10 л"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT 4 (подбор RAVENOL)",
+    "vol": "1 л",
+    "note": "Только каталог RAVENOL, объём округлён – проверить по уровню.",
+    "src": "https://podbor.ravenol.ru/1-cars/97-chery/201883-iCar-03-03T/207748-ev-4wd-70-kvch-66-kvch-279-ls-205-kvt",
+    "quote": "Гидравлическая тормозная система | Объем жидкости (основной): 1 л"
+   }
+  ]
+ },
+ {
+  "brand": "iCar",
+  "model": "V23",
+  "sub": "Электро, задний привод, 59,93 кВт·ч (2025–)",
+  "rows": [
+   {
+    "name": "Задний редуктор",
+    "oil": "RAVENOL EV-Synto Extra Fluid 70W E-TF (подбор RAVENOL)",
+    "vol": "2 л",
+    "note": "Только каталог RAVENOL, объём округлён – проверить по уровню.",
+    "src": "https://podbor.ravenol.ru/1-cars/97-chery/201933-icar-v23/207827-ev-5993-kwh-2wd",
+    "quote": "Дифференциал задний | Объем жидкости (основной): 2 л | RAVENOL EV-Synto Extra Fluid 70W E-TF"
+   },
+   {
+    "name": "Охлаждающая жидкость",
+    "oil": "Готовый антифриз RAVENOL ETC C12evo Premix -40C (подбор RAVENOL)",
+    "vol": "10 л",
+    "note": "Вся система. Только каталог RAVENOL, объём округлён – проверить по уровню.",
+    "src": "https://podbor.ravenol.ru/1-cars/97-chery/201933-icar-v23/207827-ev-5993-kwh-2wd",
+    "quote": "Система охлаждения | Объем жидкости (основной): 10 л"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT 4 (подбор RAVENOL)",
+    "vol": "1 л",
+    "note": "Только каталог RAVENOL, объём округлён – проверить по уровню.",
+    "src": "https://podbor.ravenol.ru/1-cars/97-chery/201933-icar-v23/207827-ev-5993-kwh-2wd",
+    "quote": "Гидравлическая тормозная система | Объем жидкости (основной): 1 л"
+   }
+  ]
+ },
+ {
+  "brand": "iCar",
+  "model": "V23",
+  "sub": "Электро, полный привод, 81,76 кВт·ч (2025–)",
+  "rows": [
+   {
+    "name": "Передний редуктор",
+    "oil": "RAVENOL EV-Synto Extra Fluid 70W E-TF (подбор RAVENOL)",
+    "vol": "2 л",
+    "note": "Только каталог RAVENOL, объём округлён – проверить по уровню.",
+    "src": "https://podbor.ravenol.ru/1-cars/97-chery/201933-icar-v23/207826-ev-8176-kwh-4wd",
+    "quote": "Дифференциал передний | Объем жидкости (основной): 2 л | RAVENOL EV-Synto Extra Fluid 70W E-TF"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "RAVENOL EV-Synto Extra Fluid 70W E-TF (подбор RAVENOL)",
+    "vol": "1 л",
+    "note": "Только каталог RAVENOL, объём округлён – проверить по уровню.",
+    "src": "https://podbor.ravenol.ru/1-cars/97-chery/201933-icar-v23/207826-ev-8176-kwh-4wd",
+    "quote": "Дифференциал задний | Объем жидкости (основной): 1 л | RAVENOL EV-Synto Extra Fluid 70W E-TF"
+   },
+   {
+    "name": "Охлаждающая жидкость",
+    "oil": "Готовый антифриз RAVENOL ETC C12evo Premix -40C (подбор RAVENOL)",
+    "vol": "10 л",
+    "note": "Вся система. Только каталог RAVENOL, объём округлён – проверить по уровню.",
+    "src": "https://podbor.ravenol.ru/1-cars/97-chery/201933-icar-v23/207826-ev-8176-kwh-4wd",
+    "quote": "Система охлаждения | Объем жидкости (основной): 10 л"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT 4 (подбор RAVENOL)",
+    "vol": "1 л",
+    "note": "Только каталог RAVENOL, объём округлён – проверить по уровню.",
+    "src": "https://podbor.ravenol.ru/1-cars/97-chery/201933-icar-v23/207826-ev-8176-kwh-4wd",
+    "quote": "Гидравлическая тормозная система | Объем жидкости (основной): 1 л"
+   }
+  ]
+ },
+ {
+  "brand": "iCar",
+  "model": "V27",
+  "sub": "Гибрид EREV 1,5T, полный привод (2026–)",
+  "code": "ДВС SQRH4J15",
+  "rows": [
+   {
+    "name": "Масло ДВС",
+    "oil": "0W-20",
+    "spec": "подбор RAVENOL: ACEA C6/C5",
+    "vol": "5 л",
+    "note": "Только каталог RAVENOL, объём округлён – проверить по уровню.",
+    "src": "https://podbor.ravenol.ru/1-cars/97-chery/202313-icar-v27/208771-15-hybrid-4wd-156-ls-115-kvt",
+    "quote": "Chery iCar V27 / iCaur V27 1.5 Hybrid 4WD с 2026 | SQRH4J15 | Объем жидкости (основной): 5 л | RAVENOL ECS 0W-20"
+   },
+   {
+    "name": "Передний редуктор",
+    "oil": "RAVENOL EV-Synto Extra Fluid 70W E-TF (подбор RAVENOL)",
+    "vol": "1,01 л",
+    "note": "Только каталог RAVENOL, объём округлён – проверить по уровню.",
+    "src": "https://podbor.ravenol.ru/1-cars/97-chery/202313-icar-v27/208771-15-hybrid-4wd-156-ls-115-kvt",
+    "quote": "Электропривод передний | Объем жидкости (основной): 1.01 л"
+   },
+   {
+    "name": "Задний редуктор",
+    "oil": "RAVENOL EV-Synto Extra Fluid 70W E-TF (подбор RAVENOL)",
+    "vol": "1 л",
+    "note": "Только каталог RAVENOL, объём округлён – проверить по уровню.",
+    "src": "https://podbor.ravenol.ru/1-cars/97-chery/202313-icar-v27/208771-15-hybrid-4wd-156-ls-115-kvt",
+    "quote": "Электропривод задний | Объем жидкости (основной): 1 л"
+   },
+   {
+    "name": "Охлаждающая жидкость",
+    "oil": "Готовый антифриз RAVENOL ETC C12evo Premix -40C (подбор RAVENOL)",
+    "vol": "10 л",
+    "note": "Вся система. Только каталог RAVENOL, объём округлён – проверить по уровню.",
+    "src": "https://podbor.ravenol.ru/1-cars/97-chery/202313-icar-v27/208771-15-hybrid-4wd-156-ls-115-kvt",
+    "quote": "Система охлаждения | Объем жидкости (основной): 10 л"
+   },
+   {
+    "name": "Тормозная жидкость",
+    "oil": "DOT 4 (подбор RAVENOL)",
+    "vol": "1 л",
+    "note": "Только каталог RAVENOL, объём округлён – проверить по уровню.",
+    "src": "https://podbor.ravenol.ru/1-cars/97-chery/202313-icar-v27/208771-15-hybrid-4wd-156-ls-115-kvt",
+    "quote": "Гидравлическая тормозная система | Объем жидкости (основной): 1 л"
+   }
+  ]
+ }
+]
